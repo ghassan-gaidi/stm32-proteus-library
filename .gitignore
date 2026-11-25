@@ -1,0 +1,19 @@
+# Research resources are fetched by pinned commit, never committed (see SOURCES.md)
+resources/
+
+# Generated pipeline outputs
+build/
+out/
+dist/
+generated/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Editors / OS
+.DS_Store
+*.swp
