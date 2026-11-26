@@ -1,0 +1,894 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32H7B3I-EVAL",
+    "slug": "stm32h7b3i-eval",
+    "vendor": "STMicroelectronics",
+    "family": "Evaluation",
+    "kind": "evaluation",
+    "batch": 3,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "I76_Evaluation_Board_STM32H7B3I-EVAL_STM32H7B3LIH_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32H7B3LIHxQ",
+    "family": "STM32H7",
+    "package": "TFBGA225",
+    "flash_bytes": 2097152,
+    "ram_bytes": 1458176,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA0_C",
+      "label": "Potentiometer",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA1",
+      "label": "LCD_BL_CTRL",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA11",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": "LCD_RESET",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA8",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA9",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB7",
+      "label": "INT_USB_OTG_FS_OVRCR",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC11",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC4",
+      "label": "CTP_RST",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC8",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC9",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD0",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD6",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD8",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD9",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE0",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE11",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE3",
+      "label": "WIFI_SPI4_NSS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE6",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE8",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE9",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF0",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF10",
+      "label": "INT_uSDCard_Detect1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF11",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG0",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG13",
+      "label": "LED1",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PG14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG6",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG8",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH0-OSC_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH1-OSC_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH11",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH2",
+      "label": "CTP_INT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH6",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH8",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH9",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI0",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI6",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI8",
+      "label": "INT_MFX_IRQ_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PI9",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ0",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ11",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ15",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ6",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ8",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PJ9",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PK0",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PK1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PK2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PK3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PK4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PK5",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PK6",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PK7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_OCTOSPI1_VS_octo",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LED1",
+        "pin": "PG13",
+        "color": null
+      }
+    ],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

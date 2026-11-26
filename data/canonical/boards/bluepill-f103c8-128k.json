@@ -1,0 +1,819 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "BluePill F103C8 (128k)",
+    "slug": "bluepill-f103c8-128k",
+    "vendor": "Generic",
+    "family": null,
+    "kind": "third_party",
+    "batch": 1,
+    "url": "http://www.st.com/content/st_com/en/products/microcontrollers/stm32-32-bit-arm-cortex-mcus/stm32f1-series/stm32f103/stm32f103c8.html",
+    "source": "platform-ststm32",
+    "variants": [
+      "bluepill_f103c8_128k"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F103C(8-B)Tx",
+    "family": "STM32F1",
+    "package": "LQFP48",
+    "flash_bytes": 65536,
+    "ram_bytes": 20480,
+    "f_cpu_hz": 72000000
+  },
+  "headers": [
+    {
+      "name": "J1",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "PB12",
+          "names": [
+            "PB12",
+            "arduino:D28"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "PB13",
+          "names": [
+            "PB13",
+            "arduino:D29"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "PB14",
+          "names": [
+            "PB14",
+            "arduino:D30"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "PB15",
+          "names": [
+            "PB15",
+            "arduino:D31"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "PA8",
+          "names": [
+            "PA8",
+            "arduino:D8"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "PA9",
+          "names": [
+            "PA9",
+            "arduino:D9"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "PA10",
+          "names": [
+            "PA10",
+            "arduino:D10"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "PA11",
+          "names": [
+            "PA11",
+            "arduino:D11"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": "PA12",
+          "names": [
+            "PA12",
+            "arduino:D12"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 10,
+          "pn": "PA15",
+          "names": [
+            "PA15",
+            "arduino:D15"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 11,
+          "pn": "PB3",
+          "names": [
+            "PB3",
+            "arduino:D19"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 12,
+          "pn": "PB4",
+          "names": [
+            "PB4",
+            "arduino:D20"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 13,
+          "pn": "PB5",
+          "names": [
+            "PB5",
+            "arduino:D21"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 14,
+          "pn": "PB6",
+          "names": [
+            "PB6",
+            "arduino:D22"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 15,
+          "pn": "PB7",
+          "names": [
+            "PB7",
+            "arduino:D23"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 16,
+          "pn": "PB8",
+          "names": [
+            "PB8",
+            "arduino:D24"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 17,
+          "pn": "PB9",
+          "names": [
+            "PB9",
+            "arduino:D25"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 18,
+          "pn": "5V",
+          "names": [
+            "5V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 19,
+          "pn": "GND",
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 20,
+          "pn": "3V3",
+          "names": [
+            "3V3"
+          ],
+          "power": true,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "J2",
+      "pins": [
+        {
+          "position": 40,
+          "pn": "GND",
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 39,
+          "pn": "GND",
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 38,
+          "pn": "3V3",
+          "names": [
+            "3V3"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 37,
+          "pn": "RST",
+          "names": [
+            "RST"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 36,
+          "pn": "PB11",
+          "names": [
+            "PB11",
+            "arduino:D27"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 35,
+          "pn": "PB10",
+          "names": [
+            "PB10",
+            "arduino:D26"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 34,
+          "pn": "PB1",
+          "names": [
+            "PB1",
+            "arduino:A9"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 33,
+          "pn": "PB0",
+          "names": [
+            "PB0",
+            "arduino:A8"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 32,
+          "pn": "PA7",
+          "names": [
+            "PA7",
+            "arduino:A7"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 31,
+          "pn": "PA6",
+          "names": [
+            "PA6",
+            "arduino:A6"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 30,
+          "pn": "PA5",
+          "names": [
+            "PA5",
+            "arduino:A5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 29,
+          "pn": "PA4",
+          "names": [
+            "PA4",
+            "arduino:A4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 28,
+          "pn": "PA3",
+          "names": [
+            "PA3",
+            "arduino:A3"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 27,
+          "pn": "PA2",
+          "names": [
+            "PA2",
+            "arduino:A2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 26,
+          "pn": "PA1",
+          "names": [
+            "PA1",
+            "arduino:A1"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 25,
+          "pn": "PA0",
+          "names": [
+            "PA0",
+            "arduino:A0"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 24,
+          "pn": "PC15",
+          "names": [
+            "PC15",
+            "arduino:D34"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 23,
+          "pn": "PC14",
+          "names": [
+            "PC14",
+            "arduino:D33"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 22,
+          "pn": "PC13",
+          "names": [
+            "PC13",
+            "arduino:D32"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 21,
+          "pn": "VBat",
+          "names": [
+            "VBat"
+          ],
+          "power": true,
+          "af": []
+        }
+      ]
+    }
+  ],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": {
+      "width": 23.1,
+      "height": 53.5
+    },
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": "kicad_footprint",
+    "pads": [
+      {
+        "number": 1,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 0.0,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 2,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 2.54,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 3,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 5.08,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 4,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 7.62,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 5,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 10.16,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 6,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 12.7,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 7,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 15.24,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 8,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 17.78,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 9,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 20.32,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 10,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 22.86,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 11,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 25.4,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 12,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 27.94,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 13,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 30.48,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 14,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 33.02,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 15,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 35.56,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 16,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 38.1,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 17,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 40.64,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 18,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 43.18,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 19,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 45.72,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 20,
+        "kind": "thru_hole",
+        "x": 0.0,
+        "y": 48.26,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 40,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 0.0,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 39,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 2.54,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 38,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 5.08,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 37,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 7.62,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 36,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 10.16,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 35,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 12.7,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 34,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 15.24,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 33,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 17.78,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 32,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 20.32,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 31,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 22.86,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 30,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 25.4,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 29,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 27.94,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 28,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 30.48,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 27,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 33.02,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 26,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 35.56,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 25,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 38.1,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 24,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 40.64,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 23,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 43.18,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 22,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 45.72,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      },
+      {
+        "number": 21,
+        "kind": "thru_hole",
+        "x": 15.24,
+        "y": 48.26,
+        "drill_mm": 1.0,
+        "pitch_mm": 2.54
+      }
+    ],
+    "models": [
+      "YAAJ_BluePill_PinHeaders_H_SWD_cp.wrl",
+      "YAAJ_BluePill_PinHeaders_No_SWD_cp.wrl",
+      "YAAJ_BluePill_PinHeaders_V_SWD_cp.wrl",
+      "YAAJ_BluePill_PinSockets_H_SWD_cp.wrl",
+      "YAAJ_BluePill_PinSockets_No_SWD_cp.wrl",
+      "YAAJ_BluePill_PinSockets_V_SWD_cp.wrl"
+    ]
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": "Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": "Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null
+    },
+    "arduino": {
+      "source": "Arduino_Core_STM32",
+      "commit": "0bac153da08281138042177087090a120abcc971",
+      "license": "BSD-3-Clause (per-file)"
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0",
+      "none stated (Kicad-STM32)",
+      "BSD-3-Clause (STM32duino)"
+    ],
+    "physical": "none stated (Kicad-STM32)"
+  }
+}

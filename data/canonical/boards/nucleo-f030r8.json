@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-F030R8",
+    "slug": "nucleo-f030r8",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-64",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://developer.mbed.org/platforms/ST-Nucleo-F030R8/",
+    "source": "ioc",
+    "variants": [
+      "A00_Nucleo_NUCLEO-F030R8_STM32F030R8_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F030R8Tx",
+    "family": "STM32F0",
+    "package": "LQFP64",
+    "flash_bytes": 65536,
+    "ram_bytes": 8192,
+    "f_cpu_hz": 48000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "TMS",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "TCK",
+      "kind": "debug",
+      "af": [
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": "USART_TX",
+      "kind": "uart",
+      "af": [
+        [
+          "TIM15",
+          "CH1",
+          0
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": "USART_RX",
+      "kind": "uart",
+      "af": [
+        [
+          "TIM15",
+          "CH2",
+          0
+        ],
+        [
+          "USART2",
+          "RX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA5",
+      "label": "LD2 [Green Led]",
+      "kind": "led",
+      "af": [
+        [
+          "SPI1",
+          "SCK",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "PC13",
+      "label": "B1 [Blue PushButton]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF0-OSC_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF1-OSC_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD2",
+        "pin": "PA5",
+        "color": "green"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PC13",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

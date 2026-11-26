@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32VLDISCOVERY",
+    "slug": "stm32vldiscovery",
+    "vendor": "STMicroelectronics",
+    "family": "Discovery",
+    "kind": "discovery",
+    "batch": 3,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "C10_Discovery_STM32VLDISCOVERY_STM32F100RB_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F100R(8-B)Tx",
+    "family": "STM32F1",
+    "package": "LQFP64",
+    "flash_bytes": 65536,
+    "ram_bytes": 8192,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA0-WKUP",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13",
+      "label": "TMS_SWDIO",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "TCK_SWCLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC8",
+      "label": "LD4 [Blue]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC9",
+      "label": "LD3 [Green]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD0-OSC_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD1-OSC_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

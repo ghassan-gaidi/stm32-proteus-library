@@ -1,0 +1,13 @@
+position,pn,silkscreen,arduino,morpho,power,af
+,PA13,TMS,,,,
+,PA14,TCK,,,,
+,PA2,USART_TX,,,,
+,PA3,USART_RX,,,,
+,PA5,LD2 [Green Led],,,,
+,PB3,SWO,,,,
+,PC13-TAMPER-RTC,B1 [Blue PushButton],,,,
+,PC14-OSC32_IN,,,,,
+,PC15-OSC32_OUT,,,,,
+,PD0-OSC_IN,,,,,
+,PD1-OSC_OUT,,,,,
+,VP_SYS_VS_Systick,,,,,

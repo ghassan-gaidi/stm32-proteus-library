@@ -1,0 +1,349 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-G0B1RE",
+    "slug": "nucleo-g0b1re",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-64",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://www.st.com/en/evaluation-tools/nucleo-g0b1re.html",
+    "source": "ioc",
+    "variants": [
+      "M03_Nucleo_NUCLEO-G0B1RE_STM32G0B1RE_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32G0B1R(B-C-E)Tx",
+    "family": "STM32G0",
+    "package": "LQFP64",
+    "flash_bytes": 131072,
+    "ram_bytes": 147456,
+    "f_cpu_hz": 64000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "TMS",
+      "kind": "debug",
+      "af": [
+        [
+          "LPUART2",
+          "RX",
+          10
+        ],
+        [
+          "USB",
+          "NOE",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PA14-BOOT0",
+      "label": "TCK",
+      "kind": "debug",
+      "af": [
+        [
+          "LPUART2",
+          "TX",
+          10
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": "USART2_TX [STLK_TX]",
+      "kind": "uart",
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          7
+        ],
+        [
+          "LPUART1",
+          "TX",
+          6
+        ],
+        [
+          "SPI1",
+          "I2S_SD",
+          0
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          0
+        ],
+        [
+          "TIM15",
+          "CH1",
+          5
+        ],
+        [
+          "TIM2",
+          "CH3",
+          2
+        ],
+        [
+          "UCPD1",
+          "FRSTX1",
+          4
+        ],
+        [
+          "UCPD1",
+          "FRSTX2",
+          4
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": "USART2_RX [STLK_RX]",
+      "kind": "uart",
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          6
+        ],
+        [
+          "SPI2",
+          "I2S_MCK",
+          0
+        ],
+        [
+          "SPI2",
+          "MISO",
+          0
+        ],
+        [
+          "TIM15",
+          "CH2",
+          5
+        ],
+        [
+          "TIM2",
+          "CH4",
+          2
+        ],
+        [
+          "UCPD2",
+          "FRSTX1",
+          4
+        ],
+        [
+          "UCPD2",
+          "FRSTX2",
+          4
+        ],
+        [
+          "USART2",
+          "RX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA5",
+      "label": "LED_GREEN",
+      "kind": "led",
+      "af": [
+        [
+          "CEC",
+          "CEC",
+          1
+        ],
+        [
+          "LPTIM2",
+          "ETR",
+          5
+        ],
+        [
+          "SPI1",
+          "I2S_CK",
+          0
+        ],
+        [
+          "SPI1",
+          "SCK",
+          0
+        ],
+        [
+          "TIM2",
+          "CH1",
+          2
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ],
+        [
+          "UCPD1",
+          "FRSTX1",
+          6
+        ],
+        [
+          "UCPD1",
+          "FRSTX2",
+          6
+        ],
+        [
+          "USART3",
+          "TX",
+          4
+        ],
+        [
+          "USART6",
+          "RX",
+          3
+        ]
+      ]
+    },
+    {
+      "pin": "PC13",
+      "label": "B1 [blue push button]",
+      "kind": "button",
+      "af": [
+        [
+          "TIM1",
+          "BK",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PC14-OSC32_IN (PC14)",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM1",
+          "BK2",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PC15-OSC32_OUT (PC15)",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC32_EN",
+          0
+        ],
+        [
+          "RCC",
+          "OSC_EN",
+          1
+        ],
+        [
+          "TIM15",
+          "BK",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PF0-OSC_IN (PF0)",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM14",
+          "CH1",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LED_GREEN",
+        "pin": "PA5",
+        "color": null
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PC13",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

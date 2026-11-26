@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32L100C-DISCO",
+    "slug": "stm32l100c-disco",
+    "vendor": "STMicroelectronics",
+    "family": "Discovery",
+    "kind": "discovery",
+    "batch": 3,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "D10_Discovery_STM32L100C-DISCO_STM32L100RC_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32L100RCTx",
+    "family": "STM32L1",
+    "package": "LQFP64",
+    "flash_bytes": 262144,
+    "ram_bytes": 16384,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA0-WKUP1",
+      "label": "B1 [Blue PushButton]",
+      "kind": "button",
+      "af": [
+        [
+          "RTC",
+          "TAMP2",
+          0
+        ],
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "USART2",
+          "CTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA13",
+      "label": "SWDIO",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "SWCLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB3",
+      "label": "SWO",
+      "kind": "debug",
+      "af": [
+        [
+          "LCD",
+          "SEG7",
+          11
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "SPI3",
+          "I2S_CK",
+          6
+        ],
+        [
+          "SPI3",
+          "SCK",
+          6
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "PC14-OSC32_IN",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC32_IN",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "PC15-OSC32_OUT",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC32_OUT",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "PC8",
+      "label": "LD4 [Blue Led]",
+      "kind": "led",
+      "af": [
+        [
+          "LCD",
+          "SEG26",
+          11
+        ],
+        [
+          "TIM3",
+          "CH3",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PC9",
+      "label": "LD3 [Green Led]",
+      "kind": "led",
+      "af": [
+        [
+          "LCD",
+          "SEG27",
+          11
+        ],
+        [
+          "TIM3",
+          "CH4",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PH0-OSC_IN",
+      "label": "PH0-OSC_IN",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC_IN",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "PH1-OSC_OUT",
+      "label": "PH1-OSC_OUT",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC_OUT",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD4",
+        "pin": "PC8",
+        "color": "blue"
+      },
+      {
+        "name": "LD3",
+        "pin": "PC9",
+        "color": "green"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PA0-WKUP1",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

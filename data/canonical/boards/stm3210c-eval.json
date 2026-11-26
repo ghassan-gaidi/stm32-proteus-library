@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM3210C-EVAL",
+    "slug": "stm3210c-eval",
+    "vendor": "STMicroelectronics",
+    "family": "Evaluation",
+    "kind": "evaluation",
+    "batch": 3,
+    "url": "https://www.st.com/en/evaluation-tools/stm3210c-eval.html",
+    "source": "ioc",
+    "variants": [
+      "E10_Evaluation_Board_STM3210C-EVAL_STM32F107VC_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F107V(B-C)Tx",
+    "family": "STM32F1",
+    "package": "LQFP100",
+    "flash_bytes": 131072,
+    "ram_bytes": 65536,
+    "f_cpu_hz": 72000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "OSC_IN",
+      "label": "OSC_IN",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "OSC_OUT",
+      "label": "OSC_OUT",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA0-WKUP",
+      "label": "MII_CRS [DP83848_CRS]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA1",
+      "label": "MII_RX_CLK [DP83848_RX_CLK]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA10",
+      "label": "USB_ID",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA11",
+      "label": "USB_DM",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": "USB_DP",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13",
+      "label": "TMS/SWDIO",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "TCK/SWCLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA15",
+      "label": "TDI",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": "MII_MDIO [DP83848_MDIO]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": "MII_COL [DP83848_COL]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA4",
+      "label": "MicroSDCard_CS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA6",
+      "label": "IDD_Measurement",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA8",
+      "label": "MCO [DP83848_X1]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA9",
+      "label": "USB_VBUS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB11",
+      "label": "MII_TX_EN [DP83848_TX_EN]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB12",
+      "label": "MII_TXD0/I2S_CMD [DP83848_TXD_0/CS43L22_LRCK]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB13",
+      "label": "MII_TXD1/I2S_CK [DP83848_TXD_1/CS43L22_SCLK]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB14",
+      "label": "IO_Expander_INT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB15",
+      "label": "I2S_DIN [CS43L22_SDIN]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB2",
+      "label": "LCD_CS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB3",
+      "label": "TDO",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB6",
+      "label": "I2C1_SCK [STMPE811_SCLK]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB7",
+      "label": "I2C1_SDA [STMPE811_SDA]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB8",
+      "label": "MII_TXD3 [DP83848_TXD_3]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB9",
+      "label": "User_Button [B3 Blue Button]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC1",
+      "label": "MII_MDC [DP83848_MDC]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC10",
+      "label": "SPI3_SCK [LCD_SCL]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC11",
+      "label": "SPI3_MISO [LCD_SDO]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC12",
+      "label": "SPI3_MOSI [LCD_SDI]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC13-TAMPER-RTC",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "PC14-OSC32_IN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "PC15-OSC32_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC2",
+      "label": "MII_TXD2 [DP83848_TXD_2]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC3",
+      "label": "MII_TX_CLK [DP83848_TX_CLK]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC4",
+      "label": "Potentiometer [RV1]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC5",
+      "label": "VBAT_Voltage_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC6",
+      "label": "I2S_MCK [CS43L22_MCLK]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC9",
+      "label": "USB_PowerSwitchOn [STMPS2141_EN]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD0",
+      "label": "CAN1_RX [SN65HVD230_R]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD1",
+      "label": "CAN1_TX [SN65HVD230_D]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD10",
+      "label": "MII_RXD1 [DP83848_RXD_1]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD11",
+      "label": "MII_RXD2 [DP83848_RXD_2]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD12",
+      "label": "MII_RXD3 [DP83848_RXD_3]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD13",
+      "label": "LED2 [LD2 Orange Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PD3",
+      "label": "LED3 [LD3 Red Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PD4",
+      "label": "LED4 [LD4 Blue Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PD5",
+      "label": "USART2_TX [ST3241E_T2IN]",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PD6",
+      "label": "USART2_RX [ST3241EB_R3OUT]",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PD7",
+      "label": "LED1 [LD1 Green Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PD8",
+      "label": "MII_RX_DV [DP83848_RX_DV]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD9",
+      "label": "MII_RXD0 [DP83848_RXD_0]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE0",
+      "label": "MicroSDCard_Detection",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE1",
+      "label": "USB_OverCurrent [STMPS2141_FAULT]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE2",
+      "label": "TRACE_CK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE3",
+      "label": "TRACE_D0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE4",
+      "label": "TRACE_D1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE5",
+      "label": "TRACE_D2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE6",
+      "label": "TRACE_D3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_USB_HOST_VS_USB_HOST_CDC_FS",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LED2",
+        "pin": "PD13",
+        "color": "orange"
+      },
+      {
+        "name": "LED3",
+        "pin": "PD3",
+        "color": "red"
+      },
+      {
+        "name": "LED4",
+        "pin": "PD4",
+        "color": "blue"
+      },
+      {
+        "name": "LED1",
+        "pin": "PD7",
+        "color": "green"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "User_Button",
+        "pin": "PB9",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

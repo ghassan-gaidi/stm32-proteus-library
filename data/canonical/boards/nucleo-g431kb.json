@@ -1,0 +1,341 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-G431KB",
+    "slug": "nucleo-g431kb",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-32",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://www.st.com/en/evaluation-tools/nucleo-g431kb.html",
+    "source": "ioc",
+    "variants": [
+      "M40_Nucleo_NUCLEO-G431KB_STM32G431KB_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32G431K(6-8-B)Tx",
+    "family": "STM32G4",
+    "package": "LQFP32",
+    "flash_bytes": 32768,
+    "ram_bytes": 32768,
+    "f_cpu_hz": 170000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "T_SWDIO",
+      "kind": "debug",
+      "af": [
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "SAI1",
+          "SD_B",
+          13
+        ],
+        [
+          "TIM16",
+          "CH1N",
+          1
+        ],
+        [
+          "TIM4",
+          "CH3",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA14",
+      "label": "T_SWCLK",
+      "kind": "gpio",
+      "af": [
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          6
+        ],
+        [
+          "TIM8",
+          "CH2",
+          5
+        ],
+        [
+          "USART2",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": "USART2_TX [ST-LINKV3E_VCP_RX]",
+      "kind": "uart",
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          8
+        ],
+        [
+          "LPUART1",
+          "TX",
+          12
+        ],
+        [
+          "TIM15",
+          "CH1",
+          9
+        ],
+        [
+          "TIM2",
+          "CH3",
+          1
+        ],
+        [
+          "UCPD1",
+          "FRSTX1",
+          14
+        ],
+        [
+          "UCPD1",
+          "FRSTX2",
+          14
+        ],
+        [
+          "USART2",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": "USART2_RX [ST-LINKV3E_VCP_TX]",
+      "kind": "uart",
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          12
+        ],
+        [
+          "SAI1",
+          "CK1",
+          3
+        ],
+        [
+          "SAI1",
+          "MCLK_A",
+          13
+        ],
+        [
+          "TIM15",
+          "CH2",
+          9
+        ],
+        [
+          "TIM2",
+          "CH4",
+          1
+        ],
+        [
+          "USART2",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB3",
+      "label": "T_SWO",
+      "kind": "gpio",
+      "af": [
+        [
+          "CRS",
+          "SYNC",
+          3
+        ],
+        [
+          "SAI1",
+          "SCK_B",
+          14
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "SPI3",
+          "I2S_CK",
+          6
+        ],
+        [
+          "SPI3",
+          "SCK",
+          6
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "TIM3",
+          "ETR",
+          10
+        ],
+        [
+          "TIM4",
+          "ETR",
+          2
+        ],
+        [
+          "TIM8",
+          "CH1N",
+          4
+        ],
+        [
+          "USART2",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB8-BOOT0",
+      "label": "LD2 [green]",
+      "kind": "gpio",
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          8
+        ],
+        [
+          "FDCAN1",
+          "RX",
+          9
+        ],
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "SAI1",
+          "CK1",
+          3
+        ],
+        [
+          "SAI1",
+          "MCLK_A",
+          14
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          12
+        ],
+        [
+          "TIM16",
+          "CH1",
+          1
+        ],
+        [
+          "TIM4",
+          "CH3",
+          2
+        ],
+        [
+          "TIM8",
+          "CH2",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

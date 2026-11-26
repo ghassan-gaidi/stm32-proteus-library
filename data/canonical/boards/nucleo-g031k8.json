@@ -1,0 +1,218 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-G031K8",
+    "slug": "nucleo-g031k8",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-32",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://www.st.com/en/evaluation-tools/nucleo-g031k8.html",
+    "source": "ioc",
+    "variants": [
+      "M02_Nucleo_NUCLEO-G031K8_STM32G031K8_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32G031K(4-6-8)Tx",
+    "family": "STM32G0",
+    "package": "LQFP32",
+    "flash_bytes": 16384,
+    "ram_bytes": 8192,
+    "f_cpu_hz": 64000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "T_JTMS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA14-BOOT0",
+      "label": "T_JTCK",
+      "kind": "gpio",
+      "af": [
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": "T_VCP_TX",
+      "kind": "gpio",
+      "af": [
+        [
+          "LPUART1",
+          "TX",
+          6
+        ],
+        [
+          "SPI1",
+          "I2S_SD",
+          0
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          0
+        ],
+        [
+          "TIM2",
+          "CH3",
+          2
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": "T_VCP_RX",
+      "kind": "gpio",
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          6
+        ],
+        [
+          "SPI2",
+          "MISO",
+          0
+        ],
+        [
+          "TIM2",
+          "CH4",
+          2
+        ],
+        [
+          "USART2",
+          "RX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PC14-OSC32_IN (PC14)",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM1",
+          "BK2",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PC15-OSC32_OUT (PC15)",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC32_EN",
+          0
+        ],
+        [
+          "RCC",
+          "OSC_EN",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PC6",
+      "label": "LD3 [Green]",
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM2",
+          "CH3",
+          2
+        ],
+        [
+          "TIM3",
+          "CH1",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PF2 - NRST",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

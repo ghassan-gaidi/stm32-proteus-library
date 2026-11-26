@@ -1,0 +1,367 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-WBA52CG",
+    "slug": "nucleo-wba52cg",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "JB0_Nucleo_NUCLEO-WBA52CG_STM32WBA52CGU_TrustZoneEnabled_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WBA52CGUx",
+    "family": "STM32WBA",
+    "package": "UFQFPN48",
+    "flash_bytes": 1048576,
+    "ram_bytes": 131072,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "OSC_IN",
+      "label": "RCC_OSC_IN",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "OSC_OUT",
+      "label": "RCC_OSC_OUT",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA13 (JTMS/SWDIO)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA14 (JTCK/SWCLK)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA8",
+      "label": "USART1_RX",
+      "kind": "uart",
+      "af": [
+        [
+          "LPTIM1",
+          "CH2",
+          2
+        ],
+        [
+          "RCC",
+          "MCO",
+          0
+        ],
+        [
+          "SPI3",
+          "RDY",
+          6
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "TSC",
+          "G1_IO1",
+          9
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB11",
+      "label": "LD2",
+      "kind": "gpio",
+      "af": [
+        [
+          "LPTIM1",
+          "CH1",
+          0
+        ],
+        [
+          "LPTIM1",
+          "ETR",
+          2
+        ],
+        [
+          "LPUART1",
+          "TX",
+          8
+        ]
+      ]
+    },
+    {
+      "pin": "PB12",
+      "label": "USART1_TX",
+      "kind": "uart",
+      "af": [
+        [
+          "SPI1",
+          "RDY",
+          5
+        ],
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ],
+        [
+          "TIM3",
+          "ETR",
+          14
+        ],
+        [
+          "TSC",
+          "SYNC",
+          9
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB4 (NJTRST)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PB6",
+      "label": "B2",
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ],
+        [
+          "TSC",
+          "G5_IO3",
+          9
+        ]
+      ]
+    },
+    {
+      "pin": "PB7",
+      "label": "B3",
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM1",
+          "CH4N",
+          1
+        ],
+        [
+          "TSC",
+          "G5_IO2",
+          9
+        ]
+      ]
+    },
+    {
+      "pin": "PB8",
+      "label": "LD3",
+      "kind": "gpio",
+      "af": [
+        [
+          "LPTIM1",
+          "ETR",
+          0
+        ],
+        [
+          "SPI3",
+          "MOSI",
+          6
+        ],
+        [
+          "TIM1",
+          "CH1",
+          1
+        ],
+        [
+          "TIM16",
+          "CH1N",
+          14
+        ],
+        [
+          "TIM3",
+          "ETR",
+          2
+        ],
+        [
+          "TSC",
+          "G2_IO4",
+          9
+        ],
+        [
+          "USART2",
+          "RX",
+          3
+        ]
+      ]
+    },
+    {
+      "pin": "PC13",
+      "label": "B1",
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM1",
+          "BKIN2",
+          2
+        ],
+        [
+          "TSC",
+          "G5_IO1",
+          9
+        ]
+      ]
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "RCC_OSC32_IN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "RCC_OSC32_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_CORTEX_M33_NS_VS_Hclk",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_GTZC_S_VS_GTZC_Enable",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_ICACHE_VS_ICACHE",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_ICACHE_VS_SECURE_ICACHE_REG",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_PWR_VS_SECSignals",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SAU_VS_SAU",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_S_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

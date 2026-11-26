@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-WBA65RI",
+    "slug": "nucleo-wba65ri",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "JB5_Nucleo_NUCLEO-WBA65RI_STM32WBA65RIV7_TrustZoneEnabled_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WBA65RIVx",
+    "family": "STM32WBA",
+    "package": "VFQFPN68_SMPS_USB",
+    "flash_bytes": 2097152,
+    "ram_bytes": 524288,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "OSC_IN",
+      "label": "OSC_IN",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "OSC_OUT",
+      "label": "OSC_OUT",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA11",
+      "label": "VCP2_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": "VCP2_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13(JTMS/SWDIO)",
+      "label": "JTMS/SWDIO",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14(JTCK/SWCLK)",
+      "label": "JTCK/SWCLK",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA15(JTDI)",
+      "label": "VCP2_RTS",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA8",
+      "label": "VCP1_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB12",
+      "label": "VCP1_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB15",
+      "label": "VCP2_CTS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB3(JTDO/TRACESWO)",
+      "label": "JTDO/SWO",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PB4(NJTRST)",
+      "label": "B3",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PB8",
+      "label": "LD3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC13",
+      "label": "B1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "OSC32_IN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "OSC32_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC4",
+      "label": "LD2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC5",
+      "label": "B2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD6",
+      "label": "USB_FS_P",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD7",
+      "label": "USB_FS_N",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD8",
+      "label": "LD1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_CORTEX_M33_NS_VS_Hclk",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_CORTEX_M33_S_VS_Hclk",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_GTZC_S_VS_GTZC_Enable",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_ICACHE_VS_ICACHE",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_ICACHE_VS_SECURE_ICACHE_REG",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_MEMORYMAP_VS_MEMORYMAP",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_PWR_VS_SECSignals",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SAU_VS_SAU",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_S_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

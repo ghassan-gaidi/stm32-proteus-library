@@ -1,0 +1,649 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32F3348-DISCO",
+    "slug": "stm32f3348-disco",
+    "vendor": "STMicroelectronics",
+    "family": "Discovery",
+    "kind": "discovery",
+    "batch": 3,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "C31_Discovery_STM32F3348-DISCO_STM32F334C8_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F334C(4-6-8)Tx",
+    "family": "STM32F3",
+    "package": "LQFP48",
+    "flash_bytes": 16384,
+    "ram_bytes": 12288,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA0",
+      "label": "B1 [Blue PushButton]",
+      "kind": "button",
+      "af": [
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          1
+        ],
+        [
+          "TSC",
+          "G1_IO1",
+          3
+        ],
+        [
+          "USART2",
+          "CTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA1",
+      "label": "Vin_Sense [Buck/Boost Converter]",
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM15",
+          "CH1N",
+          9
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "TSC",
+          "G1_IO2",
+          3
+        ],
+        [
+          "USART2",
+          "DE",
+          7
+        ],
+        [
+          "USART2",
+          "RTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA10",
+      "label": "N2_Drive [Buck/Boost Converter]",
+      "kind": "gpio",
+      "af": [
+        [
+          "COMP6",
+          "OUT",
+          8
+        ],
+        [
+          "HRTIM1",
+          "CHB1",
+          13
+        ],
+        [
+          "TIM1",
+          "CH3",
+          6
+        ],
+        [
+          "TIM17",
+          "BKIN",
+          1
+        ],
+        [
+          "TIM2",
+          "CH4",
+          10
+        ],
+        [
+          "TSC",
+          "G4_IO2",
+          3
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA11",
+      "label": "P2_Drive [Buck/Boost Converter]",
+      "kind": "gpio",
+      "af": [
+        [
+          "CAN",
+          "RX",
+          9
+        ],
+        [
+          "HRTIM1",
+          "CHB2",
+          13
+        ],
+        [
+          "TIM1",
+          "BKIN2",
+          12
+        ],
+        [
+          "TIM1",
+          "CH1N",
+          6
+        ],
+        [
+          "TIM1",
+          "CH4",
+          11
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA13",
+      "label": "SWDIO",
+      "kind": "debug",
+      "af": [
+        [
+          "TIM16",
+          "CH1N",
+          1
+        ],
+        [
+          "TSC",
+          "G4_IO3",
+          3
+        ],
+        [
+          "USART3",
+          "CTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA14",
+      "label": "SWCLK",
+      "kind": "gpio",
+      "af": [
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          6
+        ],
+        [
+          "TSC",
+          "G4_IO4",
+          3
+        ],
+        [
+          "USART2",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": "Vout_Sense [Buck/Boost Converter]",
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM15",
+          "CH2",
+          9
+        ],
+        [
+          "TIM2",
+          "CH4",
+          1
+        ],
+        [
+          "TSC",
+          "G1_IO4",
+          3
+        ],
+        [
+          "USART2",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA8",
+      "label": "P1_Drive [Buck/Boost Converter]",
+      "kind": "gpio",
+      "af": [
+        [
+          "HRTIM1",
+          "CHA1",
+          13
+        ],
+        [
+          "RCC",
+          "MCO",
+          0
+        ],
+        [
+          "TIM1",
+          "CH1",
+          6
+        ],
+        [
+          "USART1",
+          "CK",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA9",
+      "label": "N1_Drive [Buck/Boost Converter]",
+      "kind": "gpio",
+      "af": [
+        [
+          "HRTIM1",
+          "CHA2",
+          13
+        ],
+        [
+          "TIM1",
+          "CH2",
+          6
+        ],
+        [
+          "TIM15",
+          "BKIN",
+          9
+        ],
+        [
+          "TIM2",
+          "CH3",
+          10
+        ],
+        [
+          "TSC",
+          "G4_IO1",
+          3
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB0",
+      "label": "BK_Sense [Led Buck Converter]",
+      "kind": "led",
+      "af": [
+        [
+          "TIM1",
+          "CH2N",
+          6
+        ],
+        [
+          "TIM3",
+          "CH3",
+          2
+        ],
+        [
+          "TSC",
+          "G3_IO2",
+          3
+        ]
+      ]
+    },
+    {
+      "pin": "PB12",
+      "label": "BK_Drive [Led Buck Converter]",
+      "kind": "led",
+      "af": [
+        [
+          "HRTIM1",
+          "CHC1",
+          13
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          6
+        ],
+        [
+          "TSC",
+          "G6_IO2",
+          3
+        ],
+        [
+          "USART3",
+          "CK",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB14",
+      "label": "RC [Buck/Boost Converter]",
+      "kind": "gpio",
+      "af": [
+        [
+          "HRTIM1",
+          "CHD1",
+          13
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          6
+        ],
+        [
+          "TIM15",
+          "CH1",
+          1
+        ],
+        [
+          "TSC",
+          "G6_IO4",
+          3
+        ],
+        [
+          "USART3",
+          "DE",
+          7
+        ],
+        [
+          "USART3",
+          "RTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB6",
+      "label": "LD_U [LD3 Red Led]",
+      "kind": "led",
+      "af": [
+        [
+          "HRTIM1",
+          "EEV4",
+          13
+        ],
+        [
+          "HRTIM1",
+          "SCIN",
+          12
+        ],
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "TIM16",
+          "CH1N",
+          1
+        ],
+        [
+          "TSC",
+          "G5_IO3",
+          3
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB7",
+      "label": "LD_D [LD6 Blue Led]",
+      "kind": "led",
+      "af": [
+        [
+          "HRTIM1",
+          "EEV3",
+          13
+        ],
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "TIM17",
+          "CH1N",
+          1
+        ],
+        [
+          "TIM3",
+          "CH4",
+          10
+        ],
+        [
+          "TSC",
+          "G5_IO4",
+          3
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB8",
+      "label": "LD_L [LD4 Orange Led]",
+      "kind": "led",
+      "af": [
+        [
+          "CAN",
+          "RX",
+          9
+        ],
+        [
+          "HRTIM1",
+          "EEV8",
+          13
+        ],
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          12
+        ],
+        [
+          "TIM16",
+          "CH1",
+          1
+        ],
+        [
+          "TSC",
+          "SYNC",
+          3
+        ],
+        [
+          "USART3",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB9",
+      "label": "LD_R [LD5 Green Led]",
+      "kind": "led",
+      "af": [
+        [
+          "CAN",
+          "TX",
+          9
+        ],
+        [
+          "COMP2",
+          "OUT",
+          8
+        ],
+        [
+          "HRTIM1",
+          "EEV5",
+          13
+        ],
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "TIM17",
+          "CH1",
+          1
+        ],
+        [
+          "USART3",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PF0 / OSC_IN",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PF1 / OSC_OUT",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "BK_Sense",
+        "pin": "PB0",
+        "color": null
+      },
+      {
+        "name": "BK_Drive",
+        "pin": "PB12",
+        "color": null
+      },
+      {
+        "name": "LD_U",
+        "pin": "PB6",
+        "color": "red"
+      },
+      {
+        "name": "LD_D",
+        "pin": "PB7",
+        "color": "blue"
+      },
+      {
+        "name": "LD_L",
+        "pin": "PB8",
+        "color": "orange"
+      },
+      {
+        "name": "LD_R",
+        "pin": "PB9",
+        "color": "green"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PA0",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

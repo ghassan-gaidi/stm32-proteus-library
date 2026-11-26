@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "WeAct Studio MiniSTM32H743VITX",
+    "slug": "weact-studio-ministm32h743vitx",
+    "vendor": "WeAct Studio",
+    "family": null,
+    "kind": "third_party",
+    "batch": 1,
+    "url": "https://github.com/WeActStudio/MiniSTM32H7xx",
+    "source": "platform-ststm32",
+    "variants": [
+      "weact_mini_h743vitx"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32H743VITx",
+    "family": "STM32H7",
+    "package": "LQFP100",
+    "flash_bytes": 2097152,
+    "ram_bytes": 884736,
+    "f_cpu_hz": 480000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}

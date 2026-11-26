@@ -1,0 +1,189 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-F042K6",
+    "slug": "nucleo-f042k6",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-32",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://developer.mbed.org/platforms/ST-Nucleo-F042K6/",
+    "source": "ioc",
+    "variants": [
+      "A04_Nucleo_NUCLEO-F042K6_STM32F042K6_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F042K(4-6)Tx",
+    "family": "STM32F0",
+    "package": "LQFP32",
+    "flash_bytes": 16384,
+    "ram_bytes": 6144,
+    "f_cpu_hz": 48000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "SWDIO",
+      "kind": "debug",
+      "af": [
+        [
+          "USB",
+          "NOE",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PA14",
+      "label": "SWCLK",
+      "kind": "gpio",
+      "af": [
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA15",
+      "label": "VCP_RX",
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "I2S_WS",
+          0
+        ],
+        [
+          "SPI1",
+          "NSS",
+          0
+        ],
+        [
+          "TIM2",
+          "CH1",
+          2
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ],
+        [
+          "USART2",
+          "RX",
+          1
+        ],
+        [
+          "USB",
+          "NOE",
+          5
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": "VCP_TX",
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM2",
+          "CH3",
+          2
+        ],
+        [
+          "TSC",
+          "G1_IO3",
+          3
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PB14",
+      "label": "LD3 [Red]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF0-OSC_IN",
+      "label": "MCO",
+      "kind": "gpio",
+      "af": [
+        [
+          "CRS",
+          "SYNC",
+          0
+        ],
+        [
+          "I2C1",
+          "SDA",
+          1
+        ]
+      ]
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

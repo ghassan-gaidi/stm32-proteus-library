@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-U3C5ZI-Q",
+    "slug": "nucleo-u3c5zi-q",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-144",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "B61_Nucleo_NUCLEO-U3C5ZI-Q_STM32U3C5ZIxQ_TrustZoneEnabled_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32U3C5ZITxQ",
+    "family": "STM32U3",
+    "package": "LQFP144",
+    "flash_bytes": 2097152,
+    "ram_bytes": 655360,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA10",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA11",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13 (JTMS/SWDIO)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA14 (JTCK/SWCLK)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA15 (JTDI)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA9",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB3 (JTDO/TRACESWO)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PC13",
+      "label": "USER_BUTTON",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN (PC14)",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT (PC15)",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC2",
+      "label": "VSENSE(ADC2_IN1)",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF12",
+      "label": "VBUS_DET",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF8",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_ADC2_TempSens_Input",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_GTZC_S_VS_GTZC_Enable",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_ICACHE_VS_ICACHE",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_ICACHE_VS_SECURE_ICACHE_REG",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_PWR_VS_DBSignals",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_PWR_VS_LPOM",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_PWR_VS_SECSignals",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_S_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [
+      {
+        "name": "USER_BUTTON",
+        "pin": "PC13",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

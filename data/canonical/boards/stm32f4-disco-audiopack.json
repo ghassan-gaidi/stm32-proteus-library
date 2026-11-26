@@ -1,0 +1,1160 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32F4-DISCO-AudioPack",
+    "slug": "stm32f4-disco-audiopack",
+    "vendor": "STMicroelectronics",
+    "family": "Discovery",
+    "kind": "discovery",
+    "batch": 3,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "J01_Discovery_STM32F4-DISCO-AudioPack_STM32F407V_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F407V(E-G)Tx",
+    "family": "STM32F4",
+    "package": "LQFP100",
+    "flash_bytes": 524288,
+    "ram_bytes": 131072,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA0-WKUP",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "ETH",
+          "CRS",
+          11
+        ],
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          1
+        ],
+        [
+          "TIM5",
+          "CH1",
+          2
+        ],
+        [
+          "TIM8",
+          "ETR",
+          3
+        ],
+        [
+          "UART4",
+          "TX",
+          8
+        ],
+        [
+          "USART2",
+          "CTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA1",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "ETH",
+          "REF_CLK",
+          11
+        ],
+        [
+          "ETH",
+          "RX_CLK",
+          11
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "TIM5",
+          "CH2",
+          2
+        ],
+        [
+          "UART4",
+          "RX",
+          8
+        ],
+        [
+          "USART2",
+          "RTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA10",
+      "label": "OTG_FS_ID",
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "D1",
+          13
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ],
+        [
+          "USB_OTG_FS",
+          "ID",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA11",
+      "label": "OTG_FS_DM",
+      "kind": "gpio",
+      "af": [
+        [
+          "CAN1",
+          "RX",
+          9
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USB_OTG_FS",
+          "DM",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA12",
+      "label": "OTG_FS_DP",
+      "kind": "gpio",
+      "af": [
+        [
+          "CAN1",
+          "TX",
+          9
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ],
+        [
+          "USB_OTG_FS",
+          "DP",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA13",
+      "label": "SWDIO",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "SWCLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "ETH",
+          "MDIO",
+          11
+        ],
+        [
+          "TIM2",
+          "CH3",
+          1
+        ],
+        [
+          "TIM5",
+          "CH3",
+          2
+        ],
+        [
+          "TIM9",
+          "CH1",
+          3
+        ],
+        [
+          "USART2",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "ETH",
+          "COL",
+          11
+        ],
+        [
+          "TIM2",
+          "CH4",
+          1
+        ],
+        [
+          "TIM5",
+          "CH4",
+          2
+        ],
+        [
+          "TIM9",
+          "CH2",
+          3
+        ],
+        [
+          "USART2",
+          "RX",
+          7
+        ],
+        [
+          "USB_OTG_HS",
+          "ULPI_D0",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA4",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "HSYNC",
+          13
+        ],
+        [
+          "SPI1",
+          "NSS",
+          5
+        ],
+        [
+          "SPI3",
+          "I2S_WS",
+          6
+        ],
+        [
+          "SPI3",
+          "NSS",
+          6
+        ],
+        [
+          "USART2",
+          "CK",
+          7
+        ],
+        [
+          "USB_OTG_HS",
+          "SOF",
+          12
+        ]
+      ]
+    },
+    {
+      "pin": "PA5",
+      "label": "SPI1_SCK [LIS302DL_SCL/SPC]",
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          1
+        ],
+        [
+          "TIM8",
+          "CH1N",
+          3
+        ],
+        [
+          "USB_OTG_HS",
+          "ULPI_CK",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA6",
+      "label": "SPI1_MISO [LIS302DL_SDO]",
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "PIXCLK",
+          13
+        ],
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          1
+        ],
+        [
+          "TIM13",
+          "CH1",
+          9
+        ],
+        [
+          "TIM3",
+          "CH1",
+          2
+        ],
+        [
+          "TIM8",
+          "BKIN",
+          3
+        ]
+      ]
+    },
+    {
+      "pin": "PA7",
+      "label": "SPI1_MOSI [LIS302DL_SDA/SDI/SDO]",
+      "kind": "gpio",
+      "af": [
+        [
+          "ETH",
+          "CRS_DV",
+          11
+        ],
+        [
+          "ETH",
+          "RX_DV",
+          11
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "CH1N",
+          1
+        ],
+        [
+          "TIM14",
+          "CH1",
+          9
+        ],
+        [
+          "TIM3",
+          "CH2",
+          2
+        ],
+        [
+          "TIM8",
+          "CH1N",
+          3
+        ]
+      ]
+    },
+    {
+      "pin": "PA9",
+      "label": "VBUS_FS",
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "D0",
+          13
+        ],
+        [
+          "I2C3",
+          "SMBA",
+          4
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB10",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "ETH",
+          "RX_ER",
+          11
+        ],
+        [
+          "I2C2",
+          "SCL",
+          4
+        ],
+        [
+          "SPI2",
+          "I2S_CK",
+          5
+        ],
+        [
+          "SPI2",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH3",
+          1
+        ],
+        [
+          "USART3",
+          "TX",
+          7
+        ],
+        [
+          "USB_OTG_HS",
+          "ULPI_D3",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PB12",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "CAN2",
+          "RX",
+          9
+        ],
+        [
+          "ETH",
+          "TXD0",
+          11
+        ],
+        [
+          "I2C2",
+          "SMBA",
+          4
+        ],
+        [
+          "SPI2",
+          "I2S_WS",
+          5
+        ],
+        [
+          "SPI2",
+          "NSS",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          1
+        ],
+        [
+          "USART3",
+          "CK",
+          7
+        ],
+        [
+          "USB_OTG_HS",
+          "ID",
+          12
+        ],
+        [
+          "USB_OTG_HS",
+          "ULPI_D5",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PB2",
+      "label": "BOOT1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB3",
+      "label": "SWO",
+      "kind": "debug",
+      "af": [
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "SPI3",
+          "I2S_CK",
+          6
+        ],
+        [
+          "SPI3",
+          "SCK",
+          6
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PB6",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "CAN2",
+          "TX",
+          9
+        ],
+        [
+          "DCMI",
+          "D5",
+          13
+        ],
+        [
+          "I2C1",
+          "SCL",
+          4
+        ],
+        [
+          "TIM4",
+          "CH1",
+          2
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB7",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "VSYNC",
+          13
+        ],
+        [
+          "FSMC",
+          "NL",
+          12
+        ],
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "TIM4",
+          "CH2",
+          2
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PC0",
+      "label": "OTG_FS_PowerSwitchOn",
+      "kind": "gpio",
+      "af": [
+        [
+          "USB_OTG_HS",
+          "ULPI_STP",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PC10",
+      "label": "I2S3_SCK [CS43L22_SCLK]",
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "D8",
+          13
+        ],
+        [
+          "SDIO",
+          "D2",
+          12
+        ],
+        [
+          "SPI3",
+          "I2S_CK",
+          6
+        ],
+        [
+          "SPI3",
+          "SCK",
+          6
+        ],
+        [
+          "UART4",
+          "TX",
+          8
+        ],
+        [
+          "USART3",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PC12",
+      "label": "I2S3_SD [CS43L22_SDIN]",
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "D9",
+          13
+        ],
+        [
+          "SDIO",
+          "CK",
+          12
+        ],
+        [
+          "SPI3",
+          "I2S_SD",
+          6
+        ],
+        [
+          "SPI3",
+          "MOSI",
+          6
+        ],
+        [
+          "UART5",
+          "TX",
+          8
+        ],
+        [
+          "USART3",
+          "CK",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "PC14-OSC32_IN",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC32_IN",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "PC15-OSC32_OUT",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC32_OUT",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "PC2",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "ETH",
+          "TXD2",
+          11
+        ],
+        [
+          "SPI2",
+          "I2S_ext_SD",
+          6
+        ],
+        [
+          "SPI2",
+          "MISO",
+          5
+        ],
+        [
+          "USB_OTG_HS",
+          "ULPI_DIR",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PC3",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "ETH",
+          "TX_CLK",
+          11
+        ],
+        [
+          "SPI2",
+          "I2S_SD",
+          5
+        ],
+        [
+          "SPI2",
+          "MOSI",
+          5
+        ],
+        [
+          "USB_OTG_HS",
+          "ULPI_NXT",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PC7",
+      "label": "I2S3_MCK [CS43L22_MCLK]",
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "D1",
+          13
+        ],
+        [
+          "SDIO",
+          "D7",
+          12
+        ],
+        [
+          "SPI3",
+          "I2S_MCK",
+          6
+        ],
+        [
+          "TIM3",
+          "CH2",
+          2
+        ],
+        [
+          "TIM8",
+          "CH2",
+          3
+        ],
+        [
+          "USART6",
+          "RX",
+          8
+        ]
+      ]
+    },
+    {
+      "pin": "PD12",
+      "label": "LD4 [Green Led]",
+      "kind": "led",
+      "af": [
+        [
+          "FSMC",
+          "A17",
+          12
+        ],
+        [
+          "FSMC",
+          "ALE",
+          12
+        ],
+        [
+          "TIM4",
+          "CH1",
+          2
+        ],
+        [
+          "USART3",
+          "RTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PD13",
+      "label": "LD3 [Orange Led]",
+      "kind": "led",
+      "af": [
+        [
+          "FSMC",
+          "A18",
+          12
+        ],
+        [
+          "TIM4",
+          "CH2",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PD14",
+      "label": "LD5 [Red Led]",
+      "kind": "led",
+      "af": [
+        [
+          "FSMC",
+          "D0",
+          12
+        ],
+        [
+          "FSMC",
+          "DA0",
+          12
+        ],
+        [
+          "TIM4",
+          "CH3",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PD15",
+      "label": "LD6 [Blue Led]",
+      "kind": "led",
+      "af": [
+        [
+          "FSMC",
+          "D1",
+          12
+        ],
+        [
+          "FSMC",
+          "DA1",
+          12
+        ],
+        [
+          "TIM4",
+          "CH4",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PD2",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "D11",
+          13
+        ],
+        [
+          "SDIO",
+          "CMD",
+          12
+        ],
+        [
+          "TIM3",
+          "ETR",
+          2
+        ],
+        [
+          "UART5",
+          "RX",
+          8
+        ]
+      ]
+    },
+    {
+      "pin": "PD3",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "FSMC",
+          "CLK",
+          12
+        ],
+        [
+          "USART2",
+          "CTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PD4",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "FSMC",
+          "NOE",
+          12
+        ],
+        [
+          "USART2",
+          "RTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PD5",
+      "label": "OTG_FS_OverCurrent",
+      "kind": "gpio",
+      "af": [
+        [
+          "FSMC",
+          "NWE",
+          12
+        ],
+        [
+          "USART2",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PD6",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "FSMC",
+          "NWAIT",
+          12
+        ],
+        [
+          "USART2",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PE1",
+      "label": "MEMS_INT2 [LIS302DL_INT2]",
+      "kind": "gpio",
+      "af": [
+        [
+          "DCMI",
+          "D3",
+          13
+        ],
+        [
+          "FSMC",
+          "NBL1",
+          12
+        ]
+      ]
+    },
+    {
+      "pin": "PE3",
+      "label": "CS_I2C/SPI [LIS302DL_CS_I2C/SPI]",
+      "kind": "gpio",
+      "af": [
+        [
+          "FSMC",
+          "A19",
+          12
+        ]
+      ]
+    },
+    {
+      "pin": "PH0-OSC_IN",
+      "label": "PH0-OSC_IN",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC_IN",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "PH1-OSC_OUT",
+      "label": "PH1-OSC_OUT",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "OSC_OUT",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "VP_STMicroelectronics.Equalizer_VS_Audio_ST_0.0.5",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD4",
+        "pin": "PD12",
+        "color": "green"
+      },
+      {
+        "name": "LD3",
+        "pin": "PD13",
+        "color": "orange"
+      },
+      {
+        "name": "LD5",
+        "pin": "PD14",
+        "color": "red"
+      },
+      {
+        "name": "LD6",
+        "pin": "PD15",
+        "color": "blue"
+      }
+    ],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

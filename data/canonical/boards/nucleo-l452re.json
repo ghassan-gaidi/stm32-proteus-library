@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-L452RE",
+    "slug": "nucleo-l452re",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-64",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://www.st.com/en/evaluation-tools/nucleo-l452re.html",
+    "source": "ioc",
+    "variants": [
+      "B42_Nucleo_NUCLEO-L452RE_STM32L452RE_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32L452R(C-E)Tx",
+    "family": "STM32L4",
+    "package": "LQFP64",
+    "flash_bytes": 262144,
+    "ram_bytes": 163840,
+    "f_cpu_hz": 80000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "TMS",
+      "kind": "debug",
+      "af": [
+        [
+          "SAI1",
+          "SD_B",
+          13
+        ],
+        [
+          "USB",
+          "NOE",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA14",
+      "label": "TCK",
+      "kind": "debug",
+      "af": [
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "I2C4",
+          "SMBA",
+          5
+        ],
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": "USART_TX",
+      "kind": "uart",
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          12
+        ],
+        [
+          "LPUART1",
+          "TX",
+          8
+        ],
+        [
+          "QUADSPI",
+          "BK1_NCS",
+          10
+        ],
+        [
+          "TIM15",
+          "CH1",
+          14
+        ],
+        [
+          "TIM2",
+          "CH3",
+          1
+        ],
+        [
+          "USART2",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": "USART_RX",
+      "kind": "uart",
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          8
+        ],
+        [
+          "QUADSPI",
+          "CLK",
+          10
+        ],
+        [
+          "SAI1",
+          "MCLK_A",
+          13
+        ],
+        [
+          "TIM15",
+          "CH2",
+          14
+        ],
+        [
+          "TIM2",
+          "CH4",
+          1
+        ],
+        [
+          "USART2",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA5",
+      "label": "LD4 [green Led]",
+      "kind": "led",
+      "af": [
+        [
+          "DFSDM1",
+          "CKOUT",
+          6
+        ],
+        [
+          "LPTIM2",
+          "ETR",
+          14
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH1",
+          1
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PB3",
+      "label": "SWO",
+      "kind": "debug",
+      "af": [
+        [
+          "SAI1",
+          "SCK_B",
+          13
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "SPI3",
+          "SCK",
+          6
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PC13",
+      "label": "B1 [Blue PushButton]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC14/OSC32_IN",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PC15/OSC32_OUT",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PH0/OSC_IN",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PH1/OSC_OUT",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD4",
+        "pin": "PA5",
+        "color": "green"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PC13",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

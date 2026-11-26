@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32WL43E-DK",
+    "slug": "stm32wl43e-dk",
+    "vendor": "STMicroelectronics",
+    "family": "Discovery",
+    "kind": "discovery",
+    "batch": 3,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "K06_Discovery_STM32WL43E-DK_STM32WL43REV6_TrustZoneEnabled_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WL43REVx",
+    "family": "STM32WL4",
+    "package": "VFQFPN68",
+    "flash_bytes": 524288,
+    "ram_bytes": 81920,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "OSC_IN",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "OSC_OUT",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA1",
+      "label": "USART1_TX",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": "LCSC_LCA1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA15",
+      "label": "USART1_RX",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB2",
+      "label": "LCSC_LCT1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB4",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB8",
+      "label": "LCSC_LCB2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC0",
+      "label": "LCSC_LCC2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC13",
+      "label": "B4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15",
+      "label": "B5",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD0",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD1",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD2",
+      "label": "B1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_COMP1_VS_DACOUT1",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_CORTEX_M33_NS_VS_Hclk",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_CORTEX_M33_S_VS_Hclk",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_DAC1_VS_DACI1",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_GTZC_S_VS_GTZC_Enable",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_ICACHE_VS_ICACHE",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_ICACHE_VS_SECURE_ICACHE_REG",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_LCSC_VS_LCSC",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_PWR_VS_SECSignals",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_S_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

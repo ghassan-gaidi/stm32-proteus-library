@@ -2,17 +2,11 @@
 resources/
 data/raw/
 
-# Generated pipeline outputs (reproduce with `bash scripts/rebuild.sh`)
+# Legacy build dirs
 build/
 out/
 dist/
 generated/
-data/normalized/
-data/canonical/boards/
-data/canonical/mcus/
-gen/
-dxf/
-validation/*.log
 
 # Python
 __pycache__/

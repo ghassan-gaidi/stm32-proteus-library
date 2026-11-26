@@ -1,0 +1,854 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "part_number": "STM32WL33K8VxX",
+    "slug": "stm32wl33k8vxx",
+    "st_ref_name": "STM32WL33K8VxX",
+    "family": "STM32WL3",
+    "line": "STM32WLx3",
+    "package": "VFQFPN32",
+    "core": "ARM Cortex-M0+",
+    "frequency_mhz": null,
+    "part_aliases": [
+      "STM32WL33K8VXX"
+    ],
+    "source": "STM32_open_pin_data"
+  },
+  "memory": {
+    "flash_bytes": 65536,
+    "ram_bytes": 16384,
+    "flash_options_bytes": [
+      65536
+    ]
+  },
+  "af": {},
+  "pins": [
+    {
+      "position": 1,
+      "name": "PA2",
+      "name_base": "PA2",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC1_VINM2",
+          "af": null
+        },
+        {
+          "name": "DEBUG_SWDIO",
+          "af": null
+        },
+        {
+          "name": "I2S3_MCK",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG1",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP14",
+          "af": null
+        },
+        {
+          "name": "TIM16_CH1",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH1",
+          "af": null
+        },
+        {
+          "name": "USART1_CK",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "name": "PA3",
+      "name_base": "PA3",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC1_VINP2",
+          "af": null
+        },
+        {
+          "name": "DEBUG_SWCLK",
+          "af": null
+        },
+        {
+          "name": "I2S3_CK",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG2",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP15",
+          "af": null
+        },
+        {
+          "name": "SPI3_SCK",
+          "af": null
+        },
+        {
+          "name": "TIM16_CH1N",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH2",
+          "af": null
+        },
+        {
+          "name": "USART1_DE",
+          "af": null
+        },
+        {
+          "name": "USART1_RTS",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "name": "VDD_1",
+      "name_base": "VDD_1",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": 4,
+      "name": "PA0",
+      "name_base": "PA0",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2C1_SCL",
+          "af": null
+        },
+        {
+          "name": "LCD_COM4",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG12",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP12",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH3",
+          "af": null
+        },
+        {
+          "name": "USART1_CTS",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "name": "PA11",
+      "name_base": "PA11",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2S3_SD",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG5",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_RX_SEQUENCE",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_TX_CLOCK",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP11",
+          "af": null
+        },
+        {
+          "name": "RCC_MCO",
+          "af": null
+        },
+        {
+          "name": "SPI3_MOSI",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "name": "PA10",
+      "name_base": "PA10",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2S3_MCK",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG4",
+          "af": null
+        },
+        {
+          "name": "LPUART1_CTS",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_TX_DATA",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_TX_SEQUENCE",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP10",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "name": "PA9",
+      "name_base": "PA9",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2S3_WS",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG3",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP9",
+          "af": null
+        },
+        {
+          "name": "RTC_OUT",
+          "af": null
+        },
+        {
+          "name": "SPI3_NSS",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH4",
+          "af": null
+        },
+        {
+          "name": "USART1_TX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "name": "PA8",
+      "name_base": "PA8",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "LCD_COM0",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_RX_SEQUENCE",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP8",
+          "af": null
+        },
+        {
+          "name": "RTC_OUT",
+          "af": null
+        },
+        {
+          "name": "RTC_TAMP1",
+          "af": null
+        },
+        {
+          "name": "RTC_TS",
+          "af": null
+        },
+        {
+          "name": "SPI3_MISO",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH3",
+          "af": null
+        },
+        {
+          "name": "USART1_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "name": "PB6",
+      "name_base": "PB6",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "COMP1_OUT",
+          "af": null
+        },
+        {
+          "name": "I2C1_SCL",
+          "af": null
+        },
+        {
+          "name": "I2S3_CK",
+          "af": null
+        },
+        {
+          "name": "LCD_COM7",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG15",
+          "af": null
+        },
+        {
+          "name": "LPUART1_TX",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP6",
+          "af": null
+        },
+        {
+          "name": "SPI3_SCK",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH3",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "name": "PB12",
+      "name_base": "PB12",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "LPUART1_CTS",
+          "af": null
+        },
+        {
+          "name": "RCC_LCO",
+          "af": null
+        },
+        {
+          "name": "RCC_OSC32_OUT",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH3",
+          "af": null
+        },
+        {
+          "name": "USART1_DE",
+          "af": null
+        },
+        {
+          "name": "USART1_RTS",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "name": "PB13",
+      "name_base": "PB13",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "RCC_OSC32_IN",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH4",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "name": "PB14",
+      "name_base": "PB14",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2C1_SMBA",
+          "af": null
+        },
+        {
+          "name": "LCD_COM3",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_TX_SEQUENCE",
+          "af": null
+        },
+        {
+          "name": "PWR_PVD_IN",
+          "af": null
+        },
+        {
+          "name": "RCC_MCO",
+          "af": null
+        },
+        {
+          "name": "TIM2_ETR",
+          "af": null
+        },
+        {
+          "name": "USART1_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "name": "PB15",
+      "name_base": "PB15",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "COMP1_OUT",
+          "af": null
+        },
+        {
+          "name": "LCD_VLCD",
+          "af": null
+        },
+        {
+          "name": "USART1_TX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "name": "RX_LPAWUR",
+      "name_base": "RX_LPAWUR",
+      "type": "Reset",
+      "signals": []
+    },
+    {
+      "position": 16,
+      "name": "EXTGND",
+      "name_base": "EXTGND",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": 17,
+      "name": "TX_HP",
+      "name_base": "TX_HP",
+      "type": "Reset",
+      "signals": []
+    },
+    {
+      "position": 18,
+      "name": "TX",
+      "name_base": "TX",
+      "type": "Reset",
+      "signals": []
+    },
+    {
+      "position": 19,
+      "name": "VDDRF",
+      "name_base": "VDDRF",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": 20,
+      "name": "OSCOUT",
+      "name_base": "OSCOUT",
+      "type": "MonoIO",
+      "signals": [
+        {
+          "name": "RCC_OSC_OUT",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "name": "OSCIN",
+      "name_base": "OSCIN",
+      "type": "MonoIO",
+      "signals": [
+        {
+          "name": "RCC_OSC_IN",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "name": "PA1",
+      "name_base": "PA1",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2C1_SDA",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG0",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP13",
+          "af": null
+        },
+        {
+          "name": "TIM16_BRK",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH4",
+          "af": null
+        },
+        {
+          "name": "USART1_TX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "name": "PB7",
+      "name_base": "PB7",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2C1_SDA",
+          "af": null
+        },
+        {
+          "name": "I2S3_SD",
+          "af": null
+        },
+        {
+          "name": "LCD_COM2",
+          "af": null
+        },
+        {
+          "name": "LPUART1_RX",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP7",
+          "af": null
+        },
+        {
+          "name": "RF_ACTIVITY",
+          "af": null
+        },
+        {
+          "name": "SPI3_MOSI",
+          "af": null
+        },
+        {
+          "name": "TIM2_ETR",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 24,
+      "name": "NRST",
+      "name_base": "NRST",
+      "type": "Reset",
+      "signals": []
+    },
+    {
+      "position": 25,
+      "name": "VDDSD",
+      "name_base": "VDDSD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": 26,
+      "name": "VLXSD",
+      "name_base": "VLXSD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": 27,
+      "name": "VSSSD",
+      "name_base": "VSSSD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": 28,
+      "name": "VFBSD",
+      "name_base": "VFBSD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": 29,
+      "name": "VCAP",
+      "name_base": "VCAP",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": 30,
+      "name": "PB0",
+      "name_base": "PB0",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC1_VINM1",
+          "af": null
+        },
+        {
+          "name": "COMP1_INM",
+          "af": null
+        },
+        {
+          "name": "LCD_COM1",
+          "af": null
+        },
+        {
+          "name": "LPUART1_DE",
+          "af": null
+        },
+        {
+          "name": "LPUART1_RTS",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_ANTENNA_SWITCH",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP0",
+          "af": null
+        },
+        {
+          "name": "TIM16_CH1",
+          "af": null
+        },
+        {
+          "name": "USART1_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 31,
+      "name": "PB1",
+      "name_base": "PB1",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC1_VINP1",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "DEBUG_SWDIO",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG6",
+          "af": null
+        },
+        {
+          "name": "LCSC_LCA",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_RX_DATA",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP1",
+          "af": null
+        },
+        {
+          "name": "TIM16_CH1N",
+          "af": null
+        },
+        {
+          "name": "USART1_CK",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": 32,
+      "name": "PB2",
+      "name_base": "PB2",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC1_VINM0",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "DEBUG_SWCLK",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG7",
+          "af": null
+        },
+        {
+          "name": "LCSC_LCT",
+          "af": null
+        },
+        {
+          "name": "MRSUBG_RX_CLOCK",
+          "af": null
+        },
+        {
+          "name": "PWR_WKUP2",
+          "af": null
+        },
+        {
+          "name": "TIM16_BRK",
+          "af": null
+        },
+        {
+          "name": "USART1_DE",
+          "af": null
+        },
+        {
+          "name": "USART1_RTS",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "memory": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "af": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ]
+  }
+}

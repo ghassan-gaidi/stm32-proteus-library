@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "P-NUCLEO-WB55-USBDongle",
+    "slug": "p-nucleo-wb55-usbdongle",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "J00_Nucleo_P-NUCLEO-WB55-USBDongle_STM32WB55C_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WB55CGUx",
+    "family": "STM32WB",
+    "package": "UFQFPN48",
+    "flash_bytes": 1048576,
+    "ram_bytes": 262144,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "OSC_IN",
+      "label": "RCC_OSC_IN",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "OSC_OUT",
+      "label": "RCC_OSC_OUT",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA10",
+      "label": "B1 [Push Button]",
+      "kind": "button",
+      "af": [
+        [
+          "CRS",
+          "SYNC",
+          10
+        ],
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "LCD",
+          "COM2",
+          11
+        ],
+        [
+          "SAI1",
+          "D1",
+          3
+        ],
+        [
+          "SAI1",
+          "SD_A",
+          13
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "TIM17",
+          "BKIN",
+          14
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PA11",
+      "label": "USB_DM",
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "BKIN2",
+          12
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART1",
+          "NSS",
+          7
+        ],
+        [
+          "USB",
+          "DM",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA12",
+      "label": "USB_DP",
+      "kind": "gpio",
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          8
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          5
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ],
+        [
+          "USB",
+          "DP",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA13",
+      "label": "JTMS",
+      "kind": "gpio",
+      "af": [
+        [
+          "SAI1",
+          "SD_B",
+          13
+        ],
+        [
+          "USB",
+          "NOE",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA14",
+      "label": "JTCK",
+      "kind": "gpio",
+      "af": [
+        [
+          "I2C1",
+          "SMBA",
+          4
+        ],
+        [
+          "LCD",
+          "SEG5",
+          11
+        ],
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ]
+      ]
+    },
+    {
+      "pin": "PA4",
+      "label": "LD1 [Blue Led]",
+      "kind": "led",
+      "af": [
+        [
+          "LCD",
+          "SEG5",
+          11
+        ],
+        [
+          "LPTIM2",
+          "OUT",
+          14
+        ],
+        [
+          "SAI1",
+          "FS_B",
+          13
+        ],
+        [
+          "SPI1",
+          "NSS",
+          5
+        ]
+      ]
+    },
+    {
+      "pin": "PB0",
+      "label": "LD2 [Green Led]",
+      "kind": "led",
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          12
+        ]
+      ]
+    },
+    {
+      "pin": "PB1",
+      "label": "LD3 [Red Led]",
+      "kind": "led",
+      "af": [
+        [
+          "LPTIM2",
+          "IN1",
+          14
+        ],
+        [
+          "LPUART1",
+          "DE",
+          8
+        ],
+        [
+          "LPUART1",
+          "RTS",
+          8
+        ]
+      ]
+    },
+    {
+      "pin": "PB3",
+      "label": "JTDO",
+      "kind": "gpio",
+      "af": [
+        [
+          "LCD",
+          "SEG7",
+          11
+        ],
+        [
+          "SAI1",
+          "SCK_B",
+          13
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "USART1",
+          "DE",
+          7
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "RCC_OSC32_IN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "RCC_OSC32_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD1",
+        "pin": "PA4",
+        "color": "blue"
+      },
+      {
+        "name": "LD2",
+        "pin": "PB0",
+        "color": "green"
+      },
+      {
+        "name": "LD3",
+        "pin": "PB1",
+        "color": "red"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PA10",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

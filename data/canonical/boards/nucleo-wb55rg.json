@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-WB55RG",
+    "slug": "nucleo-wb55rg",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "J02_Nucleo_NUCLEO-WB55RG_STM32WB55R_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WB55RGVx",
+    "family": "STM32WB",
+    "package": "VFQFPN68",
+    "flash_bytes": 1048576,
+    "ram_bytes": 262144,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "OSC_IN",
+      "label": "RCC_OSC_IN",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "OSC_OUT",
+      "label": "RCC_OSC_OUT",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA11",
+      "label": "USB_DM",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": "USB_DP",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13",
+      "label": "JTMS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "JTCK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB0",
+      "label": "LD2 [Green Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB1",
+      "label": "LD3 [Red Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB3",
+      "label": "JTDO",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB5",
+      "label": "LD1 [Blue Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB6",
+      "label": "STLINK_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB7",
+      "label": "STLINK_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC13",
+      "label": "SYS_WKUP2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "RCC_OSC32_IN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "RCC_OSC32_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC4",
+      "label": "B1 [Push Button]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PD0",
+      "label": "B2 [Push Button]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PD1",
+      "label": "B3 [Push Button]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD2",
+        "pin": "PB0",
+        "color": "green"
+      },
+      {
+        "name": "LD3",
+        "pin": "PB1",
+        "color": "red"
+      },
+      {
+        "name": "LD1",
+        "pin": "PB5",
+        "color": "blue"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PC4",
+        "function": null
+      },
+      {
+        "name": "B2",
+        "pin": "PD0",
+        "function": null
+      },
+      {
+        "name": "B3",
+        "pin": "PD1",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

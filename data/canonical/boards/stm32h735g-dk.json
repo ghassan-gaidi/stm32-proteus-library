@@ -1,0 +1,916 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32H735G-DK",
+    "slug": "stm32h735g-dk",
+    "vendor": "STMicroelectronics",
+    "family": "Discovery",
+    "kind": "discovery",
+    "batch": 3,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "H76_Discovery_STM32H735G-DK_STM32H735IGK_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32H735IGKx",
+    "family": "STM32H7",
+    "package": "UFBGA176",
+    "flash_bytes": 1048576,
+    "ram_bytes": 577536,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA0",
+      "label": "ARD_D3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA0_C",
+      "label": "ARD_A2",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA1",
+      "label": "RMII_REF_CLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA10",
+      "label": "USB_FS_ID",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA11",
+      "label": "USB_FS_DM",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": "USB_FS_DP",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13(JTMS/SWDIO)",
+      "label": "JTMS",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA14(JTCK/SWCLK)",
+      "label": "JTCK",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA15(JTDI)",
+      "label": "JTDI",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA1_C",
+      "label": "ARD_A3",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": "RMII_MDIO",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": "LCD_B5",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA4",
+      "label": "LCD_VSYNC",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA5",
+      "label": "DAC1_OUT2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA6",
+      "label": "LCD_G2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA7",
+      "label": "RMII_CRS_DV",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA8",
+      "label": "LCD_B3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA9",
+      "label": "USB_FS_VBUS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB0",
+      "label": "LCD_G1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB1",
+      "label": "LCD_G0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB10",
+      "label": "RMII_RX_ER",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB11",
+      "label": "RMII_TX_EN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB12",
+      "label": "RMII_TXD0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB13",
+      "label": "RMII_TXD1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB14",
+      "label": "ARD_D1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB15",
+      "label": "ARD_D0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB2",
+      "label": "OCSPI1_DQS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB3(JTDO/TRACESWO)",
+      "label": "JTDO",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PB4(NJTRST)",
+      "label": "NJTRST",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PB5",
+      "label": "FDCAN2_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB6",
+      "label": "FDCAN2_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB7",
+      "label": "ARD_D9",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB8",
+      "label": "LCD_B6",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB9",
+      "label": "LCD_B7",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC0",
+      "label": "ARD_A0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC1",
+      "label": "RMII_MDC",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC10",
+      "label": "SDIO1_D2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC11",
+      "label": "SDIO1_D3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC12",
+      "label": "SDIO1_CK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC13",
+      "label": "Blue button B2 used for wakeup",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC2",
+      "label": "USER_LED2",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PC2_C",
+      "label": "ARD_A4",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PC3",
+      "label": "USER_LED1",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PC3_C",
+      "label": "ARD_A5",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PC4",
+      "label": "RMII_RXD0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC5",
+      "label": "RMII_RXD1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC6",
+      "label": "LCD_HSYNC",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC7",
+      "label": "LCD_G6",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC8",
+      "label": "SDIO1_D0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC9",
+      "label": "SDIO1_D1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD0",
+      "label": "LCD_B1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD1",
+      "label": "Detectn",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD10",
+      "label": "LCD_DISP",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD11",
+      "label": "OCSPI1_IO0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD12",
+      "label": "OCSPI1_IO1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD13",
+      "label": "OCSPI1_IO3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD14",
+      "label": "STMOD\\#14-PWM",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD15",
+      "label": "ARD_D6",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD2",
+      "label": "SDIO1_CMD",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD3",
+      "label": "LCD_G7",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD4",
+      "label": "OCSPI1_IO4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD5",
+      "label": "OCSPI1_IO5",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD6",
+      "label": "LCD_B2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD7",
+      "label": "OCSPI1_IO7",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD8",
+      "label": "T_VCP_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD9",
+      "label": "T_VCP_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE0",
+      "label": "LCD_R0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE1",
+      "label": "LCD_R6",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE10",
+      "label": "STMOD\\#19",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE11",
+      "label": "LCD_G3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE12",
+      "label": "LCD_B4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE13",
+      "label": "LCD_DE",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE14",
+      "label": "ARD_D5",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE15",
+      "label": "LCD_R7",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE2",
+      "label": "OCSPI1_IO2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE3",
+      "label": "ARD_D8",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE4",
+      "label": "SAI4_D2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE5",
+      "label": "SAI4_CK2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE6",
+      "label": "SAI1_SD_A",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE7",
+      "label": "STMOD\\#17",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE8",
+      "label": "Audio_Int",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE9",
+      "label": "STMOD\\#18",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF0",
+      "label": "OCSPI2_IO0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF1",
+      "label": "OCSPI2_IO1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF10",
+      "label": "OCSPI1_CLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF11",
+      "label": "SPI5_MOSI",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF12",
+      "label": "OCSPI2_DQS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF13",
+      "label": "STMOD\\#20",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF14",
+      "label": "I2C4_SCL",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF15",
+      "label": "I2C4_SDA",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF2",
+      "label": "OCSPI2_IO2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF3",
+      "label": "OCSPI2_IO3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF4",
+      "label": "OCSPI2_CLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF5",
+      "label": "uSD_Detect",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF6",
+      "label": "SAI1_SD_B",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF7",
+      "label": "SAI1_MCLK_B",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF8",
+      "label": "SAI1_SCK_B",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PF9",
+      "label": "SAI1_FS_B",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG0",
+      "label": "OCSPI2_IO4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG1",
+      "label": "OCSPI2_IO5",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG10",
+      "label": "OCSPI2_IO6",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG11",
+      "label": "OCSPI2_IO7",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG12",
+      "label": "OCSPI2_NCS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG13",
+      "label": "USB_FS_OVCR",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG14",
+      "label": "LCD_B0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG15",
+      "label": "LCD_BL_CTRL",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG2",
+      "label": "CTP_INT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG3",
+      "label": "ARD_D2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG4",
+      "label": "ARD_D4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG5",
+      "label": "ARD_D7",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG6",
+      "label": "OCSPI1_NCS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG7",
+      "label": "LCD_CLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG8",
+      "label": "MEMS_LED",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PG9",
+      "label": "OCSPI1_IO6",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH0-OSC_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH1-OSC_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH10",
+      "label": "LCD_R4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH11",
+      "label": "LCD_R5",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH12",
+      "label": "STMOD\\#11-INT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH13",
+      "label": "FDCAN1_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH14",
+      "label": "FDCAN1_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH15",
+      "label": "LCD_G4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH2",
+      "label": "ARD_A1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH3",
+      "label": "LCD_R1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH4",
+      "label": "LCD_G5",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH5",
+      "label": "USB_FS_PWR_EN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH6",
+      "label": "LCD_RST",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH7",
+      "label": "SPI5_MISO",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH8",
+      "label": "LCD_R2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH9",
+      "label": "LCD_R3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_MEMORYMAP_VS_MEMORYMAP",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_OCTOSPI1_VS_octo",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_OCTOSPI2_VS_octo",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "USER_LED2",
+        "pin": "PC2",
+        "color": null
+      },
+      {
+        "name": "USER_LED1",
+        "pin": "PC3",
+        "color": null
+      },
+      {
+        "name": "MEMS_LED",
+        "pin": "PG8",
+        "color": null
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Blue button B2 used for wakeup",
+        "pin": "PC13",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

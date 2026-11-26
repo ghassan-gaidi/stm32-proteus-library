@@ -1,0 +1,647 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-F413ZH",
+    "slug": "nucleo-f413zh",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-144",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://os.mbed.com/platforms/ST-Nucleo-F413ZH/",
+    "source": "ioc",
+    "variants": [
+      "A47_Nucleo_NUCLEO-F413ZH_STM32F413ZH_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F413Z(G-H)Tx",
+    "family": "STM32F4",
+    "package": "LQFP144",
+    "flash_bytes": 1048576,
+    "ram_bytes": 327680,
+    "f_cpu_hz": 100000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA10",
+      "label": "USB_ID",
+      "kind": "gpio",
+      "af": [
+        [
+          "DFSDM2",
+          "DATIN3",
+          3
+        ],
+        [
+          "SPI2",
+          "I2S_SD",
+          5
+        ],
+        [
+          "SPI2",
+          "MOSI",
+          5
+        ],
+        [
+          "SPI5",
+          "I2S_SD",
+          6
+        ],
+        [
+          "SPI5",
+          "MOSI",
+          6
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ],
+        [
+          "USB_OTG_FS",
+          "ID",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA11",
+      "label": "USB_DM",
+      "kind": "gpio",
+      "af": [
+        [
+          "CAN1",
+          "RX",
+          9
+        ],
+        [
+          "DFSDM2",
+          "CKIN5",
+          3
+        ],
+        [
+          "SPI2",
+          "I2S_WS",
+          5
+        ],
+        [
+          "SPI2",
+          "NSS",
+          5
+        ],
+        [
+          "SPI4",
+          "MISO",
+          6
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ],
+        [
+          "UART4",
+          "RX",
+          11
+        ],
+        [
+          "USART1",
+          "CTS",
+          7
+        ],
+        [
+          "USART6",
+          "TX",
+          8
+        ],
+        [
+          "USB_OTG_FS",
+          "DM",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA12",
+      "label": "USB_DP",
+      "kind": "gpio",
+      "af": [
+        [
+          "CAN1",
+          "TX",
+          9
+        ],
+        [
+          "DFSDM2",
+          "DATIN5",
+          3
+        ],
+        [
+          "SPI2",
+          "MISO",
+          5
+        ],
+        [
+          "SPI5",
+          "MISO",
+          6
+        ],
+        [
+          "TIM1",
+          "ETR",
+          1
+        ],
+        [
+          "UART4",
+          "TX",
+          11
+        ],
+        [
+          "USART1",
+          "RTS",
+          7
+        ],
+        [
+          "USART6",
+          "RX",
+          8
+        ],
+        [
+          "USB_OTG_FS",
+          "DP",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA13",
+      "label": "TMS",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "TCK",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA8",
+      "label": "USB_SOF [TP1]",
+      "kind": "gpio",
+      "af": [
+        [
+          "CAN3",
+          "RX",
+          11
+        ],
+        [
+          "DFSDM1",
+          "CKOUT",
+          6
+        ],
+        [
+          "I2C3",
+          "SCL",
+          4
+        ],
+        [
+          "RCC",
+          "MCO_1",
+          0
+        ],
+        [
+          "SDIO",
+          "D1",
+          12
+        ],
+        [
+          "TIM1",
+          "CH1",
+          1
+        ],
+        [
+          "UART7",
+          "RX",
+          8
+        ],
+        [
+          "USART1",
+          "CK",
+          7
+        ],
+        [
+          "USB_OTG_FS",
+          "SOF",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PA9",
+      "label": "USB_VBUS",
+      "kind": "gpio",
+      "af": [
+        [
+          "DFSDM2",
+          "CKIN3",
+          3
+        ],
+        [
+          "I2C3",
+          "SMBA",
+          4
+        ],
+        [
+          "SDIO",
+          "D2",
+          12
+        ],
+        [
+          "SPI2",
+          "I2S_CK",
+          5
+        ],
+        [
+          "SPI2",
+          "SCK",
+          5
+        ],
+        [
+          "TIM1",
+          "CH2",
+          1
+        ],
+        [
+          "USART1",
+          "TX",
+          7
+        ],
+        [
+          "USB_OTG_FS",
+          "VBUS",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PB0",
+      "label": "LD1 [Green]",
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI5",
+          "I2S_CK",
+          6
+        ],
+        [
+          "SPI5",
+          "SCK",
+          6
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          1
+        ],
+        [
+          "TIM3",
+          "CH3",
+          2
+        ],
+        [
+          "TIM8",
+          "CH2N",
+          3
+        ]
+      ]
+    },
+    {
+      "pin": "PB14",
+      "label": "LD3 [Red]",
+      "kind": "gpio",
+      "af": [
+        [
+          "DFSDM1",
+          "DATIN2",
+          8
+        ],
+        [
+          "FMPI2C1",
+          "SDA",
+          4
+        ],
+        [
+          "FSMC",
+          "D0",
+          10
+        ],
+        [
+          "FSMC",
+          "DA0",
+          10
+        ],
+        [
+          "SDIO",
+          "D6",
+          12
+        ],
+        [
+          "SPI2",
+          "I2S_ext_SD",
+          6
+        ],
+        [
+          "SPI2",
+          "MISO",
+          5
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          1
+        ],
+        [
+          "TIM12",
+          "CH1",
+          9
+        ],
+        [
+          "TIM8",
+          "CH2N",
+          3
+        ],
+        [
+          "USART3",
+          "RTS",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB3",
+      "label": "SWO",
+      "kind": "debug",
+      "af": [
+        [
+          "CAN3",
+          "RX",
+          11
+        ],
+        [
+          "FMPI2C1",
+          "SDA",
+          4
+        ],
+        [
+          "I2C2",
+          "SDA",
+          9
+        ],
+        [
+          "SAI1",
+          "SD_A",
+          10
+        ],
+        [
+          "SPI1",
+          "I2S_CK",
+          5
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ],
+        [
+          "SPI3",
+          "I2S_CK",
+          6
+        ],
+        [
+          "SPI3",
+          "SCK",
+          6
+        ],
+        [
+          "TIM2",
+          "CH2",
+          1
+        ],
+        [
+          "UART7",
+          "RX",
+          8
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PB7",
+      "label": "LD2 [Blue]",
+      "kind": "gpio",
+      "af": [
+        [
+          "DFSDM2",
+          "DATIN7",
+          6
+        ],
+        [
+          "FSMC",
+          "NL",
+          12
+        ],
+        [
+          "I2C1",
+          "SDA",
+          4
+        ],
+        [
+          "LPTIM1",
+          "IN2",
+          1
+        ],
+        [
+          "TIM4",
+          "CH2",
+          2
+        ],
+        [
+          "USART1",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PC13",
+      "label": "USER_Btn [B1]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD8",
+      "label": "STLK_RX [STM32F103CBT6_PA3]",
+      "kind": "gpio",
+      "af": [
+        [
+          "FSMC",
+          "D13",
+          12
+        ],
+        [
+          "FSMC",
+          "DA13",
+          12
+        ],
+        [
+          "USART3",
+          "TX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PD9",
+      "label": "STLK_TX [STM32F103CBT6_PA2]",
+      "kind": "gpio",
+      "af": [
+        [
+          "FSMC",
+          "D14",
+          12
+        ],
+        [
+          "FSMC",
+          "DA14",
+          12
+        ],
+        [
+          "USART3",
+          "RX",
+          7
+        ]
+      ]
+    },
+    {
+      "pin": "PG6",
+      "label": "USB_PowerSwitchOn [STMPS2151STR_EN]",
+      "kind": "gpio",
+      "af": [
+        [
+          "QUADSPI",
+          "BK1_NCS",
+          10
+        ]
+      ]
+    },
+    {
+      "pin": "PG7",
+      "label": "USB_OverCurrent [STMPS2151STR_FAULT]",
+      "kind": "gpio",
+      "af": [
+        [
+          "USART6",
+          "CK",
+          8
+        ]
+      ]
+    },
+    {
+      "pin": "PH0 - OSC_IN",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PH1 - OSC_OUT",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

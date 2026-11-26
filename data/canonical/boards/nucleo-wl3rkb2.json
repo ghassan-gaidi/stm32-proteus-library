@@ -1,0 +1,194 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-WL3RKB2",
+    "slug": "nucleo-wl3rkb2",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-32",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "PL3_Nucleo_NUCLEO-WL3RKB2_STM32WL3RKBV6_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WL3RKBVx",
+    "family": "STM32WL3",
+    "package": "VFQFPN32",
+    "flash_bytes": 131072,
+    "ram_bytes": 16384,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA0",
+      "label": "PUSH1_BUTTON",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PA1",
+      "label": "VCP_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA7",
+      "label": "PUSH2_BUTTON",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PB0",
+      "label": "PUSH3_BUTTON",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PB12",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB14",
+      "label": "VCP_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB15",
+      "label": "LED2",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB2",
+      "label": "LED3",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB7",
+      "label": "LED1",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "VP_PWR_VS_SECSignals",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LED2",
+        "pin": "PB15",
+        "color": null
+      },
+      {
+        "name": "LED3",
+        "pin": "PB2",
+        "color": null
+      },
+      {
+        "name": "LED1",
+        "pin": "PB7",
+        "color": null
+      }
+    ],
+    "buttons": [
+      {
+        "name": "PUSH1_BUTTON",
+        "pin": "PA0",
+        "function": null
+      },
+      {
+        "name": "PUSH2_BUTTON",
+        "pin": "PA7",
+        "function": null
+      },
+      {
+        "name": "PUSH3_BUTTON",
+        "pin": "PB0",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

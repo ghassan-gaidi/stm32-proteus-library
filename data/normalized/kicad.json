@@ -1,0 +1,2250 @@
+{
+  "source": "Kicad-STM32",
+  "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+  "license": null,
+  "footprints": {
+    "BlackPill": {
+      "variants": [
+        "YAAJ_BlackPill_1",
+        "YAAJ_BlackPill_2"
+      ],
+      "outline_mm": {
+        "width": 24.7,
+        "height": 58.5
+      },
+      "pads": [
+        {
+          "number": 1,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 2,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 3,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 4,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 5,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 6,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 7,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 8,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 9,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 10,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 11,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 12,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 13,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 14,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 15,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 16,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 17,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 34,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 33,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 32,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 31,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 30,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 29,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 28,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 27,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 26,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 25,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 24,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 23,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 22,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 21,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 20,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 19,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 18,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 40.64,
+          "drill_mm": 1.0
+        }
+      ],
+      "pitch_mm": 2.54,
+      "models": [
+        "YAAJ_BlackPill_PinHeaders_H_SWD_cp.wrl",
+        "YAAJ_BlackPill_PinHeaders_No_SWD_cp.wrl",
+        "YAAJ_BlackPill_PinHeaders_V_SWD_cp.wrl",
+        "YAAJ_BlackPill_PinSockets_H_SWD_cp.wrl",
+        "YAAJ_BlackPill_PinSockets_No_SWD_cp.wrl",
+        "YAAJ_BlackPill_PinSockets_V_SWD_cp.wrl"
+      ]
+    },
+    "BlackPill SWD": {
+      "variants": [
+        "YAAJ_BlackPill_SWD_1",
+        "YAAJ_BlackPill_SWD_2"
+      ],
+      "outline_mm": {
+        "width": 24.7,
+        "height": 58.5
+      },
+      "pads": [
+        {
+          "number": 1,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 2,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 3,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 4,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 5,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 6,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 7,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 8,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 9,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 10,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 11,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 12,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 13,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 14,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 15,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 16,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 17,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 38,
+          "kind": "thru_hole",
+          "x": 5.08,
+          "y": -6.35,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 37,
+          "kind": "thru_hole",
+          "x": 7.62,
+          "y": -6.35,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 36,
+          "kind": "thru_hole",
+          "x": 10.16,
+          "y": -6.35,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 35,
+          "kind": "thru_hole",
+          "x": 12.7,
+          "y": -6.35,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 34,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 33,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 32,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 31,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 30,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 29,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 28,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 27,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 26,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 25,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 24,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 23,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 22,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 21,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 20,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 19,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 18,
+          "kind": "thru_hole",
+          "x": 17.78,
+          "y": 40.64,
+          "drill_mm": 1.0
+        }
+      ],
+      "pitch_mm": 2.54,
+      "models": [
+        "YAAJ_BlackPill_PinHeaders_B_SWD_cp.wrl",
+        "YAAJ_BlackPill_PinSockets_B_SWD_cp.wrl"
+      ]
+    },
+    "BluePill": {
+      "variants": [
+        "YAAJ_BluePill_1",
+        "YAAJ_BluePill_2"
+      ],
+      "outline_mm": {
+        "width": 23.1,
+        "height": 53.5
+      },
+      "pads": [
+        {
+          "number": 1,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 2,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 3,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 4,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 5,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 6,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 7,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 8,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 9,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 10,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 11,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 12,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 13,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 14,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 15,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 16,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 17,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 18,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 43.18,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 19,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 45.72,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 20,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 48.26,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 40,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 39,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 38,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 37,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 36,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 35,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 34,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 33,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 32,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 31,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 30,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 29,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 28,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 27,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 26,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 25,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 24,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 23,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 43.18,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 22,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 45.72,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 21,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 48.26,
+          "drill_mm": 1.0
+        }
+      ],
+      "pitch_mm": 2.54,
+      "models": [
+        "YAAJ_BluePill_PinHeaders_H_SWD_cp.wrl",
+        "YAAJ_BluePill_PinHeaders_No_SWD_cp.wrl",
+        "YAAJ_BluePill_PinHeaders_V_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_H_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_No_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_V_SWD_cp.wrl"
+      ]
+    },
+    "BluePill SWD": {
+      "variants": [
+        "YAAJ_BluePill_SWD_1",
+        "YAAJ_BluePill_SWD_2"
+      ],
+      "outline_mm": {
+        "width": 23.1,
+        "height": 53.5
+      },
+      "pads": [
+        {
+          "number": 1,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 2,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 3,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 4,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 5,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 6,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 7,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 8,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 9,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 10,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 11,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 12,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 13,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 14,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 15,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 16,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 17,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 18,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 43.18,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 19,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 45.72,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 20,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 48.26,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 44,
+          "kind": "thru_hole",
+          "x": 3.81,
+          "y": 44.45,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 43,
+          "kind": "thru_hole",
+          "x": 6.35,
+          "y": 44.45,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 42,
+          "kind": "thru_hole",
+          "x": 8.89,
+          "y": 44.45,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 41,
+          "kind": "thru_hole",
+          "x": 11.43,
+          "y": 44.45,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 40,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 39,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 38,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 37,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 36,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 35,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 34,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 33,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 32,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 31,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 30,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 29,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 28,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 27,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 26,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 25,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 24,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 23,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 43.18,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 22,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 45.72,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 21,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 48.26,
+          "drill_mm": 1.0
+        }
+      ],
+      "pitch_mm": 1.27,
+      "models": [
+        "YAAJ_BluePill_PinHeaders_B_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_B_SWD_cp.wrl"
+      ]
+    },
+    "WeAct BlackPill": {
+      "variants": [
+        "YAAJ_WeAct_BlackPill_2"
+      ],
+      "outline_mm": {
+        "width": 23.1,
+        "height": 53.5
+      },
+      "pads": [
+        {
+          "number": 1,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 2,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 3,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 4,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 5,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 6,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 7,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 8,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 9,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 10,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 11,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 12,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 13,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 14,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 15,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 16,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 17,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 18,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 43.18,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 19,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 45.72,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 20,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 48.26,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 40,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 39,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 38,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 37,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 36,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 35,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 34,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 33,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 32,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 31,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 30,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 29,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 28,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 27,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 26,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 25,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 24,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 23,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 43.18,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 22,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 45.72,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 21,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 48.26,
+          "drill_mm": 1.0
+        }
+      ],
+      "pitch_mm": 2.54,
+      "models": [
+        "YAAJ_BluePill_PinHeaders_H_SWD_cp.wrl",
+        "YAAJ_BluePill_PinHeaders_No_SWD_cp.wrl",
+        "YAAJ_BluePill_PinHeaders_V_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_H_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_No_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_V_SWD_cp.wrl"
+      ]
+    },
+    "WeAct BlackPill SWD": {
+      "variants": [
+        "YAAJ_WeAct_BlackPill_SWD_2"
+      ],
+      "outline_mm": {
+        "width": 23.1,
+        "height": 53.5
+      },
+      "pads": [
+        {
+          "number": 1,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 2,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 3,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 4,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 5,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 6,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 7,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 8,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 9,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 10,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 11,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 12,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 13,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 14,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 15,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 16,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 17,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 18,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 43.18,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 19,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 45.72,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 20,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 48.26,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 44,
+          "kind": "thru_hole",
+          "x": 3.812,
+          "y": 44.449,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 43,
+          "kind": "thru_hole",
+          "x": 6.352,
+          "y": 44.449,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 42,
+          "kind": "thru_hole",
+          "x": 8.892,
+          "y": 44.449,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 41,
+          "kind": "thru_hole",
+          "x": 11.432,
+          "y": 44.449,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 40,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 0.0,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 39,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 2.54,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 38,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 5.08,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 37,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 7.62,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 36,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 10.16,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 35,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 12.7,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 34,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 15.24,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 33,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 17.78,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 32,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 20.32,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 31,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 22.86,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 30,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 25.4,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 29,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 27.94,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 28,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 30.48,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 27,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 33.02,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 26,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 35.56,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 25,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 38.1,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 24,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 40.64,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 23,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 43.18,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 22,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 45.72,
+          "drill_mm": 1.0
+        },
+        {
+          "number": 21,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 48.26,
+          "drill_mm": 1.0
+        }
+      ],
+      "pitch_mm": 1.269,
+      "models": [
+        "YAAJ_BluePill_PinHeaders_H_SWD_cp.wrl",
+        "YAAJ_BluePill_PinHeaders_No_SWD_cp.wrl",
+        "YAAJ_BluePill_PinHeaders_V_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_H_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_No_SWD_cp.wrl",
+        "YAAJ_BluePill_PinSockets_V_SWD_cp.wrl"
+      ]
+    }
+  },
+  "symbols": {
+    "BlackPill": {
+      "file": "YAAJ_BlackPill.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "3V3",
+        "17": "GND",
+        "18": "GND",
+        "19": "PB8",
+        "2": "PB13",
+        "20": "PB9",
+        "21": "PC13",
+        "22": "RST",
+        "23": "PA0",
+        "24": "PA1",
+        "25": "PA2",
+        "26": "PA3",
+        "27": "PA4",
+        "28": "PA5",
+        "29": "PA6",
+        "3": "PB14",
+        "30": "PA7",
+        "31": "PB0",
+        "32": "PB1",
+        "33": "PB10",
+        "34": "PB11",
+        "4": "PB15",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "BlackPill Part Like": {
+      "file": "YAAJ_BlackPill_Part_Like.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "3V3",
+        "17": "GND",
+        "18": "GND",
+        "19": "PB8",
+        "2": "PB13",
+        "20": "PB9",
+        "21": "PC13",
+        "22": "RST",
+        "23": "PA0",
+        "24": "PA1",
+        "25": "PA2",
+        "26": "PA3",
+        "27": "PA4",
+        "28": "PA5",
+        "29": "PA6",
+        "3": "PB14",
+        "30": "PA7",
+        "31": "PB0",
+        "32": "PB1",
+        "33": "PB10",
+        "34": "PB11",
+        "4": "PB15",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "BlackPill Part Like SWD Breakout": {
+      "file": "YAAJ_BlackPill_Part_Like_SWD_Breakout.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "3V3",
+        "17": "GND",
+        "18": "GND",
+        "19": "PB8",
+        "2": "PB13",
+        "20": "PB9",
+        "21": "PC13",
+        "22": "RST",
+        "23": "PA0",
+        "24": "PA1",
+        "25": "PA2",
+        "26": "PA3",
+        "27": "PA4",
+        "28": "PA5",
+        "29": "PA6",
+        "3": "PB14",
+        "30": "PA7",
+        "31": "PB0",
+        "32": "PB1",
+        "33": "PB10",
+        "34": "PB11",
+        "35": "3V3",
+        "36": "SWDIO",
+        "37": "SWCLK",
+        "38": "GND",
+        "4": "PB15",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "BlackPill SWD Breakout": {
+      "file": "YAAJ_BlackPill_SWD_Breakout.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "3V3",
+        "17": "GND",
+        "18": "GND",
+        "19": "PB8",
+        "2": "PB13",
+        "20": "PB9",
+        "21": "PC13",
+        "22": "RST",
+        "23": "PA0",
+        "24": "PA1",
+        "25": "PA2",
+        "26": "PA3",
+        "27": "PA4",
+        "28": "PA5",
+        "29": "PA6",
+        "3": "PB14",
+        "30": "PA7",
+        "31": "PB0",
+        "32": "PB1",
+        "33": "PB10",
+        "34": "PB11",
+        "4": "PB15",
+        "41": "3V3",
+        "42": "SWDIO",
+        "43": "SWDCLK",
+        "44": "GND",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "BluePill": {
+      "file": "YAAJ_BluePill.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "PB8",
+        "17": "PB9",
+        "18": "5V",
+        "19": "GND",
+        "2": "PB13",
+        "20": "3V3",
+        "21": "VBat",
+        "22": "PC13",
+        "23": "PC14",
+        "24": "PC15",
+        "25": "PA0",
+        "26": "PA1",
+        "27": "PA2",
+        "28": "PA3",
+        "29": "PA4",
+        "3": "PB14",
+        "30": "PA5",
+        "31": "PA6",
+        "32": "PA7",
+        "33": "PB0",
+        "34": "PB1",
+        "35": "PB10",
+        "36": "PB11",
+        "37": "RST",
+        "38": "3V3",
+        "39": "GND",
+        "4": "PB15",
+        "40": "GND",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "BluePill Part Like": {
+      "file": "YAAJ_BluePill_Part_Like.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "PB8",
+        "17": "PB9",
+        "18": "5V",
+        "19": "GND",
+        "2": "PB13",
+        "20": "3V3",
+        "21": "VBat",
+        "22": "PC13",
+        "23": "PC14",
+        "24": "PC15",
+        "25": "PA0",
+        "26": "PA1",
+        "27": "PA2",
+        "28": "PA3",
+        "29": "PA4",
+        "3": "PB14",
+        "30": "PA5",
+        "31": "PA6",
+        "32": "PA7",
+        "33": "PB0",
+        "34": "PB1",
+        "35": "PB10",
+        "36": "PB11",
+        "37": "RST",
+        "38": "3V3",
+        "39": "GND",
+        "4": "PB15",
+        "40": "GND",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "BluePill Part Like SWD Breakout": {
+      "file": "YAAJ_BluePill_Part_Like_SWD_Breakout.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "PB8",
+        "17": "PB9",
+        "18": "5V",
+        "19": "GND",
+        "2": "PB13",
+        "20": "3V3",
+        "21": "VBat",
+        "22": "PC13",
+        "23": "PC14",
+        "24": "PC15",
+        "25": "PA0",
+        "26": "PA1",
+        "27": "PA2",
+        "28": "PA3",
+        "29": "PA4",
+        "3": "PB14",
+        "30": "PA5",
+        "31": "PA6",
+        "32": "PA7",
+        "33": "PB0",
+        "34": "PB1",
+        "35": "PB10",
+        "36": "PB11",
+        "37": "RST",
+        "38": "3V3",
+        "39": "GND",
+        "4": "PB15",
+        "40": "GND",
+        "41": "GND",
+        "42": "SWCLK",
+        "43": "SWIO",
+        "44": "3V3",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "BluePill SWD Breakout": {
+      "file": "YAAJ_BluePill_SWD_Breakout.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "PB8",
+        "17": "PB9",
+        "18": "5V",
+        "19": "GND",
+        "2": "PB13",
+        "20": "3V3",
+        "21": "VBat",
+        "22": "PC13",
+        "23": "PC14",
+        "24": "PC15",
+        "25": "PA0",
+        "26": "PA1",
+        "27": "PA2",
+        "28": "PA3",
+        "29": "PA4",
+        "3": "PB14",
+        "30": "PA5",
+        "31": "PA6",
+        "32": "PA7",
+        "33": "PB0",
+        "34": "PB1",
+        "35": "PB10",
+        "36": "PB11",
+        "37": "RST",
+        "38": "3V3",
+        "39": "GND",
+        "4": "PB15",
+        "40": "GND",
+        "42": "SWDIO",
+        "43": "SWDCLK",
+        "44": "GND",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "WeAct BlackPill Part Like": {
+      "file": "YAAJ_WeAct_BlackPill_Part_Like.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "PB8",
+        "17": "PB9",
+        "18": "5V",
+        "19": "GND",
+        "2": "PB13",
+        "20": "3V3",
+        "21": "VBat",
+        "22": "PC13",
+        "23": "PC14",
+        "24": "PC15",
+        "25": "RES",
+        "26": "PA0",
+        "27": "PA1",
+        "28": "PA2",
+        "29": "PA3",
+        "3": "PB14",
+        "30": "PA4",
+        "31": "PA5",
+        "32": "PA6",
+        "33": "PA7",
+        "34": "PB0",
+        "35": "PB1",
+        "36": "PB2",
+        "37": "PB10",
+        "38": "3V3",
+        "39": "GND",
+        "4": "PB15",
+        "40": "5V",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    },
+    "WeAct BlackPill Part Like SWD Breakout": {
+      "file": "YAAJ_WeAct_BlackPill_Part_Like_SWD_Breakout.lib",
+      "pins": {
+        "1": "PB12",
+        "10": "PA15",
+        "11": "PB3",
+        "12": "PB4",
+        "13": "PB5",
+        "14": "PB6",
+        "15": "PB7",
+        "16": "PB8",
+        "17": "PB9",
+        "18": "5V",
+        "19": "GND",
+        "2": "PB13",
+        "20": "3V3",
+        "21": "VBat",
+        "22": "PC13",
+        "23": "PC14",
+        "24": "PC15",
+        "25": "RES",
+        "26": "PA0",
+        "27": "PA1",
+        "28": "PA2",
+        "29": "PA3",
+        "3": "PB14",
+        "30": "PA4",
+        "31": "PA5",
+        "32": "PA6",
+        "33": "PA7",
+        "34": "PB0",
+        "35": "PB1",
+        "36": "PB2",
+        "37": "PB10",
+        "38": "3V3",
+        "39": "GND",
+        "4": "PB15",
+        "40": "5V",
+        "41": "GND",
+        "42": "SWCLK",
+        "43": "SWIO",
+        "44": "3V3",
+        "5": "PA8",
+        "6": "PA9",
+        "7": "PA10",
+        "8": "PA11",
+        "9": "PA12"
+      }
+    }
+  }
+}

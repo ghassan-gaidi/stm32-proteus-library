@@ -1,0 +1,234 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "B-WB1M-WPAN1",
+    "slug": "b-wb1m-wpan1",
+    "vendor": "STMicroelectronics",
+    "family": "Expansion",
+    "kind": "expansion",
+    "batch": 4,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "K01_Connectivity_Expansion_B-WB1M-WPAN1_STM32WB1MMCH_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WB1MMCHx",
+    "family": "STM32WB",
+    "package": "LGA77",
+    "flash_bytes": 327680,
+    "ram_bytes": 49152,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA0",
+      "label": "STTS22H_INT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA1",
+      "label": "STMOD+_RESET",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA10",
+      "label": "STMOD+_UART1_RX",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA11",
+      "label": "STMOD+_UART1_CTS",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": "STMOD+_UART1_RTS",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA13",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": "STMOD+_GPIO4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": "STMOD+_ADC",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA4",
+      "label": "STMOD+_SPI1_NSS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA5",
+      "label": "STMOD+_SPI1_SCK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA6",
+      "label": "STMOD+_SPI1_MISOP",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA7",
+      "label": "STMOD+_SPI1_MOSIP",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA8",
+      "label": "ISM330DLC_INT1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA9",
+      "label": "STMOD+_UART1_TX",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PB0",
+      "label": "USER_LED",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB1",
+      "label": "BUTTON_USER1",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PB2",
+      "label": "STMOD+_GPIO1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB4",
+      "label": "STMOD+_GPIO3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB5",
+      "label": "STMOD+_GPIO2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB6",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB7",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB8",
+      "label": "STMOD+_INT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "USER_LED",
+        "pin": "PB0",
+        "color": null
+      }
+    ],
+    "buttons": [
+      {
+        "name": "BUTTON_USER1",
+        "pin": "PB1",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

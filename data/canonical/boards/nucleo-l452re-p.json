@@ -1,0 +1,186 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-L452RE-P",
+    "slug": "nucleo-l452re-p",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-64",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "B46_Nucleo_NUCLEO-L452RE-P_STM32L452RE_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32L452RETxP",
+    "family": "STM32L4",
+    "package": "LQFP64",
+    "flash_bytes": 524288,
+    "ram_bytes": 163840,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13 (JTMS-SWDIO)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA14 (JTCK-SWCLK)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": "USART_TX",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": "USART_RX",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA4",
+      "label": "SMPS_EN [ADP5301ACBZ_VEN]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA5",
+      "label": "SMPS_V1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA6",
+      "label": "SMPS_PG [ADP5301ACBZ_OUTOK]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA7",
+      "label": "SMPS_SW [TS3A44159PWR_IN1_2]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB13",
+      "label": "LD4 [green Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB3 (JTDO-TRACESWO)",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PC13",
+      "label": "B1 [Blue PushButton]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN (PC14)",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT (PC15)",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH0-OSC_IN (PH0)",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH1-OSC_OUT (PH1)",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD4",
+        "pin": "PB13",
+        "color": "green"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PC13",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

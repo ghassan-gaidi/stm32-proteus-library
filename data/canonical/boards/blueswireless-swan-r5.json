@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "BluesWireless Swan R5",
+    "slug": "blueswireless-swan-r5",
+    "vendor": "BluesWireless",
+    "family": null,
+    "kind": "third_party",
+    "batch": 4,
+    "url": "https://blues.io/products/swan",
+    "source": "platform-ststm32",
+    "variants": [
+      "bw_swan_r5"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32L4R5Z(G-I)Yx",
+    "family": "STM32L4+",
+    "package": "WLCSP144",
+    "flash_bytes": 1048576,
+    "ram_bytes": 655360,
+    "f_cpu_hz": 120000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}

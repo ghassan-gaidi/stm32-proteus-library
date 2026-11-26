@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32F103T8 (20k RAM. 64k Flash)",
+    "slug": "stm32f103t8-20k-ram-64k-flash",
+    "vendor": "Generic",
+    "family": null,
+    "kind": "third_party",
+    "batch": 4,
+    "url": "http://www.st.com/en/microcontrollers/stm32f103t8.html",
+    "source": "platform-ststm32",
+    "variants": [
+      "genericSTM32F103T8"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F103T(8-B)Ux",
+    "family": "STM32F1",
+    "package": "VFQFPN36",
+    "flash_bytes": 65536,
+    "ram_bytes": 20480,
+    "f_cpu_hz": 72000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}

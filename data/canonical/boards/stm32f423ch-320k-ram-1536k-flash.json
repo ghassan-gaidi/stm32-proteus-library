@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32F423CH (320k RAM. 1536k Flash)",
+    "slug": "stm32f423ch-320k-ram-1536k-flash",
+    "vendor": "Generic",
+    "family": null,
+    "kind": "third_party",
+    "batch": 4,
+    "url": "https://www.st.com/en/microcontrollers-microprocessors/stm32f423ch.html",
+    "source": "platform-ststm32",
+    "variants": [
+      "genericSTM32F423CH"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F423CHUx",
+    "family": "STM32F4",
+    "package": "UFQFPN48",
+    "flash_bytes": 1572864,
+    "ram_bytes": 327680,
+    "f_cpu_hz": 100000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-WL55JC1",
+    "slug": "nucleo-wl55jc1",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "PL0_Nucleo_NUCLEO-WL55JC1_STM32WL55JCI_MultiToSingleCore_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WL55JCIx",
+    "family": "STM32WL",
+    "package": "UFBGA73",
+    "flash_bytes": 262144,
+    "ram_bytes": 65536,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "OSC_IN",
+      "label": "RCC_OSC_IN",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA0",
+      "label": "B1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA1",
+      "label": "B2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13",
+      "label": "DEBUG_JTMS-SWDIO",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "DEBUG_JTCK-SWCLK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": "T_VCP_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": "T_VCP_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB0-VDD_TCXO",
+      "label": "VDDTCXO",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB11",
+      "label": "LED3",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB15",
+      "label": "LED1",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB9",
+      "label": "LED2",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "RCC_OSC32_IN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "RCC_OSC32_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC3",
+      "label": "FE_CTRL3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC4",
+      "label": "FE_CTRL1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC5",
+      "label": "FE_CTRL2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC6",
+      "label": "B3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LED3",
+        "pin": "PB11",
+        "color": null
+      },
+      {
+        "name": "LED1",
+        "pin": "PB15",
+        "color": null
+      },
+      {
+        "name": "LED2",
+        "pin": "PB9",
+        "color": null
+      }
+    ],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

@@ -1,0 +1,2950 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "part_number": "STM32L162RDYx",
+    "slug": "stm32l162rdyx",
+    "st_ref_name": "STM32L162RDYx",
+    "family": "STM32L1",
+    "line": "STM32L162",
+    "package": "WLCSP64",
+    "core": "Arm Cortex-M3",
+    "frequency_mhz": 32,
+    "part_aliases": [
+      "STM32L162RD"
+    ],
+    "source": "STM32_open_pin_data"
+  },
+  "memory": {
+    "flash_bytes": 393216,
+    "ram_bytes": 49152,
+    "flash_options_bytes": [
+      393216
+    ]
+  },
+  "af": {
+    "PA0": [
+      [
+        "RTC",
+        "TAMP2",
+        0
+      ],
+      [
+        "TIM2",
+        "CH1",
+        1
+      ],
+      [
+        "TIM5",
+        "CH1",
+        2
+      ],
+      [
+        "USART2",
+        "CTS",
+        7
+      ]
+    ],
+    "PA1": [
+      [
+        "LCD",
+        "SEG0",
+        11
+      ],
+      [
+        "TIM2",
+        "CH2",
+        1
+      ],
+      [
+        "TIM5",
+        "CH2",
+        2
+      ],
+      [
+        "USART2",
+        "RTS",
+        7
+      ]
+    ],
+    "PA10": [
+      [
+        "LCD",
+        "COM2",
+        11
+      ],
+      [
+        "USART1",
+        "RX",
+        7
+      ]
+    ],
+    "PA11": [
+      [
+        "SPI1",
+        "MISO",
+        5
+      ],
+      [
+        "USART1",
+        "CTS",
+        7
+      ]
+    ],
+    "PA12": [
+      [
+        "SPI1",
+        "MOSI",
+        5
+      ],
+      [
+        "USART1",
+        "RTS",
+        7
+      ]
+    ],
+    "PA15": [
+      [
+        "LCD",
+        "SEG17",
+        11
+      ],
+      [
+        "SPI1",
+        "NSS",
+        5
+      ],
+      [
+        "SPI3",
+        "I2S_WS",
+        6
+      ],
+      [
+        "SPI3",
+        "NSS",
+        6
+      ],
+      [
+        "TIM2",
+        "CH1",
+        1
+      ]
+    ],
+    "PA2": [
+      [
+        "LCD",
+        "SEG1",
+        11
+      ],
+      [
+        "TIM2",
+        "CH3",
+        1
+      ],
+      [
+        "TIM5",
+        "CH3",
+        2
+      ],
+      [
+        "TIM9",
+        "CH1",
+        3
+      ],
+      [
+        "USART2",
+        "TX",
+        7
+      ]
+    ],
+    "PA3": [
+      [
+        "LCD",
+        "SEG2",
+        11
+      ],
+      [
+        "TIM2",
+        "CH4",
+        1
+      ],
+      [
+        "TIM5",
+        "CH4",
+        2
+      ],
+      [
+        "TIM9",
+        "CH2",
+        3
+      ],
+      [
+        "USART2",
+        "RX",
+        7
+      ]
+    ],
+    "PA4": [
+      [
+        "SPI1",
+        "NSS",
+        5
+      ],
+      [
+        "SPI3",
+        "I2S_WS",
+        6
+      ],
+      [
+        "SPI3",
+        "NSS",
+        6
+      ],
+      [
+        "USART2",
+        "CK",
+        7
+      ]
+    ],
+    "PA5": [
+      [
+        "SPI1",
+        "SCK",
+        5
+      ],
+      [
+        "TIM2",
+        "CH1",
+        1
+      ]
+    ],
+    "PA6": [
+      [
+        "LCD",
+        "SEG3",
+        11
+      ],
+      [
+        "SPI1",
+        "MISO",
+        5
+      ],
+      [
+        "TIM10",
+        "CH1",
+        3
+      ],
+      [
+        "TIM3",
+        "CH1",
+        2
+      ]
+    ],
+    "PA7": [
+      [
+        "LCD",
+        "SEG4",
+        11
+      ],
+      [
+        "SPI1",
+        "MOSI",
+        5
+      ],
+      [
+        "TIM11",
+        "CH1",
+        3
+      ],
+      [
+        "TIM3",
+        "CH2",
+        2
+      ]
+    ],
+    "PA8": [
+      [
+        "LCD",
+        "COM0",
+        11
+      ],
+      [
+        "RCC",
+        "MCO",
+        0
+      ],
+      [
+        "USART1",
+        "CK",
+        7
+      ]
+    ],
+    "PA9": [
+      [
+        "LCD",
+        "COM1",
+        11
+      ],
+      [
+        "USART1",
+        "TX",
+        7
+      ]
+    ],
+    "PB0": [
+      [
+        "LCD",
+        "SEG5",
+        11
+      ],
+      [
+        "TIM3",
+        "CH3",
+        2
+      ]
+    ],
+    "PB1": [
+      [
+        "LCD",
+        "SEG6",
+        11
+      ],
+      [
+        "TIM3",
+        "CH4",
+        2
+      ]
+    ],
+    "PB10": [
+      [
+        "I2C2",
+        "SCL",
+        4
+      ],
+      [
+        "LCD",
+        "SEG10",
+        11
+      ],
+      [
+        "TIM2",
+        "CH3",
+        1
+      ],
+      [
+        "USART3",
+        "TX",
+        7
+      ]
+    ],
+    "PB11": [
+      [
+        "I2C2",
+        "SDA",
+        4
+      ],
+      [
+        "LCD",
+        "SEG11",
+        11
+      ],
+      [
+        "TIM2",
+        "CH4",
+        1
+      ],
+      [
+        "USART3",
+        "RX",
+        7
+      ]
+    ],
+    "PB12": [
+      [
+        "I2C2",
+        "SMBA",
+        4
+      ],
+      [
+        "LCD",
+        "SEG12",
+        11
+      ],
+      [
+        "SPI2",
+        "I2S_WS",
+        5
+      ],
+      [
+        "SPI2",
+        "NSS",
+        5
+      ],
+      [
+        "TIM10",
+        "CH1",
+        3
+      ],
+      [
+        "USART3",
+        "CK",
+        7
+      ]
+    ],
+    "PB13": [
+      [
+        "LCD",
+        "SEG13",
+        11
+      ],
+      [
+        "SPI2",
+        "I2S_CK",
+        5
+      ],
+      [
+        "SPI2",
+        "SCK",
+        5
+      ],
+      [
+        "TIM9",
+        "CH1",
+        3
+      ],
+      [
+        "USART3",
+        "CTS",
+        7
+      ]
+    ],
+    "PB14": [
+      [
+        "LCD",
+        "SEG14",
+        11
+      ],
+      [
+        "SPI2",
+        "MISO",
+        5
+      ],
+      [
+        "TIM9",
+        "CH2",
+        3
+      ],
+      [
+        "USART3",
+        "RTS",
+        7
+      ]
+    ],
+    "PB15": [
+      [
+        "LCD",
+        "SEG15",
+        11
+      ],
+      [
+        "RTC",
+        "REFIN",
+        0
+      ],
+      [
+        "SPI2",
+        "I2S_SD",
+        5
+      ],
+      [
+        "SPI2",
+        "MOSI",
+        5
+      ],
+      [
+        "TIM11",
+        "CH1",
+        3
+      ]
+    ],
+    "PB3": [
+      [
+        "LCD",
+        "SEG7",
+        11
+      ],
+      [
+        "SPI1",
+        "SCK",
+        5
+      ],
+      [
+        "SPI3",
+        "I2S_CK",
+        6
+      ],
+      [
+        "SPI3",
+        "SCK",
+        6
+      ],
+      [
+        "TIM2",
+        "CH2",
+        1
+      ]
+    ],
+    "PB4": [
+      [
+        "LCD",
+        "SEG8",
+        11
+      ],
+      [
+        "SPI1",
+        "MISO",
+        5
+      ],
+      [
+        "SPI3",
+        "MISO",
+        6
+      ],
+      [
+        "TIM3",
+        "CH1",
+        2
+      ]
+    ],
+    "PB5": [
+      [
+        "I2C1",
+        "SMBA",
+        4
+      ],
+      [
+        "LCD",
+        "SEG9",
+        11
+      ],
+      [
+        "SPI1",
+        "MOSI",
+        5
+      ],
+      [
+        "SPI3",
+        "I2S_SD",
+        6
+      ],
+      [
+        "SPI3",
+        "MOSI",
+        6
+      ],
+      [
+        "TIM3",
+        "CH2",
+        2
+      ]
+    ],
+    "PB6": [
+      [
+        "I2C1",
+        "SCL",
+        4
+      ],
+      [
+        "TIM4",
+        "CH1",
+        2
+      ],
+      [
+        "USART1",
+        "TX",
+        7
+      ]
+    ],
+    "PB7": [
+      [
+        "I2C1",
+        "SDA",
+        4
+      ],
+      [
+        "TIM4",
+        "CH2",
+        2
+      ],
+      [
+        "USART1",
+        "RX",
+        7
+      ]
+    ],
+    "PB8": [
+      [
+        "I2C1",
+        "SCL",
+        4
+      ],
+      [
+        "LCD",
+        "SEG16",
+        11
+      ],
+      [
+        "SDIO",
+        "D4",
+        12
+      ],
+      [
+        "TIM10",
+        "CH1",
+        3
+      ],
+      [
+        "TIM4",
+        "CH3",
+        2
+      ]
+    ],
+    "PB9": [
+      [
+        "I2C1",
+        "SDA",
+        4
+      ],
+      [
+        "LCD",
+        "COM3",
+        11
+      ],
+      [
+        "SDIO",
+        "D5",
+        12
+      ],
+      [
+        "TIM11",
+        "CH1",
+        3
+      ],
+      [
+        "TIM4",
+        "CH4",
+        2
+      ]
+    ],
+    "PC0": [
+      [
+        "LCD",
+        "SEG18",
+        11
+      ]
+    ],
+    "PC1": [
+      [
+        "LCD",
+        "SEG19",
+        11
+      ]
+    ],
+    "PC10": [
+      [
+        "LCD",
+        "COM4",
+        11
+      ],
+      [
+        "LCD",
+        "SEG28",
+        11
+      ],
+      [
+        "LCD",
+        "SEG40",
+        11
+      ],
+      [
+        "SDIO",
+        "D2",
+        12
+      ],
+      [
+        "SPI3",
+        "I2S_CK",
+        6
+      ],
+      [
+        "SPI3",
+        "SCK",
+        6
+      ],
+      [
+        "UART4",
+        "TX",
+        8
+      ],
+      [
+        "USART3",
+        "TX",
+        7
+      ]
+    ],
+    "PC11": [
+      [
+        "LCD",
+        "COM5",
+        11
+      ],
+      [
+        "LCD",
+        "SEG29",
+        11
+      ],
+      [
+        "LCD",
+        "SEG41",
+        11
+      ],
+      [
+        "SDIO",
+        "D3",
+        12
+      ],
+      [
+        "SPI3",
+        "MISO",
+        6
+      ],
+      [
+        "UART4",
+        "RX",
+        8
+      ],
+      [
+        "USART3",
+        "RX",
+        7
+      ]
+    ],
+    "PC12": [
+      [
+        "LCD",
+        "COM6",
+        11
+      ],
+      [
+        "LCD",
+        "SEG30",
+        11
+      ],
+      [
+        "LCD",
+        "SEG42",
+        11
+      ],
+      [
+        "SDIO",
+        "CK",
+        12
+      ],
+      [
+        "SPI3",
+        "I2S_SD",
+        6
+      ],
+      [
+        "SPI3",
+        "MOSI",
+        6
+      ],
+      [
+        "UART5",
+        "TX",
+        8
+      ],
+      [
+        "USART3",
+        "CK",
+        7
+      ]
+    ],
+    "PC13": [
+      [
+        "RTC",
+        "OUT_ALARM",
+        0
+      ],
+      [
+        "RTC",
+        "OUT_CALIB",
+        0
+      ],
+      [
+        "RTC",
+        "TAMP1",
+        0
+      ],
+      [
+        "RTC",
+        "TS",
+        0
+      ]
+    ],
+    "PC14": [
+      [
+        "RCC",
+        "OSC32_IN",
+        0
+      ]
+    ],
+    "PC15": [
+      [
+        "RCC",
+        "OSC32_OUT",
+        0
+      ]
+    ],
+    "PC2": [
+      [
+        "LCD",
+        "SEG20",
+        11
+      ]
+    ],
+    "PC3": [
+      [
+        "LCD",
+        "SEG21",
+        11
+      ]
+    ],
+    "PC4": [
+      [
+        "LCD",
+        "SEG22",
+        11
+      ]
+    ],
+    "PC5": [
+      [
+        "LCD",
+        "SEG23",
+        11
+      ]
+    ],
+    "PC6": [
+      [
+        "LCD",
+        "SEG24",
+        11
+      ],
+      [
+        "SDIO",
+        "D6",
+        12
+      ],
+      [
+        "SPI2",
+        "I2S_MCK",
+        5
+      ],
+      [
+        "TIM3",
+        "CH1",
+        2
+      ]
+    ],
+    "PC7": [
+      [
+        "LCD",
+        "SEG25",
+        11
+      ],
+      [
+        "SDIO",
+        "D7",
+        12
+      ],
+      [
+        "SPI3",
+        "I2S_MCK",
+        6
+      ],
+      [
+        "TIM3",
+        "CH2",
+        2
+      ]
+    ],
+    "PC8": [
+      [
+        "LCD",
+        "SEG26",
+        11
+      ],
+      [
+        "SDIO",
+        "D0",
+        12
+      ],
+      [
+        "TIM3",
+        "CH3",
+        2
+      ]
+    ],
+    "PC9": [
+      [
+        "LCD",
+        "SEG27",
+        11
+      ],
+      [
+        "SDIO",
+        "D1",
+        12
+      ],
+      [
+        "TIM3",
+        "CH4",
+        2
+      ]
+    ],
+    "PD2": [
+      [
+        "LCD",
+        "COM7",
+        11
+      ],
+      [
+        "LCD",
+        "SEG31",
+        11
+      ],
+      [
+        "LCD",
+        "SEG43",
+        11
+      ],
+      [
+        "SDIO",
+        "CMD",
+        12
+      ],
+      [
+        "TIM3",
+        "ETR",
+        2
+      ],
+      [
+        "UART5",
+        "RX",
+        8
+      ]
+    ],
+    "PH0": [
+      [
+        "RCC",
+        "OSC_IN",
+        0
+      ]
+    ],
+    "PH1": [
+      [
+        "RCC",
+        "OSC_OUT",
+        0
+      ]
+    ]
+  },
+  "pins": [
+    {
+      "position": "A1",
+      "name": "VDD",
+      "name_base": "VDD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "A2",
+      "name": "PC10",
+      "name_base": "PC10",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2S3_CK",
+          "af": null
+        },
+        {
+          "name": "LCD_COM4",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG28",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG40",
+          "af": null
+        },
+        {
+          "name": "SDIO_D2",
+          "af": null
+        },
+        {
+          "name": "SPI3_SCK",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "UART4_TX",
+          "af": null
+        },
+        {
+          "name": "USART3_TX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "A3",
+      "name": "PD2",
+      "name_base": "PD2",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "LCD_COM7",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG31",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG43",
+          "af": null
+        },
+        {
+          "name": "SDIO_CMD",
+          "af": null
+        },
+        {
+          "name": "TIM3_ETR",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "UART5_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "A4",
+      "name": "PB3",
+      "name_base": "PB3",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "COMP2_INM",
+          "af": null
+        },
+        {
+          "name": "I2S3_CK",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG7",
+          "af": null
+        },
+        {
+          "name": "SPI1_SCK",
+          "af": null
+        },
+        {
+          "name": "SPI3_SCK",
+          "af": null
+        },
+        {
+          "name": "SYS_JTDO-TRACESWO",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "A5",
+      "name": "PB5",
+      "name_base": "PB5",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "COMP2_INP",
+          "af": null
+        },
+        {
+          "name": "I2C1_SMBA",
+          "af": null
+        },
+        {
+          "name": "I2S3_SD",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG9",
+          "af": null
+        },
+        {
+          "name": "SPI1_MOSI",
+          "af": null
+        },
+        {
+          "name": "SPI3_MOSI",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH2",
+          "af": null
+        },
+        {
+          "name": "TS_G6_IO2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "A6",
+      "name": "BOOT0",
+      "name_base": "BOOT0",
+      "type": "Boot",
+      "signals": []
+    },
+    {
+      "position": "A7",
+      "name": "VSS",
+      "name_base": "VSS",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "A8",
+      "name": "VDD",
+      "name_base": "VDD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "B1",
+      "name": "VSS",
+      "name_base": "VSS",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "B2",
+      "name": "PA14",
+      "name_base": "PA14",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "SYS_JTCK-SWCLK",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "TS_G5_IO2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "B3",
+      "name": "PC11",
+      "name_base": "PC11",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_EXTI11",
+          "af": null
+        },
+        {
+          "name": "LCD_COM5",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG29",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG41",
+          "af": null
+        },
+        {
+          "name": "SDIO_D3",
+          "af": null
+        },
+        {
+          "name": "SPI3_MISO",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC4",
+          "af": null
+        },
+        {
+          "name": "UART4_RX",
+          "af": null
+        },
+        {
+          "name": "USART3_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "B4",
+      "name": "PB4",
+      "name_base": "PB4",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "COMP2_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG8",
+          "af": null
+        },
+        {
+          "name": "SPI1_MISO",
+          "af": null
+        },
+        {
+          "name": "SPI3_MISO",
+          "af": null
+        },
+        {
+          "name": "SYS_JTRST",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH1",
+          "af": null
+        },
+        {
+          "name": "TS_G6_IO1",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "B5",
+      "name": "PB6",
+      "name_base": "PB6",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "COMP2_INP",
+          "af": null
+        },
+        {
+          "name": "I2C1_SCL",
+          "af": null
+        },
+        {
+          "name": "TIM4_CH1",
+          "af": null
+        },
+        {
+          "name": "TS_G6_IO3",
+          "af": null
+        },
+        {
+          "name": "USART1_TX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "B6",
+      "name": "PB9",
+      "name_base": "PB9",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "DAC_EXTI9",
+          "af": null
+        },
+        {
+          "name": "I2C1_SDA",
+          "af": null
+        },
+        {
+          "name": "LCD_COM3",
+          "af": null
+        },
+        {
+          "name": "SDIO_D5",
+          "af": null
+        },
+        {
+          "name": "TIM11_CH1",
+          "af": null
+        },
+        {
+          "name": "TIM4_CH4",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "B7",
+      "name": "PC15-OSC32_OUT",
+      "name_base": "PC15",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_EXTI15",
+          "af": null
+        },
+        {
+          "name": "RCC_OSC32_OUT",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC4",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "B8",
+      "name": "PC14-OSC32_IN",
+      "name_base": "PC14",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "RCC_OSC32_IN",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "C1",
+      "name": "PA11",
+      "name_base": "PA11",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_EXTI11",
+          "af": null
+        },
+        {
+          "name": "SPI1_MISO",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC4",
+          "af": null
+        },
+        {
+          "name": "USART1_CTS",
+          "af": null
+        },
+        {
+          "name": "USB_DM",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "C2",
+      "name": "PA12",
+      "name_base": "PA12",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "SPI1_MOSI",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC1",
+          "af": null
+        },
+        {
+          "name": "USART1_RTS",
+          "af": null
+        },
+        {
+          "name": "USB_DP",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "C3",
+      "name": "PA15",
+      "name_base": "PA15",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_EXTI15",
+          "af": null
+        },
+        {
+          "name": "I2S3_WS",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG17",
+          "af": null
+        },
+        {
+          "name": "SPI1_NSS",
+          "af": null
+        },
+        {
+          "name": "SPI3_NSS",
+          "af": null
+        },
+        {
+          "name": "SYS_JTDI",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH1",
+          "af": null
+        },
+        {
+          "name": "TIM2_ETR",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC4",
+          "af": null
+        },
+        {
+          "name": "TS_G5_IO3",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "C4",
+      "name": "PC12",
+      "name_base": "PC12",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2S3_SD",
+          "af": null
+        },
+        {
+          "name": "LCD_COM6",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG30",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG42",
+          "af": null
+        },
+        {
+          "name": "SDIO_CK",
+          "af": null
+        },
+        {
+          "name": "SPI3_MOSI",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC1",
+          "af": null
+        },
+        {
+          "name": "UART5_TX",
+          "af": null
+        },
+        {
+          "name": "USART3_CK",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "C5",
+      "name": "PB7",
+      "name_base": "PB7",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "COMP2_INP",
+          "af": null
+        },
+        {
+          "name": "I2C1_SDA",
+          "af": null
+        },
+        {
+          "name": "SYS_PVD_IN",
+          "af": null
+        },
+        {
+          "name": "TIM4_CH2",
+          "af": null
+        },
+        {
+          "name": "TS_G6_IO4",
+          "af": null
+        },
+        {
+          "name": "USART1_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "C6",
+      "name": "VLCD",
+      "name_base": "VLCD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "C7",
+      "name": "NRST",
+      "name_base": "NRST",
+      "type": "Reset",
+      "signals": []
+    },
+    {
+      "position": "C8",
+      "name": "PC13-WKUP2",
+      "name_base": "PC13",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "RTC_OUT_ALARM",
+          "af": null
+        },
+        {
+          "name": "RTC_OUT_CALIB",
+          "af": null
+        },
+        {
+          "name": "RTC_TAMP1",
+          "af": null
+        },
+        {
+          "name": "RTC_TS",
+          "af": null
+        },
+        {
+          "name": "SYS_WKUP2",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "D1",
+      "name": "PC9",
+      "name_base": "PC9",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "DAC_EXTI9",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG27",
+          "af": null
+        },
+        {
+          "name": "SDIO_D1",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH4",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC2",
+          "af": null
+        },
+        {
+          "name": "TS_G10_IO4",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "D2",
+      "name": "PA9",
+      "name_base": "PA9",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "DAC_EXTI9",
+          "af": null
+        },
+        {
+          "name": "LCD_COM1",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC2",
+          "af": null
+        },
+        {
+          "name": "TS_G4_IO2",
+          "af": null
+        },
+        {
+          "name": "USART1_TX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "D3",
+      "name": "PA10",
+      "name_base": "PA10",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "LCD_COM2",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "TS_G4_IO3",
+          "af": null
+        },
+        {
+          "name": "USART1_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "D4",
+      "name": "PA13",
+      "name_base": "PA13",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "SYS_JTMS-SWDIO",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC2",
+          "af": null
+        },
+        {
+          "name": "TS_G5_IO1",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "D5",
+      "name": "PB8",
+      "name_base": "PB8",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2C1_SCL",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG16",
+          "af": null
+        },
+        {
+          "name": "SDIO_D4",
+          "af": null
+        },
+        {
+          "name": "TIM10_CH1",
+          "af": null
+        },
+        {
+          "name": "TIM4_CH3",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "D6",
+      "name": "PC2",
+      "name_base": "PC2",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN12",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG20",
+          "af": null
+        },
+        {
+          "name": "OPAMP3_VINM",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "TS_G8_IO3",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "D7",
+      "name": "PH1-OSC_OUT",
+      "name_base": "PH1",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "RCC_OSC_OUT",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "D8",
+      "name": "PH0-OSC_IN",
+      "name_base": "PH0",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "RCC_OSC_IN",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "E1",
+      "name": "PC6",
+      "name_base": "PC6",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2S2_MCK",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG24",
+          "af": null
+        },
+        {
+          "name": "SDIO_D6",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH1",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "TS_G10_IO1",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "E2",
+      "name": "PC7",
+      "name_base": "PC7",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2S3_MCK",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG25",
+          "af": null
+        },
+        {
+          "name": "SDIO_D7",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH2",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC4",
+          "af": null
+        },
+        {
+          "name": "TS_G10_IO2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "E3",
+      "name": "PC8",
+      "name_base": "PC8",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "LCD_SEG26",
+          "af": null
+        },
+        {
+          "name": "SDIO_D0",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH3",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC1",
+          "af": null
+        },
+        {
+          "name": "TS_G10_IO3",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "E4",
+      "name": "PA8",
+      "name_base": "PA8",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "LCD_COM0",
+          "af": null
+        },
+        {
+          "name": "RCC_MCO",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC1",
+          "af": null
+        },
+        {
+          "name": "TS_G4_IO1",
+          "af": null
+        },
+        {
+          "name": "USART1_CK",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "E5",
+      "name": "PA5",
+      "name_base": "PA5",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN5",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "DAC_OUT2",
+          "af": null
+        },
+        {
+          "name": "SPI1_SCK",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH1",
+          "af": null
+        },
+        {
+          "name": "TIM2_ETR",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "E6",
+      "name": "PA1",
+      "name_base": "PA1",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN1",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG0",
+          "af": null
+        },
+        {
+          "name": "OPAMP1_VINP",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH2",
+          "af": null
+        },
+        {
+          "name": "TIM5_CH2",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC2",
+          "af": null
+        },
+        {
+          "name": "TS_G1_IO2",
+          "af": null
+        },
+        {
+          "name": "USART2_RTS",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "E7",
+      "name": "VSSA",
+      "name_base": "VSSA",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "E8",
+      "name": "PC0",
+      "name_base": "PC0",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN10",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG18",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC1",
+          "af": null
+        },
+        {
+          "name": "TS_G8_IO1",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "F1",
+      "name": "PB15",
+      "name_base": "PB15",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_EXTI15",
+          "af": null
+        },
+        {
+          "name": "ADC_IN21",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "I2S2_SD",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG15",
+          "af": null
+        },
+        {
+          "name": "RTC_REFIN",
+          "af": null
+        },
+        {
+          "name": "SPI2_MOSI",
+          "af": null
+        },
+        {
+          "name": "TIM11_CH1",
+          "af": null
+        },
+        {
+          "name": "TS_G7_IO4",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "F2",
+      "name": "PB14",
+      "name_base": "PB14",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN20",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG14",
+          "af": null
+        },
+        {
+          "name": "SPI2_MISO",
+          "af": null
+        },
+        {
+          "name": "TIM9_CH2",
+          "af": null
+        },
+        {
+          "name": "TS_G7_IO3",
+          "af": null
+        },
+        {
+          "name": "USART3_RTS",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "F3",
+      "name": "PB11",
+      "name_base": "PB11",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_EXTI11",
+          "af": null
+        },
+        {
+          "name": "I2C2_SDA",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG11",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH4",
+          "af": null
+        },
+        {
+          "name": "USART3_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "F4",
+      "name": "PB1",
+      "name_base": "PB1",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN9",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG6",
+          "af": null
+        },
+        {
+          "name": "SYS_V_REF_OUT",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH4",
+          "af": null
+        },
+        {
+          "name": "TS_G3_IO2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "F5",
+      "name": "VSS",
+      "name_base": "VSS",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "F6",
+      "name": "PA0-WKUP1",
+      "name_base": "PA0",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN0",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "RTC_TAMP2",
+          "af": null
+        },
+        {
+          "name": "SYS_WKUP1",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH1",
+          "af": null
+        },
+        {
+          "name": "TIM2_ETR",
+          "af": null
+        },
+        {
+          "name": "TIM5_CH1",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC1",
+          "af": null
+        },
+        {
+          "name": "TS_G1_IO1",
+          "af": null
+        },
+        {
+          "name": "USART2_CTS",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "F7",
+      "name": "PC3",
+      "name_base": "PC3",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN13",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG21",
+          "af": null
+        },
+        {
+          "name": "OPAMP3_VOUT",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC4",
+          "af": null
+        },
+        {
+          "name": "TS_G8_IO4",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "F8",
+      "name": "PC1",
+      "name_base": "PC1",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN11",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG19",
+          "af": null
+        },
+        {
+          "name": "OPAMP3_VINP",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC2",
+          "af": null
+        },
+        {
+          "name": "TS_G8_IO2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "G1",
+      "name": "PB13",
+      "name_base": "PB13",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN19",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "I2S2_CK",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG13",
+          "af": null
+        },
+        {
+          "name": "SPI2_SCK",
+          "af": null
+        },
+        {
+          "name": "TIM9_CH1",
+          "af": null
+        },
+        {
+          "name": "TS_G7_IO2",
+          "af": null
+        },
+        {
+          "name": "USART3_CTS",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "G2",
+      "name": "PB12",
+      "name_base": "PB12",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN18",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "I2C2_SMBA",
+          "af": null
+        },
+        {
+          "name": "I2S2_WS",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG12",
+          "af": null
+        },
+        {
+          "name": "SPI2_NSS",
+          "af": null
+        },
+        {
+          "name": "TIM10_CH1",
+          "af": null
+        },
+        {
+          "name": "TS_G7_IO1",
+          "af": null
+        },
+        {
+          "name": "USART3_CK",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "G3",
+      "name": "PB10",
+      "name_base": "PB10",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "I2C2_SCL",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG10",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH3",
+          "af": null
+        },
+        {
+          "name": "USART3_TX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "G4",
+      "name": "PA7",
+      "name_base": "PA7",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN7",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG4",
+          "af": null
+        },
+        {
+          "name": "OPAMP2_VINM",
+          "af": null
+        },
+        {
+          "name": "SPI1_MOSI",
+          "af": null
+        },
+        {
+          "name": "TIM11_CH1",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH2",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC4",
+          "af": null
+        },
+        {
+          "name": "TS_G2_IO2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "G5",
+      "name": "PA6",
+      "name_base": "PA6",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN6",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG3",
+          "af": null
+        },
+        {
+          "name": "OPAMP2_VINP",
+          "af": null
+        },
+        {
+          "name": "SPI1_MISO",
+          "af": null
+        },
+        {
+          "name": "TIM10_CH1",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH1",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "TS_G2_IO1",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "G6",
+      "name": "VDD",
+      "name_base": "VDD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "G7",
+      "name": "PA3",
+      "name_base": "PA3",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN3",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG2",
+          "af": null
+        },
+        {
+          "name": "OPAMP1_VOUT",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH4",
+          "af": null
+        },
+        {
+          "name": "TIM5_CH4",
+          "af": null
+        },
+        {
+          "name": "TIM9_CH2",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC4",
+          "af": null
+        },
+        {
+          "name": "TS_G1_IO4",
+          "af": null
+        },
+        {
+          "name": "USART2_RX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "G8",
+      "name": "VDDA",
+      "name_base": "VDDA",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "H1",
+      "name": "VDD",
+      "name_base": "VDD",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "H2",
+      "name": "VSS",
+      "name_base": "VSS",
+      "type": "Power",
+      "signals": []
+    },
+    {
+      "position": "H3",
+      "name": "PB2",
+      "name_base": "PB2",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "TS_G3_IO3",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "H4",
+      "name": "PB0",
+      "name_base": "PB0",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN8",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG5",
+          "af": null
+        },
+        {
+          "name": "OPAMP2_VOUT",
+          "af": null
+        },
+        {
+          "name": "SYS_V_REF_OUT",
+          "af": null
+        },
+        {
+          "name": "TIM3_CH3",
+          "af": null
+        },
+        {
+          "name": "TS_G3_IO1",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "H5",
+      "name": "PC5",
+      "name_base": "PC5",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN15",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG23",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC2",
+          "af": null
+        },
+        {
+          "name": "TS_G9_IO2",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "H6",
+      "name": "PC4",
+      "name_base": "PC4",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN14",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG22",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC1",
+          "af": null
+        },
+        {
+          "name": "TS_G9_IO1",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "H7",
+      "name": "PA4",
+      "name_base": "PA4",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN4",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "DAC_OUT1",
+          "af": null
+        },
+        {
+          "name": "I2S3_WS",
+          "af": null
+        },
+        {
+          "name": "SPI1_NSS",
+          "af": null
+        },
+        {
+          "name": "SPI3_NSS",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC1",
+          "af": null
+        },
+        {
+          "name": "USART2_CK",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    },
+    {
+      "position": "H8",
+      "name": "PA2",
+      "name_base": "PA2",
+      "type": "I/O",
+      "signals": [
+        {
+          "name": "ADC_IN2",
+          "af": null
+        },
+        {
+          "name": "COMP1_INP",
+          "af": null
+        },
+        {
+          "name": "LCD_SEG1",
+          "af": null
+        },
+        {
+          "name": "OPAMP1_VINM",
+          "af": null
+        },
+        {
+          "name": "TIM2_CH3",
+          "af": null
+        },
+        {
+          "name": "TIM5_CH3",
+          "af": null
+        },
+        {
+          "name": "TIM9_CH1",
+          "af": null
+        },
+        {
+          "name": "TIMX_IC3",
+          "af": null
+        },
+        {
+          "name": "TS_G1_IO3",
+          "af": null
+        },
+        {
+          "name": "USART2_TX",
+          "af": null
+        },
+        {
+          "name": "GPIO",
+          "af": null
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "memory": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ]
+  }
+}

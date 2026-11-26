@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-H7A3ZI-Q",
+    "slug": "nucleo-h7a3zi-q",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-144",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "G74_Nucleo_NUCLEO-H7A3ZI-Q_STM32H7A3ZIT_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32H7A3Z(G-I)TxQ",
+    "family": "STM32H7",
+    "package": "LQFP144",
+    "flash_bytes": 1048576,
+    "ram_bytes": 1458176,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA10",
+      "label": "USB_FS_ID [ZX62RD-AB-5P8_ID]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA11",
+      "label": "USB_FS_N [USBLC6-2SC6_IO_1]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": "USB_FS_P [USBLC6-2SC6_IO_2]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA9",
+      "label": "USB_FS_VBUS  [ZX62RD-AB-5P8_VBUS]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB0",
+      "label": "LD1 (Green Led)",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB14",
+      "label": "LD3 (Red Led)",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PC13",
+      "label": "B1 (Blue PushButton)",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": "OSC32_IN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": "OSC32_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD8",
+      "label": "STLINK_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD9",
+      "label": "STLINK_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PE1",
+      "label": "LD2 (Yellow Led)",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PF10",
+      "label": "USB_FS_PWR_EN [STMPS2141STR_EN]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PG7",
+      "label": "USB_FS_OVCR  [STMPS2141STR_FAULT]",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH0-OSC_IN",
+      "label": "PH0-MCU",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH1-OSC_OUT",
+      "label": "PH1-MCU",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD1 (Green Led)",
+        "pin": "PB0",
+        "color": null
+      },
+      {
+        "name": "LD3 (Red Led)",
+        "pin": "PB14",
+        "color": null
+      },
+      {
+        "name": "LD2 (Yellow Led)",
+        "pin": "PE1",
+        "color": null
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1 (Blue PushButton)",
+        "pin": "PC13",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

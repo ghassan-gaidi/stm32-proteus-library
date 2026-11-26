@@ -1,0 +1,284 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-WB07CC",
+    "slug": "nucleo-wb07cc",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "JB3_Nucleo_NUCLEO-WB07CC_STM32WB07CCV6TR_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WB07CCVx",
+    "family": "STM32WB0",
+    "package": "VFQFPN48",
+    "flash_bytes": 262144,
+    "ram_bytes": 65536,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "OSCIN",
+      "label": "OSC_IN",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "OSCOUT",
+      "label": "OSC_OUT",
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA0",
+      "label": "B1_USER_BUTTON",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PA1",
+      "label": "TIM1_CH4",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA12",
+      "label": "ADC1_VINM3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA13",
+      "label": "ADC1_VINP3",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "ADC1_VINM2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA15",
+      "label": "ADC1_VINP2",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA4",
+      "label": "TIM1_CH1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA5",
+      "label": "SPI2_SCK",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA6",
+      "label": "SPI2_MOSI",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA7",
+      "label": "SPI2_MISO",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA8",
+      "label": "T_VCP_RX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PA9",
+      "label": "T_VCP_TX",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB0",
+      "label": "LD1_BLUE_LED",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB1",
+      "label": "ADC1_VINP1",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB11",
+      "label": "SPI2_NSS",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB12",
+      "label": "OSC32_OUT",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB13",
+      "label": "OSC32_IN",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB2",
+      "label": "LD3_RED_LED",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB3",
+      "label": "ADC1_VINP0",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB4",
+      "label": "LD2_GREEN_LED",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB5",
+      "label": "B2_USER_BUTTON",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PB6",
+      "label": "I2C2_SCL",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB7",
+      "label": "I2C2_SDA",
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PB9",
+      "label": "B3_USER_BUTTON",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD1_BLUE_LED",
+        "pin": "PB0",
+        "color": null
+      },
+      {
+        "name": "LD3_RED_LED",
+        "pin": "PB2",
+        "color": null
+      },
+      {
+        "name": "LD2_GREEN_LED",
+        "pin": "PB4",
+        "color": null
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1_USER_BUTTON",
+        "pin": "PA0",
+        "function": null
+      },
+      {
+        "name": "B2_USER_BUTTON",
+        "pin": "PB5",
+        "function": null
+      },
+      {
+        "name": "B3_USER_BUTTON",
+        "pin": "PB9",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

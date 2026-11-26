@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-F103RB",
+    "slug": "nucleo-f103rb",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-64",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://developer.mbed.org/platforms/ST-Nucleo-F103RB/",
+    "source": "ioc",
+    "variants": [
+      "A10_Nucleo_NUCLEO-F103RB_STM32F103RB_Board_AllConfig",
+      "A11_Nucleo_NUCLEO-F103RB2_STM32F103RB_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F103R(8-B)Tx",
+    "family": "STM32F1",
+    "package": "LQFP64",
+    "flash_bytes": 65536,
+    "ram_bytes": 20480,
+    "f_cpu_hz": 72000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "TMS",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA14",
+      "label": "TCK",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PA2",
+      "label": "USART_TX",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA3",
+      "label": "USART_RX",
+      "kind": "uart",
+      "af": []
+    },
+    {
+      "pin": "PA5",
+      "label": "LD2 [Green Led]",
+      "kind": "led",
+      "af": []
+    },
+    {
+      "pin": "PB3",
+      "label": "SWO",
+      "kind": "debug",
+      "af": []
+    },
+    {
+      "pin": "PC13-TAMPER-RTC",
+      "label": "B1 [Blue PushButton]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD0-OSC_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PD1-OSC_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD2",
+        "pin": "PA5",
+        "color": "green"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PC13-TAMPER-RTC",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

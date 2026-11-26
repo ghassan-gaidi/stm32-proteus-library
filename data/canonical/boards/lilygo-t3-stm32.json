@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "LilyGo T3-STM32",
+    "slug": "lilygo-t3-stm32",
+    "vendor": "LilyGo",
+    "family": null,
+    "kind": "third_party",
+    "batch": 4,
+    "url": "https://github.com/Xinyuan-LilyGO/T3-STM32",
+    "source": "platform-ststm32",
+    "variants": [
+      "lilygo_t3_stm32_v1"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32WLE5CCUx",
+    "family": "STM32WL",
+    "package": "UFQFPN48",
+    "flash_bytes": 262144,
+    "ram_bytes": 65536,
+    "f_cpu_hz": 48000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}

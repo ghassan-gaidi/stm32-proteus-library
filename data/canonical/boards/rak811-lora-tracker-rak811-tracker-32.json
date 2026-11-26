@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "RAK811 LoRa Tracker",
+    "slug": "rak811-lora-tracker-rak811-tracker-32",
+    "vendor": "RAK",
+    "family": null,
+    "kind": "third_party",
+    "batch": 4,
+    "url": "https://github.com/RAKWireless/RAK811",
+    "source": "platform-ststm32",
+    "variants": [
+      "rak811_tracker_32"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32L151R(6-8-B)Tx",
+    "family": "STM32L1",
+    "package": "LQFP64",
+    "flash_bytes": 32768,
+    "ram_bytes": 10240,
+    "f_cpu_hz": 32000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}

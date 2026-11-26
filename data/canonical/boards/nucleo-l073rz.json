@@ -1,0 +1,265 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-L073RZ",
+    "slug": "nucleo-l073rz",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-64",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://developer.mbed.org/platforms/ST-Nucleo-L073RZ/",
+    "source": "ioc",
+    "variants": [
+      "B01_Nucleo_NUCLEO-L073RZ_STM32L073RZ_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32L073R(B-Z)Tx",
+    "family": "STM32L0",
+    "package": "LQFP64",
+    "flash_bytes": 131072,
+    "ram_bytes": 20480,
+    "f_cpu_hz": 32000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "TMS",
+      "kind": "debug",
+      "af": [
+        [
+          "LPUART1",
+          "RX",
+          6
+        ],
+        [
+          "USB",
+          "NOE",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PA14",
+      "label": "TCK",
+      "kind": "debug",
+      "af": [
+        [
+          "LPUART1",
+          "TX",
+          6
+        ],
+        [
+          "USART2",
+          "TX",
+          4
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": "USART_TX",
+      "kind": "uart",
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          7
+        ],
+        [
+          "LCD",
+          "SEG1",
+          1
+        ],
+        [
+          "LPUART1",
+          "TX",
+          6
+        ],
+        [
+          "TIM2",
+          "CH3",
+          2
+        ],
+        [
+          "TIM21",
+          "CH1",
+          0
+        ],
+        [
+          "TSC",
+          "G1_IO3",
+          3
+        ],
+        [
+          "USART2",
+          "TX",
+          4
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": "USART_RX",
+      "kind": "uart",
+      "af": [
+        [
+          "LCD",
+          "SEG2",
+          1
+        ],
+        [
+          "LPUART1",
+          "RX",
+          6
+        ],
+        [
+          "TIM2",
+          "CH4",
+          2
+        ],
+        [
+          "TIM21",
+          "CH2",
+          0
+        ],
+        [
+          "TSC",
+          "G1_IO4",
+          3
+        ],
+        [
+          "USART2",
+          "RX",
+          4
+        ]
+      ]
+    },
+    {
+      "pin": "PA5",
+      "label": "LD2 [Green Led]",
+      "kind": "led",
+      "af": [
+        [
+          "SPI1",
+          "SCK",
+          0
+        ],
+        [
+          "TIM2",
+          "CH1",
+          5
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ],
+        [
+          "TSC",
+          "G2_IO2",
+          3
+        ]
+      ]
+    },
+    {
+      "pin": "PC13",
+      "label": "B1 [Blue PushButton]",
+      "kind": "button",
+      "af": []
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PH0-OSC_IN",
+      "label": "MCO",
+      "kind": "gpio",
+      "af": [
+        [
+          "CRS",
+          "SYNC",
+          0
+        ]
+      ]
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LD2",
+        "pin": "PA5",
+        "color": "green"
+      }
+    ],
+    "buttons": [
+      {
+        "name": "B1",
+        "pin": "PC13",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

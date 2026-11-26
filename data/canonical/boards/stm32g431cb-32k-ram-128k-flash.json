@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32G431CB (32k RAM. 128k Flash)",
+    "slug": "stm32g431cb-32k-ram-128k-flash",
+    "vendor": "ST",
+    "family": null,
+    "kind": "st_board",
+    "batch": 3,
+    "url": "https://www.st.com/en/microcontrollers-microprocessors/stm32g431cb.html",
+    "source": "platform-ststm32",
+    "variants": [
+      "genericSTM32G431CB"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32G431CBYx",
+    "family": "STM32G4",
+    "package": "WLCSP49",
+    "flash_bytes": 131072,
+    "ram_bytes": 32768,
+    "f_cpu_hz": 170000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}

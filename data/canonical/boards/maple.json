@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "Maple",
+    "slug": "maple",
+    "vendor": "LeafLabs",
+    "family": null,
+    "kind": "third_party",
+    "batch": 1,
+    "url": "http://www.leaflabs.com/maple/",
+    "source": "platform-ststm32",
+    "variants": [
+      "maple"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32F103R(8-B)Tx",
+    "family": "STM32F1",
+    "package": "LQFP64",
+    "flash_bytes": 65536,
+    "ram_bytes": 20480,
+    "f_cpu_hz": 72000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}

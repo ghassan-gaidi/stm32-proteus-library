@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "NUCLEO-L011K4",
+    "slug": "nucleo-l011k4",
+    "vendor": "STMicroelectronics",
+    "family": "Nucleo-32",
+    "kind": "nucleo",
+    "batch": 2,
+    "url": "https://www.st.com/en/evaluation-tools/nucleo-l011k4.html",
+    "source": "ioc",
+    "variants": [
+      "B03_Nucleo_NUCLEO-L011K4_STM32L011K4_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32L011K(3-4)Tx",
+    "family": "STM32L0",
+    "package": "LQFP32",
+    "flash_bytes": 8192,
+    "ram_bytes": 2048,
+    "f_cpu_hz": 32000000
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA13",
+      "label": "TMS",
+      "kind": "debug",
+      "af": [
+        [
+          "COMP1",
+          "OUT",
+          7
+        ],
+        [
+          "I2C1",
+          "SDA",
+          3
+        ],
+        [
+          "LPTIM1",
+          "ETR",
+          1
+        ],
+        [
+          "LPUART1",
+          "RX",
+          6
+        ],
+        [
+          "SPI1",
+          "SCK",
+          5
+        ]
+      ]
+    },
+    {
+      "pin": "PA14",
+      "label": "TCK",
+      "kind": "debug",
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          7
+        ],
+        [
+          "I2C1",
+          "SMBA",
+          3
+        ],
+        [
+          "LPTIM1",
+          "OUT",
+          1
+        ],
+        [
+          "LPUART1",
+          "TX",
+          6
+        ],
+        [
+          "SPI1",
+          "MISO",
+          5
+        ],
+        [
+          "USART2",
+          "TX",
+          4
+        ]
+      ]
+    },
+    {
+      "pin": "PA15",
+      "label": "VCP_RX",
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "NSS",
+          0
+        ],
+        [
+          "TIM2",
+          "CH1",
+          5
+        ],
+        [
+          "TIM2",
+          "ETR",
+          2
+        ],
+        [
+          "USART2",
+          "RX",
+          4
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": "VCP_TX",
+      "kind": "gpio",
+      "af": [
+        [
+          "COMP2",
+          "OUT",
+          7
+        ],
+        [
+          "LPUART1",
+          "TX",
+          6
+        ],
+        [
+          "TIM2",
+          "CH3",
+          2
+        ],
+        [
+          "TIM21",
+          "CH1",
+          0
+        ],
+        [
+          "USART2",
+          "TX",
+          4
+        ]
+      ]
+    },
+    {
+      "pin": "PB3",
+      "label": "LD3 [Green]",
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "SCK",
+          0
+        ],
+        [
+          "TIM2",
+          "CH2",
+          2
+        ]
+      ]
+    },
+    {
+      "pin": "PC14-OSC32_IN",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    },
+    {
+      "pin": "PC15-OSC32_OUT",
+      "label": null,
+      "kind": "gpio",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

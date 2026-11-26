@@ -1,0 +1,592 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "STM32C0116-DK",
+    "slug": "stm32c0116-dk",
+    "vendor": "STMicroelectronics",
+    "family": "Discovery",
+    "kind": "discovery",
+    "batch": 3,
+    "url": null,
+    "source": "ioc",
+    "variants": [
+      "N04_Discovery_STM32C0116-DK_STM32C011F6U_Board_AllConfig"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32C011F(4-6)Ux",
+    "family": "STM32C0",
+    "package": "UFQFPN20",
+    "flash_bytes": 16384,
+    "ram_bytes": 6144,
+    "f_cpu_hz": null
+  },
+  "headers": [],
+  "used_pins": [
+    {
+      "pin": "PA10 [PA12]",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PA13",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM3",
+          "ETR",
+          3
+        ],
+        [
+          "USART2",
+          "RX",
+          4
+        ]
+      ]
+    },
+    {
+      "pin": "PA14-BOOT0",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "MCO_2",
+          11
+        ],
+        [
+          "SPI1",
+          "I2S_WS",
+          8
+        ],
+        [
+          "SPI1",
+          "NSS",
+          8
+        ],
+        [
+          "TIM1",
+          "CH1",
+          10
+        ],
+        [
+          "USART1",
+          "CK",
+          12
+        ],
+        [
+          "USART1",
+          "DE",
+          12
+        ],
+        [
+          "USART1",
+          "RTS",
+          12
+        ],
+        [
+          "USART2",
+          "RX",
+          9
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA2",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "I2S_SD",
+          0
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          0
+        ],
+        [
+          "TIM1",
+          "CH3",
+          5
+        ],
+        [
+          "TIM16",
+          "CH1N",
+          2
+        ],
+        [
+          "TIM3",
+          "ETR",
+          3
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA3",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "TIM1",
+          "CH1N",
+          2
+        ],
+        [
+          "TIM1",
+          "CH4",
+          5
+        ],
+        [
+          "USART2",
+          "RX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA4",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "I2S_WS",
+          0
+        ],
+        [
+          "SPI1",
+          "NSS",
+          0
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          2
+        ],
+        [
+          "TIM14",
+          "CH1",
+          4
+        ],
+        [
+          "TIM17",
+          "CH1N",
+          5
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA5",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "I2S_CK",
+          0
+        ],
+        [
+          "SPI1",
+          "SCK",
+          0
+        ],
+        [
+          "TIM1",
+          "CH1",
+          5
+        ],
+        [
+          "TIM1",
+          "CH3N",
+          2
+        ],
+        [
+          "USART2",
+          "RX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA6",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "I2S_MCK",
+          0
+        ],
+        [
+          "SPI1",
+          "MISO",
+          0
+        ],
+        [
+          "TIM1",
+          "BKIN",
+          2
+        ],
+        [
+          "TIM16",
+          "CH1",
+          5
+        ],
+        [
+          "TIM3",
+          "CH1",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA7",
+      "label": null,
+      "kind": "gpio",
+      "af": [
+        [
+          "SPI1",
+          "I2S_SD",
+          0
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          0
+        ],
+        [
+          "TIM1",
+          "CH1N",
+          2
+        ],
+        [
+          "TIM14",
+          "CH1",
+          4
+        ],
+        [
+          "TIM17",
+          "CH1",
+          5
+        ],
+        [
+          "TIM3",
+          "CH2",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA8",
+      "label": "Joystick",
+      "kind": "gpio",
+      "af": [
+        [
+          "RCC",
+          "MCO_1",
+          0
+        ],
+        [
+          "RCC",
+          "MCO_2",
+          15
+        ],
+        [
+          "SPI1",
+          "I2S_WS",
+          8
+        ],
+        [
+          "SPI1",
+          "NSS",
+          8
+        ],
+        [
+          "TIM1",
+          "CH1",
+          2
+        ],
+        [
+          "TIM1",
+          "CH2N",
+          9
+        ],
+        [
+          "TIM1",
+          "CH3N",
+          10
+        ],
+        [
+          "TIM14",
+          "CH1",
+          13
+        ],
+        [
+          "TIM3",
+          "CH3",
+          11
+        ],
+        [
+          "TIM3",
+          "CH4",
+          12
+        ],
+        [
+          "USART1",
+          "RX",
+          14
+        ],
+        [
+          "USART2",
+          "TX",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "PA9 [PA11]",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "PB6",
+      "label": "LED",
+      "kind": "led",
+      "af": [
+        [
+          "I2C1",
+          "SCL",
+          6
+        ],
+        [
+          "I2C1",
+          "SMBA",
+          7
+        ],
+        [
+          "SPI1",
+          "I2S_CK",
+          10
+        ],
+        [
+          "SPI1",
+          "I2S_MCK",
+          9
+        ],
+        [
+          "SPI1",
+          "I2S_SD",
+          8
+        ],
+        [
+          "SPI1",
+          "MISO",
+          9
+        ],
+        [
+          "SPI1",
+          "MOSI",
+          8
+        ],
+        [
+          "SPI1",
+          "SCK",
+          10
+        ],
+        [
+          "TIM1",
+          "CH2",
+          11
+        ],
+        [
+          "TIM1",
+          "CH3",
+          1
+        ],
+        [
+          "TIM16",
+          "BKIN",
+          14
+        ],
+        [
+          "TIM16",
+          "CH1N",
+          2
+        ],
+        [
+          "TIM17",
+          "BKIN",
+          15
+        ],
+        [
+          "TIM3",
+          "CH1",
+          12
+        ],
+        [
+          "TIM3",
+          "CH2",
+          13
+        ],
+        [
+          "TIM3",
+          "CH3",
+          3
+        ],
+        [
+          "USART1",
+          "CK",
+          4
+        ],
+        [
+          "USART1",
+          "CTS",
+          5
+        ],
+        [
+          "USART1",
+          "DE",
+          4
+        ],
+        [
+          "USART1",
+          "NSS",
+          5
+        ],
+        [
+          "USART1",
+          "RTS",
+          4
+        ],
+        [
+          "USART1",
+          "TX",
+          0
+        ]
+      ]
+    },
+    {
+      "pin": "PF2-NRST",
+      "label": "Button",
+      "kind": "button",
+      "af": [
+        [
+          "RCC",
+          "MCO_1",
+          0
+        ],
+        [
+          "TIM1",
+          "CH4",
+          1
+        ]
+      ]
+    },
+    {
+      "pin": "VP_SYS_VS_PINREMAP",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_PINREMAP_10_12",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    },
+    {
+      "pin": "VP_SYS_VS_Systick",
+      "label": null,
+      "kind": "virtual",
+      "af": []
+    }
+  ],
+  "onboard": {
+    "leds": [
+      {
+        "name": "LED",
+        "pin": "PB6",
+        "color": null
+      }
+    ],
+    "buttons": [
+      {
+        "name": "Button",
+        "pin": "PF2-NRST",
+        "function": null
+      }
+    ],
+    "crystals": [],
+    "debugger": "stlink"
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "mcu": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "used_pins": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "onboard": {
+      "source": "STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause"
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "af": {
+      "source": "stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "BSD-3-Clause"
+    ],
+    "physical": null
+  }
+}

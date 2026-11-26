@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "identity": {
+    "name": "ST B-U585I-IOT02A Discovery",
+    "slug": "st-b-u585i-iot02a-discovery",
+    "vendor": "ST",
+    "family": null,
+    "kind": "discovery",
+    "batch": 3,
+    "url": "https://www.st.com/en/evaluation-tools/b-u585i-iot02a.html",
+    "source": "platform-ststm32",
+    "variants": [
+      "disco_b_u585i_iot02a"
+    ]
+  },
+  "mcu": {
+    "part_number": "STM32U585AII6Q",
+    "family": null,
+    "package": null,
+    "flash_bytes": 2097152,
+    "ram_bytes": 262144,
+    "f_cpu_hz": 160000000
+  },
+  "headers": [],
+  "used_pins": [],
+  "onboard": {
+    "leds": [],
+    "buttons": [],
+    "crystals": [],
+    "debugger": null
+  },
+  "physical": {
+    "outline_mm": null,
+    "thickness_mm": null,
+    "mounting_holes": [],
+    "source": null,
+    "pads": null
+  },
+  "provenance": {
+    "identity": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "mcu": {
+      "source": "platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0"
+    },
+    "headers": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "used_pins": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "onboard": {
+      "source": null,
+      "commit": null,
+      "license": null
+    },
+    "physical": {
+      "source": null,
+      "commit": null,
+      "license": null
+    }
+  },
+  "licenses": {
+    "data": [
+      "Apache-2.0"
+    ],
+    "physical": null
+  }
+}
