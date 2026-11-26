@@ -1,0 +1,18 @@
+{
+  "batch-1": {
+    "ready_for_gui": 9,
+    "missing_header_geometry": 13
+  },
+  "batch-2": {
+    "missing_header_geometry": 104
+  },
+  "batch-3": {
+    "missing_header_geometry": 165
+  },
+  "batch-4": {
+    "missing_header_geometry": 169
+  },
+  "batch-5": {
+    "mcu_parts": 2032
+  }
+}

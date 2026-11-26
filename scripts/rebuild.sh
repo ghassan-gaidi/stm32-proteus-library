@@ -46,6 +46,7 @@ generate_output() {
   "$PY" scripts/generate_kicad_mod.py
   "$PY" scripts/generate_dxf.py
   "$PY" scripts/generate_3d_manifest.py
+  "$PY" scripts/generate_proteus_manifest.py
 }
 
 write_report() {

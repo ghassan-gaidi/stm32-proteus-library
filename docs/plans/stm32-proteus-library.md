@@ -84,6 +84,14 @@ data/raw/  data/normalized/  data/canonical/{boards,mcus,conflicts.csv}  gen/  d
 - [x] **Step 4 generate_dxf.py:** hand-rolled deterministic **DXF R12** outline from KiCad pad coords/outline; unknown dims emit a 20 mm placeholder outline, listed in `gen/missing_dims.csv`. **460** DXF files. Physical tag `kicad_footprint|st_user_manual|measured|null`.
 - [x] **Step 5 generate_3d_manifest.py:** list available `.step`/`.wrl` zips (piit79) only for boards whose footprint was matched, tag missing; `gen/3d_manifest.csv`. **9/460** boards with models. No 3D binaries redistributed.
 - [x] **Step 6 report.py:** `gen/summary.md` counts + `gen/missing_dims.csv`. **Exit (Batch 1):** DXF + pinout + 3D manifest for Batch-1 boards; `missing_dims.csv` lists all boards lacking dims. **Commit** `feat: phase3 pinout kicad dxf generation`.
+
+### Phase 4 — Proteus GUI packaging (manual, per batch)
+**Files:** `docs/proteus-packaging.md`, `scripts/generate_proteus_manifest.py`, `proteus/batch-<n>/`. `.LIB`/`.IDX` stay GUI-only (EULA §6).
+- [x] **Step 1:** Write the repeatable GUI recipe: device naming, pin order from `gen/pinout`, `PRIMITIVE=NULL`, `VSM=N/A`, DXF/footprint attachment, per-board `packaged` tracking, attribution rules.
+- [x] **Step 2:** `generate_proteus_manifest.py` emits `proteus/batch-1..4/manifest.csv` + `MANIFEST.md` with statuses (`ready_for_gui`, `missing_header_geometry`, `missing_physical`) and `proteus/batch-5/mcus.csv` for MCU-only parts (currently **2032** unreferenced MCU documents).
+- [ ] **Step 3:** Package Batch 1 (22 boards) in the Proteus GUI; record dates in `proteus/batch-1/packaged.csv`.
+- [ ] **Step 4:** Package batches 2–4 (ST Nucleo, Discovery/Eval/IoT, remaining third-party).
+- [ ] **Step 5:** Package batch 5 MCU schematic parts as needed.
 <!-- APPEND -->
 
 
