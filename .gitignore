@@ -1,11 +1,18 @@
 # Research resources are fetched by pinned commit, never committed (see SOURCES.md)
 resources/
+data/raw/
 
-# Generated pipeline outputs
+# Generated pipeline outputs (reproduce with `bash scripts/rebuild.sh`)
 build/
 out/
 dist/
 generated/
+data/normalized/
+data/canonical/boards/
+data/canonical/mcus/
+gen/
+dxf/
+validation/*.log
 
 # Python
 __pycache__/

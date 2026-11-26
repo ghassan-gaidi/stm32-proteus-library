@@ -1,0 +1,54 @@
+{
+  "research_root": "~/stm32-proteus-research/resources",
+  "sources": [
+    {
+      "name": "STM32_open_pin_data",
+      "url": "https://github.com/STMicroelectronics/STM32_open_pin_data",
+      "commit": "45c04599e2e0a788c5ed9b6218dc5a28a36041f7",
+      "license": "BSD-3-Clause",
+      "used_for": "MCU pins/signals/packages, ST board .ioc pin configuration"
+    },
+    {
+      "name": "stm32-data-generated",
+      "url": "https://github.com/embassy-rs/stm32-data-generated",
+      "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
+      "license": null,
+      "used_for": "alternate-function numbers and embassy-only MCU union"
+    },
+    {
+      "name": "platform-ststm32",
+      "url": "https://github.com/platformio/platform-ststm32",
+      "commit": "c419cfe0d69d7a7bbd43ccdfbc94beaf92d0270f",
+      "license": "Apache-2.0",
+      "used_for": "board metadata (vendor, flash, ram, clock, url)"
+    },
+    {
+      "name": "Arduino_Core_STM32",
+      "url": "https://github.com/stm32duino/Arduino_Core_STM32",
+      "commit": "0bac153da08281138042177087090a120abcc971",
+      "license": "BSD-3-Clause (per-file)",
+      "used_for": "Arduino pin numbering for third-party cards"
+    },
+    {
+      "name": "Kicad-STM32",
+      "url": "https://github.com/piit79/Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null,
+      "used_for": "third-party card footprints, symbols, 3D models"
+    },
+    {
+      "name": "kicad-footprints",
+      "url": "https://gitlab.com/kicad/libraries/kicad-footprints",
+      "commit": "99c3ec924043f946957f50630b653cc6698d877a",
+      "license": "CC-BY-SA-4.0",
+      "used_for": "generic physical dimensions where a matching footprint exists"
+    },
+    {
+      "name": "kicad-symbols",
+      "url": "https://gitlab.com/kicad/libraries/kicad-symbols",
+      "commit": "eaf473e70f034e0b6dd369d213b8aab9687d7d8b",
+      "license": "CC-BY-SA-4.0",
+      "used_for": "generic symbol geometry reference"
+    }
+  ]
+}
