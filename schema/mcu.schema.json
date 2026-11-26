@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ghassan-gaidi/stm32-proteus-library/schema/mcu.schema.json",
+  "title": "Canonical STM32 MCU",
+  "version": "1.0",
+  "type": "object",
+  "required": ["schema_version", "identity", "memory", "pins", "provenance", "licenses"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "identity": {
+      "type": "object",
+      "required": [
+        "part_number",
+        "slug",
+        "st_ref_name",
+        "family",
+        "line",
+        "package",
+        "core",
+        "frequency_mhz",
+        "part_aliases",
+        "source"
+      ],
+      "properties": {
+        "part_number": { "type": "string", "minLength": 1 },
+        "slug": { "type": "string", "minLength": 1 },
+        "st_ref_name": { "type": ["string", "null"] },
+        "family": { "type": ["string", "null"] },
+        "line": { "type": ["string", "null"] },
+        "package": { "type": ["string", "null"] },
+        "core": { "type": ["string", "null"] },
+        "frequency_mhz": { "type": ["number", "null"], "exclusiveMinimum": 0 },
+        "part_aliases": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "source": { "type": "string" }
+      }
+    },
+    "memory": {
+      "type": "object",
+      "required": ["flash_bytes", "ram_bytes", "flash_options_bytes"],
+      "properties": {
+        "flash_bytes": { "type": ["integer", "null"], "minimum": 0 },
+        "ram_bytes": { "type": ["integer", "null"], "minimum": 0 },
+        "flash_options_bytes": {
+          "type": "array",
+          "items": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "pins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["position", "name", "type", "signals"],
+        "properties": {
+          "position": { "type": ["integer", "string"] },
+          "name": { "type": "string" },
+          "type": { "type": ["string", "null"] },
+          "signals": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["name", "af"],
+              "properties": {
+                "name": { "type": "string" },
+                "af": { "type": ["integer", "null"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["source", "commit", "license"],
+        "properties": {
+          "source": { "type": ["string", "null"] },
+          "commit": { "type": ["string", "null"] },
+          "license": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "licenses": {
+      "type": "object",
+      "required": ["data"],
+      "properties": {
+        "data": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

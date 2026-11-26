@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ghassan-gaidi/stm32-proteus-library/schema/board.schema.json",
+  "title": "Canonical STM32 board",
+  "version": "1.0",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "identity",
+    "mcu",
+    "headers",
+    "used_pins",
+    "onboard",
+    "physical",
+    "provenance",
+    "licenses"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "identity": {
+      "type": "object",
+      "required": ["name", "slug", "vendor", "family", "kind", "batch", "url", "source"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1 },
+        "slug": { "type": "string", "minLength": 1 },
+        "vendor": { "type": "string", "minLength": 1 },
+        "family": { "type": ["string", "null"] },
+        "kind": { "type": "string" },
+        "batch": { "type": "integer", "minimum": 0, "maximum": 5 },
+        "url": { "type": ["string", "null"] },
+        "source": { "type": "string" },
+        "variants": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "mcu": {
+      "type": ["object", "null"],
+      "required": ["part_number", "family", "package", "flash_bytes", "ram_bytes", "f_cpu_hz"],
+      "properties": {
+        "part_number": { "type": "string", "minLength": 1 },
+        "family": { "type": ["string", "null"] },
+        "package": { "type": ["string", "null"] },
+        "flash_bytes": { "type": ["integer", "null"], "minimum": 0 },
+        "ram_bytes": { "type": ["integer", "null"], "minimum": 0 },
+        "f_cpu_hz": { "type": ["integer", "null"], "minimum": 0 }
+      }
+    },
+    "headers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "pins"],
+        "properties": {
+          "name": { "type": "string" },
+          "pins": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["position", "pn", "names", "power", "af"],
+              "properties": {
+                "position": { "type": ["integer", "string"] },
+                "pn": { "type": ["string", "null"] },
+                "names": {
+                  "type": "array",
+                  "items": { "type": "string" }
+                },
+                "power": { "type": "boolean" },
+                "af": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "minItems": 3,
+                    "maxItems": 3,
+                    "prefixItems": [
+                      { "type": "string" },
+                      { "type": "string" },
+                      { "type": ["integer", "string", "null"] }
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "used_pins": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pin", "label", "kind"],
+        "properties": {
+          "pin": { "type": "string" },
+          "label": { "type": ["string", "null"] },
+          "kind": { "type": "string" }
+        }
+      }
+    },
+    "onboard": {
+      "type": "object",
+      "required": ["leds", "buttons", "crystals", "debugger"],
+      "properties": {
+        "leds": { "type": "array", "items": { "$ref": "#/$defs/onboardPart" } },
+        "buttons": { "type": "array", "items": { "$ref": "#/$defs/onboardPart" } },
+        "crystals": { "type": "array", "items": { "$ref": "#/$defs/onboardPart" } },
+        "debugger": { "type": ["string", "null"] }
+      }
+    },
+    "physical": {
+      "type": "object",
+      "required": ["outline_mm", "thickness_mm", "mounting_holes", "source", "pads"],
+      "properties": {
+        "outline_mm": {
+          "type": ["object", "null"],
+          "required": ["width", "height"],
+          "properties": {
+            "width": { "type": "number", "exclusiveMinimum": 0 },
+            "height": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        },
+        "thickness_mm": { "type": ["number", "null"] },
+        "mounting_holes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["x", "y", "diameter_mm"],
+            "properties": {
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "diameter_mm": { "type": "number" }
+            }
+          }
+        },
+        "source": {
+          "type": ["string", "null"],
+          "enum": ["st_user_manual", "kicad_footprint", "measured", null]
+        },
+        "pads": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "required": ["number", "x", "y", "pitch_mm", "drill_mm"],
+            "properties": {
+              "number": { "type": ["integer", "string"] },
+              "x": { "type": "number" },
+              "y": { "type": "number" },
+              "pitch_mm": { "type": ["number", "null"] },
+              "drill_mm": { "type": ["number", "null"] }
+            }
+          }
+        }
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["source", "commit", "license"],
+        "properties": {
+          "source": { "type": ["string", "null"] },
+          "commit": { "type": ["string", "null"] },
+          "license": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "licenses": {
+      "type": "object",
+      "required": ["data", "physical"],
+      "properties": {
+        "data": { "type": "array", "items": { "type": "string" } },
+        "physical": { "type": ["string", "null"] }
+      }
+    }
+  },
+  "$defs": {
+    "onboardPart": {
+      "type": "object",
+      "required": ["name", "pin"],
+      "properties": {
+        "name": { "type": "string" },
+        "pin": { "type": ["string", "null"] },
+        "color": { "type": ["string", "null"] },
+        "function": { "type": ["string", "null"] }
+      }
+    }
+  }
+}
