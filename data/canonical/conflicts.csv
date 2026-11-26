@@ -1,0 +1,215 @@
+field,source_a,value_a,source_b,value_b,winner,note
+3d-printer-control-board.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+3d-printer-controller.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board metadata
+3d-printer-controller.mcu.ram_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board metadata
+96boards-argonkey-steval-mki187v1.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+96boards-b96b-f446ve.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+96boards-neonkey.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+96boards-neonkey.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2091752,STM32_open_pin_data,ST package flash vs board metadata
+96boards-neonkey.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+acsip-s76s.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,196608,STM32_open_pin_data,ST package flash vs board metadata
+armstrap-eagle-1024.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+armstrap-eagle-1024.mcu.ram_bytes,STM32_open_pin_data,131072,platform-ststm32,196608,STM32_open_pin_data,ST package RAM vs board metadata
+armstrap-eagle-2048.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2091752,STM32_open_pin_data,ST package flash vs board metadata
+armstrap-eagle-2048.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+b-g473e-zest1s.mcu.flash_bytes,STM32_open_pin_data,131072,stm32-data-generated,262144,STM32_open_pin_data,embassy chip STM32G473QB
+b-g474e-dpow1.mcu.flash_bytes,STM32_open_pin_data,131072,stm32-data-generated,262144,STM32_open_pin_data,embassy chip STM32G474RB
+b-l475e-iot01a1.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32L475VC
+b-l475e-iot01a2.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32L475VC
+b-l4s5i-iot01a.mcu.flash_bytes,STM32_open_pin_data,2097152,stm32-data-generated,4194304,STM32_open_pin_data,embassy chip STM32L4S5VI
+blackpill-f103c8-128k.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+blackpill-f303cc.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
+blackpill-f303cc.mcu.ram_bytes,STM32_open_pin_data,32768,platform-ststm32,40960,STM32_open_pin_data,ST package RAM vs board metadata
+bluepill-f103c8-128k.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+blues-cygnet.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
+blues-swan-r5.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board metadata
+blueswireless-swan-r5.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board metadata
+devebox-h743vitx.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board metadata
+devebox-h750vbtx.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+devebox-h750vbtx.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,131072,STM32_open_pin_data,ST package RAM vs board metadata
+electrosmith-daisy-patch-sm.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board metadata
+electrosmith-daisy-petal-sm.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board metadata
+electrosmith-daisy.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board metadata
+elektor-lora-node-core-f072c8-128-kb.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+espotel-lora-module.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+f407vg.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+fysetc-s6.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+l476dmw1k.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+leafony-systems-ap03.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+m200-v2.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,122880,STM32_open_pin_data,ST package flash vs board metadata
+m200-v2.mcu.ram_bytes,STM32_open_pin_data,16384,platform-ststm32,15168,STM32_open_pin_data,ST package RAM vs board metadata
+m300.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,122880,STM32_open_pin_data,ST package flash vs board metadata
+m300.mcu.ram_bytes,STM32_open_pin_data,16384,platform-ststm32,15168,STM32_open_pin_data,ST package RAM vs board metadata
+malyan-m200-v1.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,122880,STM32_open_pin_data,ST package flash vs board metadata
+maple-mini-bootloader-2-0.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,122880,STM32_open_pin_data,ST package flash vs board metadata
+maple-mini-original.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,110592,STM32_open_pin_data,ST package flash vs board metadata
+maple.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,110592,STM32_open_pin_data,ST package flash vs board metadata
+maple.mcu.ram_bytes,STM32_open_pin_data,20480,platform-ststm32,17408,STM32_open_pin_data,ST package RAM vs board metadata
+mbed-connect-cloud.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board metadata
+mbed-connect-cloud.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+microduino-core-stm32-to-flash.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,108000,STM32_open_pin_data,ST package flash vs board metadata
+microsoft-azure-iot-development-kit-mxchip-az3166.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+mkr-sharky.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+mkr-sharky.mcu.ram_bytes,STM32_open_pin_data,262144,platform-ststm32,196608,STM32_open_pin_data,ST package RAM vs board metadata
+mts-dragonfly.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+multitech-mdot-f411.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+multitech-mdot.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+nucleo-c031c6.mcu.flash_bytes,STM32_open_pin_data,16384,platform-ststm32,32768,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f042k6.mcu.flash_bytes,STM32_open_pin_data,16384,platform-ststm32,32768,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f072rb.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f091rc.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f103rb.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f207zg.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f302r8.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,65536,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f303k8.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,65536,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f303re.mcu.flash_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f303ze.mcu.flash_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f334r8.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,65536,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f334r8.mcu.ram_bytes,STM32_open_pin_data,12288,platform-ststm32,16384,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-f401re.mcu.flash_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f410rb.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f411re.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f412zg.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f413zh.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,1572864,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f439zi.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f439zi.mcu.flash_bytes,STM32_open_pin_data,1048576,stm32-data-generated,2097152,STM32_open_pin_data,embassy chip STM32F439ZG
+nucleo-f446re.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f446ze.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f722ze.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-f722ze.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-f767zi.mcu.flash_bytes,STM32_open_pin_data,2097152,stm32-data-generated,4194304,STM32_open_pin_data,embassy chip STM32F767ZI
+nucleo-f767zi.mcu.ram_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-g031k8.mcu.flash_bytes,STM32_open_pin_data,16384,platform-ststm32,65536,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-g071rb.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-g0b1re.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-g431kb.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-g431rb.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-g474re.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-g474re.mcu.flash_bytes,STM32_open_pin_data,131072,stm32-data-generated,262144,STM32_open_pin_data,embassy chip STM32G474RB
+nucleo-g491re.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-g491re.mcu.ram_bytes,STM32_open_pin_data,131072,platform-ststm32,114688,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-h723zg.mcu.ram_bytes,STM32_open_pin_data,577536,platform-ststm32,327680,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-h743zi.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-h745zi-q.mcu.flash_bytes,STM32_open_pin_data,2097152,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-h745zi-q.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-h753zi.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-l011k4.mcu.flash_bytes,STM32_open_pin_data,8192,platform-ststm32,16384,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l031k6.mcu.flash_bytes,STM32_open_pin_data,16384,platform-ststm32,32768,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l053r8.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,65536,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l073rz.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,196608,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l432kc.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l452re.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l476rg.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l476rg.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32L476RC
+nucleo-l476rg.mcu.ram_bytes,STM32_open_pin_data,131072,platform-ststm32,98304,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-l496zg.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l496zg.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32L496ZE
+nucleo-l4p5zg.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32L4P5ZE
+nucleo-l4r5zi.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l4r5zi.mcu.flash_bytes,STM32_open_pin_data,1048576,stm32-data-generated,2097152,STM32_open_pin_data,embassy chip STM32L4R5ZG
+nucleo-l552ze-q.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board upload maximum
+nucleo-l552ze-q.mcu.ram_bytes,STM32_open_pin_data,262144,platform-ststm32,196608,STM32_open_pin_data,ST package RAM vs board upload maximum
+nucleo-u575zi-q.mcu.ram_bytes,STM32_open_pin_data,804864,platform-ststm32,786432,STM32_open_pin_data,ST package RAM vs board upload maximum
+olimex-olimexino-stm32f3.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
+olimex-olimexino-stm32f3.mcu.ram_bytes,STM32_open_pin_data,32768,platform-ststm32,40960,STM32_open_pin_data,ST package RAM vs board metadata
+olimex-stm32-h103.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+olimexino-stm32.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+pybstick-lite-26.mcu.flash_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+pybstick-standard-26.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+pybstick26-duino.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+rak811-lora-tracker.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+rak811-lora-tracker.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+rak811-lora-tracker.mcu.ram_bytes,STM32_open_pin_data,10240,platform-ststm32,16384,STM32_open_pin_data,ST package RAM vs board metadata
+rak811-lora-tracker.mcu.ram_bytes,STM32_open_pin_data,10240,platform-ststm32,32768,STM32_open_pin_data,ST package RAM vs board metadata
+rushup-cloud-jam-l4.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+rushup-cloud-jam.mcu.flash_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+rymcu-nebula-pi-f103ve-64k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+rymcu-nebula-pi-f103ve-64k-ram-512k-flash.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+rymcu-stm32f407ve-192k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,514288,STM32_open_pin_data,ST package flash vs board metadata
+sakura-io-evaluation-board.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+seeed-arch-max.mcu.ram_bytes,STM32_open_pin_data,131072,platform-ststm32,196608,STM32_open_pin_data,ST package RAM vs board metadata
+seeed-wio-3g.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board metadata
+seeed-wio-3g.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+sigma-ic-agafia-sg0.mcu.flash_bytes,STM32_open_pin_data,32768,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+sparky-v1-f303.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
+sparky-v1-f303.mcu.ram_bytes,STM32_open_pin_data,32768,platform-ststm32,40960,STM32_open_pin_data,ST package RAM vs board metadata
+st-sensor-node.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+steval-smartag2.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32L4P5CE
+stm32-e407.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32-h407.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm3210c-eval.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board upload maximum
+stm32373c-eval.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board upload maximum
+stm32373c-eval.mcu.ram_bytes,STM32_open_pin_data,16384,platform-ststm32,32768,STM32_open_pin_data,ST package RAM vs board upload maximum
+stm32f103r6-10k-ram-32k-flash.mcu.flash_bytes,STM32_open_pin_data,16384,platform-ststm32,32768,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103r6-10k-ram-32k-flash.mcu.ram_bytes,STM32_open_pin_data,6144,platform-ststm32,10240,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f103rb-20k-ram-128k-flash.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103rd-64k-ram-384k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,393216,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103rd-64k-ram-384k-flash.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f103re-64k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103re-64k-ram-512k-flash.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f103rg-96k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,786432,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103t6-10k-ram-32k-flash.mcu.flash_bytes,STM32_open_pin_data,16384,platform-ststm32,32768,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103t6-10k-ram-32k-flash.mcu.ram_bytes,STM32_open_pin_data,6144,platform-ststm32,10240,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f103tb-20k-ram-128k-flash.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103vb-20k-ram-128k-flash.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103vd-64k-ram-384k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,393216,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103vd-64k-ram-384k-flash.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f103ve-64k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103ve-64k-ram-512k-flash.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f103vg-96k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,786432,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103zd-64k-ram-384k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,393216,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103zd-64k-ram-384k-flash.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f103ze-64k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f103ze-64k-ram-512k-flash.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f103zg-96k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,786432,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32f373rc-32k-ram-256k-flash.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
+stm32f373rc-32k-ram-256k-flash.mcu.ram_bytes,STM32_open_pin_data,16384,platform-ststm32,32768,STM32_open_pin_data,ST package RAM vs board metadata
+stm32f401cc-64k-ram-256k-flash.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
+stm32f401ce-96k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f401rc-64k-ram-256k-flash.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
+stm32f401re-96k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f407ig-192k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32f407ve-192k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,514288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f407vg-128k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32f410cb-32k-ram-128k-flash.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+stm32f410rb-32k-ram-128k-flash.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+stm32f411ce-128k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f411re-128k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f412cg-256k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32f412rg-256k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32f413ch-320k-ram-1536k-flash.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,1572864,STM32_open_pin_data,ST package flash vs board metadata
+stm32f413rh-320k-ram-1536k-flash.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,1572864,STM32_open_pin_data,ST package flash vs board metadata
+stm32f417vg-128k-ram-1024k-flash.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+stm32f446re-128k-ram-512k-flash.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+stm32f7508-dk.mcu.ram_bytes,STM32_open_pin_data,327680,platform-ststm32,348160,STM32_open_pin_data,ST package RAM vs board upload maximum
+stm32g0c1e-ev.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32G0C1VC
+stm32g474e-eval.mcu.flash_bytes,STM32_open_pin_data,131072,stm32-data-generated,262144,STM32_open_pin_data,embassy chip STM32G474QB
+stm32g484e-eval.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32G484QE
+stm32h747i-disco.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board upload maximum
+stm32h750vbt6-1024k-ram-128k-flash.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board metadata
+stm32l476g-disco.mcu.flash_bytes,STM32_open_pin_data,262144,stm32-data-generated,524288,STM32_open_pin_data,embassy chip STM32L476VC
+stm32l476g-eval.mcu.flash_bytes,STM32_open_pin_data,524288,stm32-data-generated,1048576,STM32_open_pin_data,embassy chip STM32L476ZE
+thunderpack-v1-0.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,196608,STM32_open_pin_data,ST package flash vs board metadata
+thunderpack-v1-1.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+tiny-stm103t.mcu.flash_bytes,STM32_open_pin_data,65536,platform-ststm32,131072,STM32_open_pin_data,ST package flash vs board metadata
+u-blox-c030-n211-iot-starter-kit.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+u-blox-c030-r410m-iot.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+u-blox-c030-u201-iot-starter-kit.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+u-blox-evk-odin-w2.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board metadata
+u-blox-evk-odin-w2.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+u-blox-odin-w2.mcu.flash_bytes,STM32_open_pin_data,1048576,platform-ststm32,2097152,STM32_open_pin_data,ST package flash vs board metadata
+u-blox-odin-w2.mcu.ram_bytes,STM32_open_pin_data,196608,platform-ststm32,262144,STM32_open_pin_data,ST package RAM vs board metadata
+vake-v1-0.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+vccgnd-f103zet6-mini.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+vccgnd-f103zet6-mini.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+vccgnd-f407zgt6-mini.mcu.flash_bytes,STM32_open_pin_data,524288,platform-ststm32,1048576,STM32_open_pin_data,ST package flash vs board metadata
+waveshare-open103z.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+waveshare-open103z.mcu.ram_bytes,STM32_open_pin_data,49152,platform-ststm32,65536,STM32_open_pin_data,ST package RAM vs board metadata
+weact-studio-blackpill-v2-0-stm32f401cc.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,262144,STM32_open_pin_data,ST package flash vs board metadata
+weact-studio-blackpill-v2-0-stm32f411ce.mcu.flash_bytes,STM32_open_pin_data,262144,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+weact-studio-blackpill-v3-0-stm32f401ce.mcu.flash_bytes,STM32_open_pin_data,393216,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+weact-studio-ministm32h743vitx.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,524288,STM32_open_pin_data,ST package RAM vs board metadata
+weact-studio-ministm32h750vbtx.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+weact-studio-ministm32h750vbtx.mcu.ram_bytes,STM32_open_pin_data,884736,platform-ststm32,131072,STM32_open_pin_data,ST package RAM vs board metadata
+weact-studio-stm32g474-coreboard.mcu.flash_bytes,STM32_open_pin_data,131072,platform-ststm32,524288,STM32_open_pin_data,ST package flash vs board metadata
+wraith-v1-esc.mcu.ram_bytes,STM32_open_pin_data,8192,platform-ststm32,7936,STM32_open_pin_data,ST package RAM vs board metadata

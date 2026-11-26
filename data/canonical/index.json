@@ -1,0 +1,23 @@
+{
+  "boards": 460,
+  "boards_by_batch": {
+    "0": 0,
+    "1": 22,
+    "2": 104,
+    "3": 165,
+    "4": 169,
+    "5": 0
+  },
+  "boards_by_kind": {
+    "discovery": 100,
+    "evaluation": 55,
+    "expansion": 4,
+    "nucleo": 104,
+    "st_board": 10,
+    "third_party": 187
+  },
+  "mcu_documents": 2282,
+  "mcu_union": 3114,
+  "conflicts": 214,
+  "merged_variant_duplicates": 0
+}
