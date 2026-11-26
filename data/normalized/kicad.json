@@ -1,12 +1,27 @@
 {
-  "source": "Kicad-STM32",
-  "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
-  "license": null,
+  "sources": {
+    "Kicad-STM32": {
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null
+    },
+    "kicad-footprints": {
+      "commit": "99c3ec924043f946957f50630b653cc6698d877a",
+      "license": "CC-BY-SA-4.0"
+    },
+    "kicad-symbols": {
+      "commit": "eaf473e70f034e0b6dd369d213b8aab9687d7d8b",
+      "license": "CC-BY-SA-4.0"
+    }
+  },
   "footprints": {
     "BlackPill": {
+      "kind": "pill",
+      "source": "Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null,
       "variants": [
-        "YAAJ_BlackPill_1",
-        "YAAJ_BlackPill_2"
+        "YAAJ_BlackPill_1.kicad_mod",
+        "YAAJ_BlackPill_2.kicad_mod"
       ],
       "outline_mm": {
         "width": 24.7,
@@ -263,9 +278,13 @@
       ]
     },
     "BlackPill SWD": {
+      "kind": "pill",
+      "source": "Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null,
       "variants": [
-        "YAAJ_BlackPill_SWD_1",
-        "YAAJ_BlackPill_SWD_2"
+        "YAAJ_BlackPill_SWD_1.kicad_mod",
+        "YAAJ_BlackPill_SWD_2.kicad_mod"
       ],
       "outline_mm": {
         "width": 24.7,
@@ -546,9 +565,13 @@
       ]
     },
     "BluePill": {
+      "kind": "pill",
+      "source": "Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null,
       "variants": [
-        "YAAJ_BluePill_1",
-        "YAAJ_BluePill_2"
+        "YAAJ_BluePill_1.kicad_mod",
+        "YAAJ_BluePill_2.kicad_mod"
       ],
       "outline_mm": {
         "width": 23.1,
@@ -847,9 +870,13 @@
       ]
     },
     "BluePill SWD": {
+      "kind": "pill",
+      "source": "Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null,
       "variants": [
-        "YAAJ_BluePill_SWD_1",
-        "YAAJ_BluePill_SWD_2"
+        "YAAJ_BluePill_SWD_1.kicad_mod",
+        "YAAJ_BluePill_SWD_2.kicad_mod"
       ],
       "outline_mm": {
         "width": 23.1,
@@ -1165,15 +1192,19 @@
           "drill_mm": 1.0
         }
       ],
-      "pitch_mm": 1.27,
+      "pitch_mm": 2.54,
       "models": [
         "YAAJ_BluePill_PinHeaders_B_SWD_cp.wrl",
         "YAAJ_BluePill_PinSockets_B_SWD_cp.wrl"
       ]
     },
     "WeAct BlackPill": {
+      "kind": "pill",
+      "source": "Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null,
       "variants": [
-        "YAAJ_WeAct_BlackPill_2"
+        "YAAJ_WeAct_BlackPill_2.kicad_mod"
       ],
       "outline_mm": {
         "width": 23.1,
@@ -1472,8 +1503,12 @@
       ]
     },
     "WeAct BlackPill SWD": {
+      "kind": "pill",
+      "source": "Kicad-STM32",
+      "commit": "a6735f09fd0b003810c872f5f54c5c9e6135c137",
+      "license": null,
       "variants": [
-        "YAAJ_WeAct_BlackPill_SWD_2"
+        "YAAJ_WeAct_BlackPill_SWD_2.kicad_mod"
       ],
       "outline_mm": {
         "width": 23.1,
@@ -1789,7 +1824,7 @@
           "drill_mm": 1.0
         }
       ],
-      "pitch_mm": 1.269,
+      "pitch_mm": 2.54,
       "models": [
         "YAAJ_BluePill_PinHeaders_H_SWD_cp.wrl",
         "YAAJ_BluePill_PinHeaders_No_SWD_cp.wrl",
@@ -1797,6 +1832,305 @@
         "YAAJ_BluePill_PinSockets_H_SWD_cp.wrl",
         "YAAJ_BluePill_PinSockets_No_SWD_cp.wrl",
         "YAAJ_BluePill_PinSockets_V_SWD_cp.wrl"
+      ]
+    },
+    "Maple Mini": {
+      "kind": "module",
+      "source": "kicad-footprints",
+      "commit": "99c3ec924043f946957f50630b653cc6698d877a",
+      "license": "CC-BY-SA-4.0",
+      "variants": [
+        "Maple_Mini.kicad_mod"
+      ],
+      "outline_mm": {
+        "width": 18.28,
+        "height": 52.57
+      },
+      "pads": [
+        {
+          "number": 1,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 0.0,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 2,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 2.54,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 3,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 5.08,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 4,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 7.62,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 5,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 10.16,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 6,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 12.7,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 7,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 15.24,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 8,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 17.78,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 9,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 20.32,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 10,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 22.86,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 11,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 25.4,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 12,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 27.94,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 13,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 30.48,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 14,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 33.02,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 15,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 35.56,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 16,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 38.1,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 17,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 40.64,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 18,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 43.18,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 19,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 45.72,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 20,
+          "kind": "thru_hole",
+          "x": 0.0,
+          "y": 48.26,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 40,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 0.0,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 39,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 2.54,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 38,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 5.08,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 37,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 7.62,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 36,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 10.16,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 35,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 12.7,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 34,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 15.24,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 33,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 17.78,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 32,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 20.32,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 31,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 22.86,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 30,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 25.4,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 29,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 27.94,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 28,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 30.48,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 27,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 33.02,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 26,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 35.56,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 25,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 38.1,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 24,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 40.64,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 23,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 43.18,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 22,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 45.72,
+          "drill_mm": 0.762
+        },
+        {
+          "number": 21,
+          "kind": "thru_hole",
+          "x": 15.24,
+          "y": 48.26,
+          "drill_mm": 0.762
+        }
+      ],
+      "pitch_mm": 2.54,
+      "models": [
+        "Maple_Mini.step"
       ]
     }
   },
@@ -2245,6 +2579,54 @@
         "8": "PA11",
         "9": "PA12"
       }
+    },
+    "Maple Mini": {
+      "file": "Maple_Mini.kicad_sym",
+      "pins": {
+        "1": "VCC",
+        "2": "GND",
+        "3": "BUT/D32",
+        "4": "SCL1/D15",
+        "5": "SDA1/D16",
+        "6": "D17",
+        "7": "D18",
+        "8": "D19",
+        "9": "D20",
+        "10": "D21",
+        "11": "D22",
+        "12": "D23",
+        "13": "D24",
+        "14": "RX1/D25",
+        "15": "TX1/D26",
+        "16": "D27",
+        "17": "MOSI2/D28",
+        "18": "MISO2/D29",
+        "19": "SCK2/D30",
+        "20": "SS2/D31",
+        "21": "VIN",
+        "22": "D0/SDA2",
+        "23": "D1/SCL2",
+        "24": "D2",
+        "25": "D3",
+        "26": "D4/MOSI1",
+        "27": "D5/MISO1",
+        "28": "D6/SCK1",
+        "29": "D7/SS1",
+        "30": "D8/RX2",
+        "31": "D9/TX2",
+        "32": "D10",
+        "33": "D11",
+        "34": "~{RESET}",
+        "35": "D12",
+        "36": "D13",
+        "37": "D14",
+        "38": "VBAT",
+        "39": "AV-",
+        "40": "AV+"
+      },
+      "source": "kicad-symbols",
+      "commit": "eaf473e70f034e0b6dd369d213b8aab9687d7d8b",
+      "license": "CC-BY-SA-4.0"
     }
   }
 }

@@ -22,7 +22,7 @@
     )
     (symbol "Leafony Systems AP03_1_1"
       (pin bidirectional line (at -12.70 1.27 0) (length 2.54)
-        (name "STM32L452R(C-E)Yx" (effects (font (size 1.27 1.27))))
+        (name "STM32L452R(C-E)Tx" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
     )

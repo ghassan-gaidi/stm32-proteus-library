@@ -22,7 +22,7 @@
     )
     (symbol "PYBStick Lite 26_1_1"
       (pin bidirectional line (at -12.70 1.27 0) (length 2.54)
-        (name "STM32F401C(D-E)Yx" (effects (font (size 1.27 1.27))))
+        (name "STM32F401C(D-E)Ux" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
     )

@@ -8,11 +8,11 @@ board,slug,batch,kind,vendor,mcu,outline_mm,physical_source,headers,status
 3DP001V1 Evaluation board for 3D printer,3dp001v1-evaluation-board-for-3d-printer,3,evaluation,ST,STM32F401V(D-E)Tx,,,0,dims_unknown
 96Boards Argonkey (STEVAL-MKI187V1),96boards-argonkey-steval-mki187v1,4,third_party,96Boards,STM32F412C(E-G)Ux,,,0,dims_unknown
 96Boards B96B-F446VE,96boards-b96b-f446ve,4,third_party,96Boards,STM32F446V(C-E)Tx,,,0,dims_unknown
-96Boards Neonkey,96boards-neonkey-b96b-neonkey,4,third_party,96Boards,STM32F411C(C-E)Yx,,,0,dims_unknown
+96Boards Neonkey,96boards-neonkey-b96b-neonkey,4,third_party,96Boards,STM32F411C(C-E)Ux,,,0,dims_unknown
 96Boards Neonkey,96boards-neonkey,4,third_party,96Boards,STM32F427V(G-I)Tx,,,0,dims_unknown
 ACSIP S76S,acsip-s76s,4,third_party,ACSIP,STM32L073R(B-Z)Tx,,,0,dims_unknown
 Adafruit Feather STM32F405,adafruit-feather-stm32f405,4,third_party,Adafruit,STM32F405RGTx,,,0,dims_unknown
-AfroFlight Rev5 (8MHz),afroflight-rev5-8mhz,4,third_party,AfroFlight,STM32F103CBUx,,,0,dims_unknown
+AfroFlight Rev5 (8MHz),afroflight-rev5-8mhz,4,third_party,AfroFlight,STM32F103C(8-B)Tx,,,0,dims_unknown
 Arduino Giga R1 (M4 core),arduino-giga-r1-m4-core,4,third_party,Arduino,STM32H747XIH6,,,0,dims_unknown
 Arduino Giga R1 (M7 core),arduino-giga-r1-m7-core,4,third_party,Arduino,STM32H747XIH6,,,0,dims_unknown
 Arduino Nicla Vision (M4 core),arduino-nicla-vision-m4-core,4,third_party,Arduino,STM32H747XIH6,,,0,dims_unknown
@@ -45,10 +45,10 @@ BlackPill F103C8 (128k),blackpill-f103c8-128k,1,third_party,Generic,STM32F103C(8
 BlackPill F103C8,blackpill-f103c8,1,third_party,Generic,STM32F103C(8-B)Tx,24.7x58.5,kicad_footprint,2,
 BlackPill F303CC,blackpill-f303cc,1,third_party,RobotDyn,STM32F303C(B-C)Tx,24.7x58.5,kicad_footprint,2,
 Blue STM32F407VE Mini,blue-stm32f407ve-mini,3,st_board,ST,STM32F407V(E-G)Tx,,,0,dims_unknown
-BluePill F103C6,bluepill-f103c6,1,third_party,Generic,STM32F103C6Ux,23.1x53.5,kicad_footprint,2,
+BluePill F103C6,bluepill-f103c6,1,third_party,Generic,STM32F103C(4-6)Tx,23.1x53.5,kicad_footprint,2,
 BluePill F103C8 (128k),bluepill-f103c8-128k,1,third_party,Generic,STM32F103C(8-B)Tx,23.1x53.5,kicad_footprint,2,
 BluePill F103C8,bluepill-f103c8,1,third_party,Generic,STM32F103C(8-B)Tx,23.1x53.5,kicad_footprint,2,
-Blues Cygnet,blues-cygnet,4,third_party,Blues,STM32L433C(B-C)Yx,,,0,dims_unknown
+Blues Cygnet,blues-cygnet,4,third_party,Blues,STM32L433C(B-C)Tx,,,0,dims_unknown
 Blues Swan R5,blues-swan-r5,4,third_party,Blues,STM32L4R5Z(G-I)Yx,,,0,dims_unknown
 BluesWireless Swan R5,blueswireless-swan-r5,4,third_party,BluesWireless,STM32L4R5Z(G-I)Yx,,,0,dims_unknown
 Cicada-L082CZ,cicada-l082cz,4,third_party,Tlera Corporation,STM32L082CZYx,,,0,dims_unknown
@@ -62,8 +62,8 @@ Econode-L082CZ,econode-l082cz,4,third_party,Econode,STM32L082CZYx,,,0,dims_unkno
 Electrosmith Daisy Patch SM,electrosmith-daisy-patch-sm,4,third_party,Electrosmith,STM32H750IBTx,,,0,dims_unknown
 Electrosmith Daisy Petal SM,electrosmith-daisy-petal-sm,4,third_party,Electrosmith,STM32H750IBTx,,,0,dims_unknown
 Electrosmith Daisy,electrosmith-daisy,4,third_party,Electrosmith,STM32H750IBTx,,,0,dims_unknown
-Elektor LoRa Node Core F072C8 (128 kB),elektor-lora-node-core-f072c8-128-kb,4,third_party,Elektor,STM32F072C(8-B)Ux,,,0,dims_unknown
-Elektor LoRa Node Core F072C8 (64 kB),elektor-lora-node-core-f072c8-64-kb,4,third_party,Elektor,STM32F072C(8-B)Ux,,,0,dims_unknown
+Elektor LoRa Node Core F072C8 (128 kB),elektor-lora-node-core-f072c8-128-kb,4,third_party,Elektor,STM32F072C(8-B)Tx,,,0,dims_unknown
+Elektor LoRa Node Core F072C8 (64 kB),elektor-lora-node-core-f072c8-64-kb,4,third_party,Elektor,STM32F072C(8-B)Tx,,,0,dims_unknown
 Espotel LoRa Module,espotel-lora-module,4,third_party,Espotel,STM32F411R(C-E)Tx,,,0,dims_unknown
 F407VG,f407vg,4,third_party,Diymore,STM32F407V(E-G)Tx,,,0,dims_unknown
 FK407M1,fk407m1,4,third_party,Generic,STM32F407V(E-G)Tx,,,0,dims_unknown
@@ -71,17 +71,17 @@ FYSETC S6,fysetc-s6,4,third_party,FYSETC,STM32F446V(C-E)Tx,,,0,dims_unknown
 Gnat-L082CZ,gnat-l082cz,4,third_party,Tlera Corporation,STM32L082CZYx,,,0,dims_unknown
 Grasshopper-L082CZ,grasshopper-l082cz,4,third_party,Tlera Corporation,STM32L082CZYx,,,0,dims_unknown
 L476DMW1K,l476dmw1k,4,third_party,rhomb.io,STM32L476V(C-E-G)Tx,,,0,dims_unknown
-Leafony Systems AP03,leafony-systems-ap03,4,third_party,Leafony Systems,STM32L452R(C-E)Yx,,,0,dims_unknown
+Leafony Systems AP03,leafony-systems-ap03,4,third_party,Leafony Systems,STM32L452R(C-E)Tx,,,0,dims_unknown
 LilyGo T3-STM32,lilygo-t3-stm32,4,third_party,LilyGo,STM32WLE5CCUx,,,0,dims_unknown
 M200 V2,m200-v2,4,third_party,Malyan,STM32F070CBTx,,,0,dims_unknown
 M300,m300,4,third_party,Malyan,STM32F070CBTx,,,0,dims_unknown
-Malyan M200 V1,malyan-m200-v1,4,third_party,Malyan,STM32F103CBUx,,,0,dims_unknown
-Maple Mini Bootloader 2.0,maple-mini-bootloader-2-0,1,third_party,LeafLabs,STM32F103CBUx,,,0,dims_unknown
-Maple Mini Original,maple-mini-original,1,third_party,LeafLabs,STM32F103CBUx,,,0,dims_unknown
-Maple (RET6),maple-ret6,1,third_party,LeafLabs,STM32F103R(C-D-E)Yx,,,0,dims_unknown
+Malyan M200 V1,malyan-m200-v1,4,third_party,Malyan,STM32F103C(8-B)Tx,,,0,dims_unknown
+Maple Mini Bootloader 2.0,maple-mini-bootloader-2-0,1,third_party,LeafLabs,STM32F103C(8-B)Tx,18.28x52.57,kicad_footprint,2,
+Maple Mini Original,maple-mini-original,1,third_party,LeafLabs,STM32F103C(8-B)Tx,18.28x52.57,kicad_footprint,2,
+Maple (RET6),maple-ret6,1,third_party,LeafLabs,STM32F103R(C-D-E)Tx,,,0,dims_unknown
 Maple,maple,1,third_party,LeafLabs,STM32F103R(8-B)Tx,,,0,dims_unknown
 Mbed Connect Cloud,mbed-connect-cloud,4,third_party,u-blox,STM32F439Z(G-I)Yx,,,0,dims_unknown
-Microduino Core STM32 to Flash,microduino-core-stm32-to-flash,4,third_party,Microduino,STM32F103CBUx,,,0,dims_unknown
+Microduino Core STM32 to Flash,microduino-core-stm32-to-flash,4,third_party,Microduino,STM32F103C(8-B)Tx,,,0,dims_unknown
 Microsoft Azure IoT Development Kit (MXChip AZ3166),microsoft-azure-iot-development-kit-mxchip-az3166,4,third_party,MXChip,STM32F412Z(E-G)Tx,,,0,dims_unknown
 MKR Sharky,mkr-sharky,4,third_party,Midatronics,STM32WB55CGUx,,,0,dims_unknown
 MTS Dragonfly,mts-dragonfly,4,third_party,MultiTech,STM32F411R(C-E)Tx,,,0,dims_unknown
@@ -200,13 +200,13 @@ P-NUCLEO-WB55-USBDongle,p-nucleo-wb55-usbdongle,2,nucleo,STMicroelectronics,STM3
 P-Nucleo WB55RG,p-nucleo-wb55rg,2,nucleo,ST,STM32WB55RG,,,0,dims_unknown
 Piconomix PX-HER0,piconomix-px-her0,4,third_party,Piconomix,STM32L072R(B-Z)Tx,,,0,dims_unknown
 PrntrBoard V2,prntrboard-v2,4,third_party,PrntrBoard,STM32F407V(E-G)Tx,,,0,dims_unknown
-PYBStick 26 Pro,pybstick-26-pro,4,third_party,PYBStick,STM32F412R(E-G)Yx,,,0,dims_unknown
-PYBStick Lite 26,pybstick-lite-26,4,third_party,PYBStick,STM32F401C(D-E)Yx,,,0,dims_unknown
-PYBStick Standard 26,pybstick-standard-26,4,third_party,PYBStick,STM32F411C(C-E)Yx,,,0,dims_unknown
+PYBStick 26 Pro,pybstick-26-pro,4,third_party,PYBStick,STM32F412R(E-G)Tx,,,0,dims_unknown
+PYBStick Lite 26,pybstick-lite-26,4,third_party,PYBStick,STM32F401C(D-E)Ux,,,0,dims_unknown
+PYBStick Standard 26,pybstick-standard-26,4,third_party,PYBStick,STM32F411C(C-E)Ux,,,0,dims_unknown
 PYBSTICK26 Duino,pybstick26-duino,4,third_party,PYBStick,STM32F072R(8-B)Tx,,,0,dims_unknown
 RAK811 LoRa Tracker,rak811-lora-tracker-rak811-tracker-32,4,third_party,RAK,STM32L151R(6-8-B)Tx,,,0,dims_unknown
 RAK811 LoRa Tracker,rak811-lora-tracker,4,third_party,RAK,STM32L151R(6-8-B)Tx,,,0,dims_unknown
-RHF76 052,rhf76-052,3,st_board,ST,STM32L051C(6-8)Ux,,,0,dims_unknown
+RHF76 052,rhf76-052,3,st_board,ST,STM32L051C(6-8)Tx,,,0,dims_unknown
 RushUp Cloud-JAM L4,rushup-cloud-jam-l4,4,third_party,RushUp,STM32L476R(C-E-G)Tx,,,0,dims_unknown
 RushUp Cloud-JAM,rushup-cloud-jam,4,third_party,RushUp,STM32F401R(D-E)Tx,,,0,dims_unknown
 RYMCU Nebula Pi F103VE (64k RAM. 512k Flash),rymcu-nebula-pi-f103ve-64k-ram-512k-flash,4,third_party,RYMCU,STM32F103V(C-D-E)Tx,,,0,dims_unknown
@@ -216,35 +216,35 @@ Seeed Arch Max,seeed-arch-max,4,third_party,SeeedStudio,STM32F407V(E-G)Tx,,,0,di
 Seeed Wio 3G,seeed-wio-3g,4,third_party,SeeedStudio,STM32F439V(G-I)Tx,,,0,dims_unknown
 SeeedStudio LoRa E5 Dev Board,seeedstudio-lora-e5-dev-board,4,third_party,SeeedStudio,STM32WLE5JC,,,0,dims_unknown
 SeeedStudio LoRa-E5 mini,seeedstudio-lora-e5-mini,4,third_party,SeeedStudio,STM32WLE5JC,,,0,dims_unknown
-SensorTile.box,sensortile-box,3,evaluation,ST,STM32L4R9Z(G-I)Yx,,,0,dims_unknown
+SensorTile.box,sensortile-box,3,evaluation,ST,STM32L4R9Z(G-I)Tx,,,0,dims_unknown
 Sigma IC AGAFIA SG0,sigma-ic-agafia-sg0,4,third_party,Sigma IC,STM32G071R(6-8-B)Tx,,,0,dims_unknown
 SparkFun MicroMod STM32F405,sparkfun-micromod-stm32f405,4,third_party,SparkFun,STM32F405RGTx,,,0,dims_unknown
 Sparky V1 F303,sparky-v1-f303,4,third_party,TauLabs,STM32F303C(B-C)Tx,,,0,dims_unknown
-ST 32F3348DISCOVERY,st-32f3348discovery,3,discovery,ST,STM32F334C8Yx,,,0,dims_unknown
+ST 32F3348DISCOVERY,st-32f3348discovery,3,discovery,ST,STM32F334C(4-6-8)Tx,,,0,dims_unknown
 ST 32F401CDISCOVERY,st-32f401cdiscovery,3,discovery,ST,STM32F401V(B-C)Tx,,,0,dims_unknown
 ST 32F411EDISCOVERY,st-32f411ediscovery,3,discovery,ST,STM32F411V(C-E)Tx,,,0,dims_unknown
 ST 32F413HDISCOVERY,st-32f413hdiscovery,3,discovery,ST,STM32F413Z(G-H)Tx,,,0,dims_unknown
-ST 32F429IDISCOVERY,st-32f429idiscovery,3,discovery,ST,STM32F429ZIYx,,,0,dims_unknown
+ST 32F429IDISCOVERY,st-32f429idiscovery,3,discovery,ST,STM32F429ZITx,,,0,dims_unknown
 ST 32F469IDISCOVERY,st-32f469idiscovery,3,discovery,ST,STM32F469NIH6,,,0,dims_unknown
 ST 32F746GDISCOVERY,st-32f746gdiscovery,3,discovery,ST,STM32F746NGH6,,,0,dims_unknown
 ST 32F769IDISCOVERY,st-32f769idiscovery,3,discovery,ST,STM32F769NIH6,,,0,dims_unknown
-ST 32L0538DISCOVERY,st-32l0538discovery,3,discovery,ST,STM32L053C(6-8)Ux,,,0,dims_unknown
+ST 32L0538DISCOVERY,st-32l0538discovery,3,discovery,ST,STM32L053C(6-8)Tx,,,0,dims_unknown
 ST 32L100DISCOVERY,st-32l100discovery,3,discovery,ST,STM32L100RCTx,,,0,dims_unknown
 ST 32L476GDISCOVERY,st-32l476gdiscovery,3,discovery,ST,STM32L476V(C-E-G)Tx,,,0,dims_unknown
 ST 32L496GDISCOVERY,st-32l496gdiscovery,3,discovery,ST,STM32L496AGI6,,,0,dims_unknown
-ST B-G431B-ESC1 Discovery,st-b-g431b-esc1-discovery,3,discovery,ST,STM32G431CBYx,,,0,dims_unknown
+ST B-G431B-ESC1 Discovery,st-b-g431b-esc1-discovery,3,discovery,ST,STM32G431C(6-8-B)Ux,,,0,dims_unknown
 ST B-L475E-IOT01A Discovery kit,st-b-l475e-iot01a-discovery-kit,3,discovery,ST,STM32L475V(C-E-G)Tx,,,0,dims_unknown
 ST B-U585I-IOT02A Discovery,st-b-u585i-iot02a-discovery,3,discovery,ST,STM32U585AII6Q,,,0,dims_unknown
-ST DISCO-L072CZ-LRWAN1,st-disco-l072cz-lrwan1,3,st_board,ST,STM32L072C(B-Z)Yx,,,0,dims_unknown
+ST DISCO-L072CZ-LRWAN1,st-disco-l072cz-lrwan1,3,st_board,ST,STM32L072C(B-Z)Tx,,,0,dims_unknown
 ST Discovery F072RB,st-discovery-f072rb,3,discovery,ST,STM32F072R(8-B)Tx,,,0,dims_unknown
 ST Nucleo L486RG,st-nucleo-l486rg,2,nucleo,ST,STM32L486RGTx,,,0,dims_unknown
 ST Nucleo WL55JC,st-nucleo-wl55jc,2,nucleo,ST,STM32WL55JC,,,0,dims_unknown
 ST Sensor Node,st-sensor-node,4,third_party,Avnet Silica,STM32L476J(E-G)Yx,,,0,dims_unknown
 ST STM32C0116-DK Discovery Kit,st-stm32c0116-dk-discovery-kit,3,discovery,ST,STM32C011F(4-6)Ux,,,0,dims_unknown
-ST STM32C0316-DK Discovery Kit,st-stm32c0316-dk-discovery-kit,3,discovery,ST,STM32C031C(4-6)Ux,,,0,dims_unknown
+ST STM32C0316-DK Discovery Kit,st-stm32c0316-dk-discovery-kit,3,discovery,ST,STM32C031C(4-6)Tx,,,0,dims_unknown
 ST STM32F0308DISCOVERY,st-stm32f0308discovery,3,discovery,ST,STM32F030R8Tx,,,0,dims_unknown
 ST STM32F0DISCOVERY,st-stm32f0discovery,3,discovery,ST,STM32F051R8Tx,,,0,dims_unknown
-ST STM32F3DISCOVERY,st-stm32f3discovery,3,discovery,ST,STM32F303VCYx,,,0,dims_unknown
+ST STM32F3DISCOVERY,st-stm32f3discovery,3,discovery,ST,STM32F303V(B-C)Tx,,,0,dims_unknown
 ST STM32F4DISCOVERY,st-stm32f4discovery,3,discovery,ST,STM32F407V(E-G)Tx,,,0,dims_unknown
 ST STM32G0316-DISCO,st-stm32g0316-disco,3,st_board,ST,STM32G031J6,,,0,dims_unknown
 ST STM32G071B Discovery,st-stm32g071b-discovery,3,discovery,ST,STM32G071R(6-8-B)Tx,,,0,dims_unknown
@@ -253,7 +253,7 @@ ST STM32L4+ Discovery kit IoT node,st-stm32l4-discovery-kit-iot-node,3,discovery
 ST STM32LDISCOVERY,st-stm32ldiscovery,3,discovery,ST,STM32L152R(6-8-B)Tx,,,0,dims_unknown
 ST STM32VLDISCOVERY,st-stm32vldiscovery,3,discovery,ST,STM32F100R(8-B)Tx,,,0,dims_unknown
 STEVAL-ASTRA1B,steval-astra1b,3,evaluation,STMicroelectronics,STM32WB5MMGHx,,,0,dims_unknown
-STEVAL-FCU001V1 Flight controller unit evaluation board,steval-fcu001v1-flight-controller-unit-evaluation-board,3,evaluation,ST,STM32F401C(B-C)Yx,,,0,dims_unknown
+STEVAL-FCU001V1 Flight controller unit evaluation board,steval-fcu001v1-flight-controller-unit-evaluation-board,3,evaluation,ST,STM32F401C(B-C)Ux,,,0,dims_unknown
 STEVAL-IDP005V1,steval-idp005v1,3,evaluation,STMicroelectronics,STM32F469A(E-G-I)Yx,,,0,dims_unknown
 STEVAL-IDP005V2,steval-idp005v2,3,evaluation,STMicroelectronics,STM32F469A(E-G-I)Yx,,,0,dims_unknown
 STEVAL-MKBOXPRO,steval-mkboxpro,3,evaluation,STMicroelectronics,STM32U585AIIxQ,,,0,dims_unknown
@@ -292,16 +292,16 @@ STM32F072-EVAL,stm32f072-eval,3,evaluation,ST,STM32F072V(8-B)Tx,,,0,dims_unknown
 STM32F072B-DISCO,stm32f072b-disco,3,discovery,STMicroelectronics,STM32F072R(8-B)Tx,,,0,dims_unknown
 STM32F0DISCOVERY,stm32f0discovery,3,discovery,STMicroelectronics,STM32F051R8Tx,,,0,dims_unknown
 STM32F103C4 (6k RAM. 16k Flash),stm32f103c4-6k-ram-16k-flash,4,third_party,Generic,STM32F103C(4-6)Tx,,,0,dims_unknown
-STM32F103C6 (10k RAM. 32k Flash),stm32f103c6-10k-ram-32k-flash,4,third_party,Generic,STM32F103C6Ux,,,0,dims_unknown
+STM32F103C6 (10k RAM. 32k Flash),stm32f103c6-10k-ram-32k-flash,4,third_party,Generic,STM32F103C(4-6)Tx,,,0,dims_unknown
 STM32F103C8 (20k RAM. 64k Flash),stm32f103c8-20k-ram-64k-flash,4,third_party,Generic,STM32F103C(8-B)Tx,,,0,dims_unknown
-STM32F103CB (20k RAM. 128k Flash),stm32f103cb-20k-ram-128k-flash,4,third_party,Generic,STM32F103CBUx,,,0,dims_unknown
+STM32F103CB (20k RAM. 128k Flash),stm32f103cb-20k-ram-128k-flash,4,third_party,Generic,STM32F103C(8-B)Tx,,,0,dims_unknown
 STM32F103R4 (6k RAM. 16k Flash),stm32f103r4-6k-ram-16k-flash,4,third_party,Generic,STM32F103R(4-6)Tx,,,0,dims_unknown
 STM32F103R6 (10k RAM. 32k Flash),stm32f103r6-10k-ram-32k-flash,4,third_party,Generic,STM32F103R(4-6)Tx,,,0,dims_unknown
 STM32F103R8 (20k RAM. 64 Flash),stm32f103r8-20k-ram-64-flash,4,third_party,Generic,STM32F103R(8-B)Tx,,,0,dims_unknown
 STM32F103RB (20k RAM. 128k Flash),stm32f103rb-20k-ram-128k-flash,4,third_party,Generic,STM32F103R(8-B)Tx,,,0,dims_unknown
-STM32F103RC (48k RAM. 256k Flash),stm32f103rc-48k-ram-256k-flash,4,third_party,Generic,STM32F103R(C-D-E)Yx,,,0,dims_unknown
-STM32F103RD (64k RAM. 384k Flash),stm32f103rd-64k-ram-384k-flash,4,third_party,Generic,STM32F103R(C-D-E)Yx,,,0,dims_unknown
-STM32F103RE (64k RAM. 512k Flash),stm32f103re-64k-ram-512k-flash,4,third_party,Generic,STM32F103R(C-D-E)Yx,,,0,dims_unknown
+STM32F103RC (48k RAM. 256k Flash),stm32f103rc-48k-ram-256k-flash,4,third_party,Generic,STM32F103R(C-D-E)Tx,,,0,dims_unknown
+STM32F103RD (64k RAM. 384k Flash),stm32f103rd-64k-ram-384k-flash,4,third_party,Generic,STM32F103R(C-D-E)Tx,,,0,dims_unknown
+STM32F103RE (64k RAM. 512k Flash),stm32f103re-64k-ram-512k-flash,4,third_party,Generic,STM32F103R(C-D-E)Tx,,,0,dims_unknown
 STM32F103RF (96k RAM. 768k Flash),stm32f103rf-96k-ram-768k-flash,4,third_party,Generic,STM32F103R(F-G)Tx,,,0,dims_unknown
 STM32F103RG (96k RAM. 1024k Flash),stm32f103rg-96k-ram-1024k-flash,4,third_party,Generic,STM32F103R(F-G)Tx,,,0,dims_unknown
 STM32F103T4 (6k RAM. 16k Flash),stm32f103t4-6k-ram-16k-flash,4,third_party,Generic,STM32F103T(4-6)Ux,,,0,dims_unknown
@@ -327,10 +327,10 @@ STM32F373RC (32k RAM. 256k Flash),stm32f373rc-32k-ram-256k-flash,4,third_party,G
 STM32F3DISCOVERY,stm32f3discovery,3,discovery,STMicroelectronics,STM32F303V(B-C)Tx,,,0,dims_unknown
 STM32F4-DISCO-AudioPack,stm32f4-disco-audiopack,3,discovery,STMicroelectronics,STM32F407V(E-G)Tx,,,0,dims_unknown
 STM32F401C-DISCO,stm32f401c-disco,3,discovery,STMicroelectronics,STM32F401V(B-C)Tx,,,0,dims_unknown
-STM32F401CB (64k RAM. 128k Flash),stm32f401cb-64k-ram-128k-flash,4,third_party,Generic,STM32F401C(B-C)Yx,,,0,dims_unknown
-STM32F401CC (64k RAM. 256k Flash),stm32f401cc-64k-ram-256k-flash,4,third_party,Generic,STM32F401C(B-C)Yx,,,0,dims_unknown
-STM32F401CD (96k RAM. 384k Flash),stm32f401cd-96k-ram-384k-flash,4,third_party,Generic,STM32F401C(D-E)Yx,,,0,dims_unknown
-STM32F401CE (96k RAM. 512k Flash),stm32f401ce-96k-ram-512k-flash,4,third_party,Generic,STM32F401C(D-E)Yx,,,0,dims_unknown
+STM32F401CB (64k RAM. 128k Flash),stm32f401cb-64k-ram-128k-flash,4,third_party,Generic,STM32F401C(B-C)Ux,,,0,dims_unknown
+STM32F401CC (64k RAM. 256k Flash),stm32f401cc-64k-ram-256k-flash,4,third_party,Generic,STM32F401C(B-C)Ux,,,0,dims_unknown
+STM32F401CD (96k RAM. 384k Flash),stm32f401cd-96k-ram-384k-flash,4,third_party,Generic,STM32F401C(D-E)Ux,,,0,dims_unknown
+STM32F401CE (96k RAM. 512k Flash),stm32f401ce-96k-ram-512k-flash,4,third_party,Generic,STM32F401C(D-E)Ux,,,0,dims_unknown
 STM32F401RB (64k RAM. 128k Flash),stm32f401rb-64k-ram-128k-flash,4,third_party,Generic,STM32F401R(B-C)Tx,,,0,dims_unknown
 STM32F401RC (64k RAM. 256k Flash),stm32f401rc-64k-ram-256k-flash,4,third_party,Generic,STM32F401R(B-C)Tx,,,0,dims_unknown
 STM32F401RD (96k RAM. 384k Flash),stm32f401rd-96k-ram-384k-flash,4,third_party,Generic,STM32F401R(D-E)Tx,,,0,dims_unknown
@@ -340,20 +340,20 @@ STM32F407G-DISC1,stm32f407g-disc1,3,discovery,STMicroelectronics,STM32F407V(E-G)
 STM32F407IG (192k RAM. 1024k Flash),stm32f407ig-192k-ram-1024k-flash,4,third_party,Generic,STM32F407I(E-G)Tx,,,0,dims_unknown
 STM32F407VE (192k RAM. 512k Flash),stm32f407ve-192k-ram-512k-flash,4,third_party,Generic,STM32F407V(E-G)Tx,,,0,dims_unknown
 STM32F407VG (128k RAM. 1024k Flash),stm32f407vg-128k-ram-1024k-flash,4,third_party,Generic,STM32F407V(E-G)Tx,,,0,dims_unknown
-STM32F410C8 (32k RAM. 64k Flash),stm32f410c8-32k-ram-64k-flash,4,third_party,Generic,STM32F410C(8-B)Ux,,,0,dims_unknown
-STM32F410CB (32k RAM. 128k Flash),stm32f410cb-32k-ram-128k-flash,4,third_party,Generic,STM32F410C(8-B)Ux,,,0,dims_unknown
+STM32F410C8 (32k RAM. 64k Flash),stm32f410c8-32k-ram-64k-flash,4,third_party,Generic,STM32F410C(8-B)Tx,,,0,dims_unknown
+STM32F410CB (32k RAM. 128k Flash),stm32f410cb-32k-ram-128k-flash,4,third_party,Generic,STM32F410C(8-B)Tx,,,0,dims_unknown
 STM32F410R8 (32k RAM. 64k Flash),stm32f410r8-32k-ram-64k-flash,4,third_party,Generic,STM32F410R(8-B)Tx,,,0,dims_unknown
 STM32F410RB (32k RAM. 128k Flash),stm32f410rb-32k-ram-128k-flash,4,third_party,Generic,STM32F410R(8-B)Tx,,,0,dims_unknown
-STM32F411CC (128k RAM. 256k Flash),stm32f411cc-128k-ram-256k-flash,4,third_party,Generic,STM32F411C(C-E)Yx,,,0,dims_unknown
-STM32F411CE (128k RAM. 512k Flash),stm32f411ce-128k-ram-512k-flash,4,third_party,Generic,STM32F411C(C-E)Yx,,,0,dims_unknown
+STM32F411CC (128k RAM. 256k Flash),stm32f411cc-128k-ram-256k-flash,4,third_party,Generic,STM32F411C(C-E)Ux,,,0,dims_unknown
+STM32F411CE (128k RAM. 512k Flash),stm32f411ce-128k-ram-512k-flash,4,third_party,Generic,STM32F411C(C-E)Ux,,,0,dims_unknown
 STM32F411E-DISCO,stm32f411e-disco,3,discovery,STMicroelectronics,STM32F411V(C-E)Tx,,,0,dims_unknown
 STM32F411RC (128k RAM. 256k Flash),stm32f411rc-128k-ram-256k-flash,4,third_party,Generic,STM32F411R(C-E)Tx,,,0,dims_unknown
 STM32F411RE (128k RAM. 512k Flash),stm32f411re-128k-ram-512k-flash,4,third_party,Generic,STM32F411R(C-E)Tx,,,0,dims_unknown
 STM32F412CE (256k RAM. 512k Flash),stm32f412ce-256k-ram-512k-flash,4,third_party,Generic,STM32F412C(E-G)Ux,,,0,dims_unknown
 STM32F412CG (256k RAM. 1024k Flash),stm32f412cg-256k-ram-1024k-flash,4,third_party,Generic,STM32F412C(E-G)Ux,,,0,dims_unknown
 STM32F412G-DISCO,stm32f412g-disco,3,discovery,STMicroelectronics,STM32F412Z(E-G)Tx,,,0,dims_unknown
-STM32F412RE (256k RAM. 512k Flash),stm32f412re-256k-ram-512k-flash,4,third_party,Generic,STM32F412R(E-G)Yx,,,0,dims_unknown
-STM32F412RG (256k RAM. 1024k Flash),stm32f412rg-256k-ram-1024k-flash,4,third_party,Generic,STM32F412R(E-G)Yx,,,0,dims_unknown
+STM32F412RE (256k RAM. 512k Flash),stm32f412re-256k-ram-512k-flash,4,third_party,Generic,STM32F412R(E-G)Tx,,,0,dims_unknown
+STM32F412RG (256k RAM. 1024k Flash),stm32f412rg-256k-ram-1024k-flash,4,third_party,Generic,STM32F412R(E-G)Tx,,,0,dims_unknown
 STM32F413CG (320k RAM. 1024k Flash),stm32f413cg-320k-ram-1024k-flash,4,third_party,Generic,STM32F413C(G-H)Ux,,,0,dims_unknown
 STM32F413CH (320k RAM. 1536k Flash),stm32f413ch-320k-ram-1536k-flash,4,third_party,Generic,STM32F413C(G-H)Ux,,,0,dims_unknown
 STM32F413H-DISCO,stm32f413h-disco,3,discovery,STMicroelectronics,STM32F413Z(G-H)Tx,,,0,dims_unknown
@@ -382,7 +382,7 @@ STM32G0316-DISCO,stm32g0316-disco,3,discovery,STMicroelectronics,STM32G031J(4-6)
 STM32G071B-DISCO,stm32g071b-disco,3,discovery,STMicroelectronics,STM32G071R(6-8-B)Tx,,,0,dims_unknown
 STM32G081B-EVAL,stm32g081b-eval,3,evaluation,STMicroelectronics,STM32G081RBTx,,,0,dims_unknown
 STM32G0C1E-EV,stm32g0c1e-ev,3,evaluation,STMicroelectronics,STM32G0C1V(C-E)Tx,,,0,dims_unknown
-STM32G431CB (32k RAM. 128k Flash),stm32g431cb-32k-ram-128k-flash,3,st_board,ST,STM32G431CBYx,,,0,dims_unknown
+STM32G431CB (32k RAM. 128k Flash),stm32g431cb-32k-ram-128k-flash,3,st_board,ST,STM32G431C(6-8-B)Ux,,,0,dims_unknown
 STM32G474E-EVAL,stm32g474e-eval,3,evaluation,STMicroelectronics,STM32G474Q(B-C-E)Tx,,,0,dims_unknown
 STM32G484E-EVAL,stm32g484e-eval,3,evaluation,STMicroelectronics,STM32G484QETx,,,0,dims_unknown
 STM32H573I-DK,stm32h573i-dk,3,discovery,STMicroelectronics,STM32H573IIKxQ,,,0,dims_unknown
@@ -437,9 +437,9 @@ STM32WB5MM-DK,stm32wb5mm-dk,3,discovery,STMicroelectronics,STM32WB5MMGHx,,,0,dim
 STM32WBA55G-DK1,stm32wba55g-dk1,3,discovery,STMicroelectronics,STM32WBA55CGUx,,,0,dims_unknown
 STM32WBA65I-DK1,stm32wba65i-dk1,3,discovery,STMicroelectronics,STM32WBA65RIVx,,,0,dims_unknown
 STM32WL43E-DK,stm32wl43e-dk,3,discovery,STMicroelectronics,STM32WL43REVx,,,0,dims_unknown
-STorM32 BGC v1.31 RC,storm32-bgc-v1-31-rc,4,third_party,STorM32,STM32F103R(C-D-E)Yx,,,0,dims_unknown
-ThunderPack v1.0,thunderpack-v1-0,4,third_party,ThunderPack,STM32L072K(B-Z)Ux,,,0,dims_unknown
-ThunderPack v1.1+,thunderpack-v1-1,4,third_party,ThunderPack,STM32F411C(C-E)Yx,,,0,dims_unknown
+STorM32 BGC v1.31 RC,storm32-bgc-v1-31-rc,4,third_party,STorM32,STM32F103R(C-D-E)Tx,,,0,dims_unknown
+ThunderPack v1.0,thunderpack-v1-0,4,third_party,ThunderPack,STM32L072K(B-Z)Tx,,,0,dims_unknown
+ThunderPack v1.1+,thunderpack-v1-1,4,third_party,ThunderPack,STM32F411C(C-E)Ux,,,0,dims_unknown
 Tiny STM103T,tiny-stm103t,4,third_party,HY,STM32F103T(8-B)Ux,,,0,dims_unknown
 u-blox C030-N211 IoT Starter Kit,u-blox-c030-n211-iot-starter-kit,4,third_party,u-blox,STM32F437V(G-I)Tx,,,0,dims_unknown
 u-blox C030-R410M IoT,u-blox-c030-r410m-iot,4,third_party,u-blox,STM32F437V(G-I)Tx,,,0,dims_unknown
@@ -452,10 +452,10 @@ VCCGND F407ZGT6 Mini,vccgnd-f407zgt6-mini,4,third_party,VCCGND,STM32F407Z(E-G)Tx
 Waveshare Open103Z,waveshare-open103z,4,third_party,Waveshare,STM32F103Z(C-D-E)Tx,,,0,dims_unknown
 WE Oceanus-I EV,we-oceanus-i-ev,4,third_party,WE,STM32WLE5CCUx,,,0,dims_unknown
 WE Oceanus-I Module,we-oceanus-i-module,4,third_party,WE,STM32WLE5CCUx,,,0,dims_unknown
-WeAct Studio BlackPill V2.0 (STM32F401CC),weact-studio-blackpill-v2-0-stm32f401cc,1,third_party,WeAct Studio,STM32F401C(B-C)Yx,24.7x58.5,kicad_footprint,2,
-WeAct Studio BlackPill V2.0 (STM32F411CE),weact-studio-blackpill-v2-0-stm32f411ce,1,third_party,WeAct Studio,STM32F411C(C-E)Yx,24.7x58.5,kicad_footprint,2,
-WeAct Studio BlackPill V3.0 (STM32F401CE),weact-studio-blackpill-v3-0-stm32f401ce,1,third_party,WeAct Studio,STM32F401C(D-E)Yx,24.7x58.5,kicad_footprint,2,
+WeAct Studio BlackPill V2.0 (STM32F401CC),weact-studio-blackpill-v2-0-stm32f401cc,1,third_party,WeAct Studio,STM32F401C(B-C)Ux,24.7x58.5,kicad_footprint,2,
+WeAct Studio BlackPill V2.0 (STM32F411CE),weact-studio-blackpill-v2-0-stm32f411ce,1,third_party,WeAct Studio,STM32F411C(C-E)Ux,24.7x58.5,kicad_footprint,2,
+WeAct Studio BlackPill V3.0 (STM32F401CE),weact-studio-blackpill-v3-0-stm32f401ce,1,third_party,WeAct Studio,STM32F401C(D-E)Ux,24.7x58.5,kicad_footprint,2,
 WeAct Studio MiniSTM32H743VITX,weact-studio-ministm32h743vitx,1,third_party,WeAct Studio,STM32H743VITx,,,0,dims_unknown
 WeAct Studio MiniSTM32H750VBTX,weact-studio-ministm32h750vbtx,1,third_party,WeAct Studio,STM32H750VBTx,,,0,dims_unknown
 WeAct Studio STM32G474 CoreBoard,weact-studio-stm32g474-coreboard,1,third_party,WeAct Studio,STM32G474C(B-C-E)Ux,,,0,dims_unknown
-Wraith V1 ESC,wraith-v1-esc,4,third_party,Airbot,STM32F051K6Ux,,,0,dims_unknown
+Wraith V1 ESC,wraith-v1-esc,4,third_party,Airbot,STM32F051K6Tx,,,0,dims_unknown

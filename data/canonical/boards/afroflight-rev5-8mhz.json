@@ -14,10 +14,10 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F103CBUx",
+    "part_number": "STM32F103C(8-B)Tx",
     "family": "STM32F1",
-    "package": "UFQFPN48",
-    "flash_bytes": 131072,
+    "package": "LQFP48",
+    "flash_bytes": 65536,
     "ram_bytes": 20480,
     "f_cpu_hz": 72000000
   },

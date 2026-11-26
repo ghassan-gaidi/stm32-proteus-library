@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32L072K(B-Z)Ux",
+    "part_number": "STM32L072K(B-Z)Tx",
     "family": "STM32L0",
-    "package": "UFQFPN32",
+    "package": "LQFP32",
     "flash_bytes": 131072,
     "ram_bytes": 20480,
     "f_cpu_hz": 32000000

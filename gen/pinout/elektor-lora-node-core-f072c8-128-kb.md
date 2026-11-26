@@ -2,7 +2,7 @@
 
 - Vendor: Elektor
 - Kind: third_party (batch 4)
-- MCU: STM32F072C(8-B)Ux (UFQFPN48)
+- MCU: STM32F072C(8-B)Tx (LQFP48)
 - Flash/RAM: 65536 B / 16384 B
 - Physical: unknown
 

@@ -2,7 +2,7 @@
 
 - Vendor: ST
 - Kind: discovery (batch 3)
-- MCU: STM32C031C(4-6)Ux (UFQFPN48)
+- MCU: STM32C031C(4-6)Tx (LQFP48)
 - Flash/RAM: 16384 B / 12288 B
 - Physical: unknown
 

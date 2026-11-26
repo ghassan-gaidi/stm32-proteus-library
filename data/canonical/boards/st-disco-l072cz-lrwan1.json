@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32L072C(B-Z)Yx",
+    "part_number": "STM32L072C(B-Z)Tx",
     "family": "STM32L0",
-    "package": "WLCSP49",
+    "package": "LQFP48",
     "flash_bytes": 131072,
     "ram_bytes": 20480,
     "f_cpu_hz": 32000000

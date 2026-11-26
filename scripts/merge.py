@@ -54,20 +54,32 @@ def load_canonical_mcus():
         doc = load_json(path)
         docs[doc["identity"]["part_number"]] = doc
         for alias in doc["identity"]["part_aliases"]:
-            alias_map[alias] = doc
+            alias_map.setdefault(alias, []).append(doc)
     return docs, alias_map
 
 
 def resolve_mcu(raw, alias_map):
+    """Resolve a marketing part (e.g. STM32F103C8T6) to a package document."""
     if not raw:
         return None
     part = normalize_part_number(raw)
-    if part in alias_map:
-        return alias_map[part]
+    candidates = None
     for prefix in (part, part[:-1], part[:-2], part[:-3]):
         if prefix in alias_map:
-            return alias_map[prefix]
-    return None
+            candidates = alias_map[prefix]
+            break
+    if not candidates:
+        return None
+
+    # ST's package letter precedes the temperature code: ...C8T6 is LQFP,
+    # ...C8U6 is UFQFPN. Prefer the matching ST ref-name suffix.
+    hint = str(raw).strip().upper()[-2:-1]
+    if hint in {"T", "U", "H", "Y"}:
+        for candidate in candidates:
+            ref = (candidate["identity"].get("st_ref_name") or "").upper()
+            if ref.endswith(f"{hint}X"):
+                return candidate
+    return candidates[0]
 
 
 def board_kind_from_id(board_id: str, name: str):
@@ -173,10 +185,13 @@ def merge_st_variant_duplicates(boards):
 
 def kicad_match(board_name, vendor, kicad):
     lowered = board_name.lower()
-    vendor_lower = (vendor or "").lower()
-    for key in kicad["footprints"]:
+    for key, footprint in kicad["footprints"].items():
         key_lower = key.lower()
-        if "weact" in key_lower:
+        if footprint.get("kind") == "module":
+            tokens = [token for token in key_lower.split() if token]
+            if tokens and all(token in lowered for token in tokens):
+                return key
+        elif "weact" in key_lower:
             # WeAct's 40-pin layout applies to its BlackPill boards only,
             # not to every WeAct product.
             if "blackpill" in lowered:
@@ -188,6 +203,7 @@ def kicad_match(board_name, vendor, kicad):
 
 def build_headers_from_kicad(footprint, symbol, arduino_pins, af_map):
     pins_by_number = symbol["pins"] if symbol else {}
+    arduino_by_name = {name: pin for pin, name in arduino_pins.items()}
     pads = footprint["pads"]
     columns = {}
     for pad in pads:
@@ -199,17 +215,31 @@ def build_headers_from_kicad(footprint, symbol, arduino_pins, af_map):
         for pad in sorted(columns[x], key=lambda item: item["y"]):
             number = pad["number"]
             pn = pins_by_number.get(str(number))
+            mcu_pin = None
             names = [pn] if pn else []
-            if pn and pn in arduino_pins:
-                names.append(f"arduino:{arduino_pins[pn]}")
+            if pn:
+                if re.match(r"^P[A-Z]\d+$", pn):
+                    mcu_pin = pn
+                if pn in arduino_pins:
+                    mcu_pin = pn
+                    names.append(f"arduino:{arduino_pins[pn]}")
+                else:
+                    for token in re.split(r"[/\s]+", pn):
+                        if token in arduino_by_name:
+                            mcu_pin = arduino_by_name[token]
+                            names.append(f"arduino:{token}")
+                            break
+                if mcu_pin and mcu_pin != pn:
+                    names.append(f"mcu:{mcu_pin}")
             power = bool(pn and pn.upper() in POWER_NAMES)
             header_pins.append(
                 {
                     "position": number,
                     "pn": pn,
+                    "mcu_pin": mcu_pin,
                     "names": names,
                     "power": power,
-                    "af": af_map.get(pn, []) if pn else [],
+                    "af": af_map.get(mcu_pin, []) if mcu_pin else [],
                 }
             )
         headers.append({"name": f"J{index}", "pins": header_pins})
@@ -357,18 +387,22 @@ def main():
                     ],
                     "models": footprint["models"],
                 }
+                fp_source = footprint.get("source", KICAD_SRC)
+                fp_license = footprint.get("license")
                 doc["provenance"]["headers"] = {
-                    "source": KICAD_SRC,
-                    "commit": kicad["commit"],
-                    "license": kicad["license"],
+                    "source": fp_source,
+                    "commit": footprint.get("commit"),
+                    "license": fp_license,
                 }
                 doc["provenance"]["physical"] = {
-                    "source": KICAD_SRC,
-                    "commit": kicad["commit"],
-                    "license": kicad["license"],
+                    "source": fp_source,
+                    "commit": footprint.get("commit"),
+                    "license": fp_license,
                 }
-                doc["licenses"]["physical"] = kicad["license"] or "none stated (Kicad-STM32)"
-                doc["licenses"]["data"].append("none stated (Kicad-STM32)")
+                doc["licenses"]["physical"] = fp_license or "none stated (Kicad-STM32)"
+                doc["licenses"]["data"].append(
+                    f"{fp_license} ({fp_source})" if fp_license else "none stated (Kicad-STM32)"
+                )
 
         # Arduino pin-name provenance when a variant was matched.
         if arduino_pins and doc["headers"]:

@@ -2,7 +2,7 @@
 
 - Vendor: WeAct Studio
 - Kind: third_party (batch 1)
-- MCU: STM32F411C(C-E)Yx (WLCSP49)
+- MCU: STM32F411C(C-E)Ux (UFQFPN48)
 - Flash/RAM: 262144 B / 131072 B
 - Physical: kicad_footprint
 

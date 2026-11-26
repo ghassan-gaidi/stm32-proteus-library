@@ -1,4 +1,4 @@
-.PHONY: rebuild fetch normalize validate generate report clean
+.PHONY: rebuild fetch normalize validate generate report verify clean
 
 rebuild:
 	bash scripts/rebuild.sh
@@ -17,6 +17,9 @@ generate:
 
 report:
 	bash scripts/rebuild.sh report
+
+verify:
+	bash scripts/rebuild.sh verify
 
 clean:
 	rm -f data/normalized/*.json

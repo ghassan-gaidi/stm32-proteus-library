@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F412R(E-G)Yx",
+    "part_number": "STM32F412R(E-G)Tx",
     "family": "STM32F4",
-    "package": "WLCSP64",
+    "package": "LQFP64",
     "flash_bytes": 524288,
     "ram_bytes": 262144,
     "f_cpu_hz": 100000000

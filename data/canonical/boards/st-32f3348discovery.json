@@ -14,10 +14,10 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F334C8Yx",
+    "part_number": "STM32F334C(4-6-8)Tx",
     "family": "STM32F3",
-    "package": "WLCSP49",
-    "flash_bytes": 65536,
+    "package": "LQFP48",
+    "flash_bytes": 16384,
     "ram_bytes": 12288,
     "f_cpu_hz": 72000000
   },

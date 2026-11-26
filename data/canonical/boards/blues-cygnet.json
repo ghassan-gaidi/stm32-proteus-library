@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32L433C(B-C)Yx",
+    "part_number": "STM32L433C(B-C)Tx",
     "family": "STM32L4",
-    "package": "WLCSP49",
+    "package": "LQFP48",
     "flash_bytes": 131072,
     "ram_bytes": 65536,
     "f_cpu_hz": 80000000

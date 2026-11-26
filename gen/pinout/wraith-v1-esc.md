@@ -2,7 +2,7 @@
 
 - Vendor: Airbot
 - Kind: third_party (batch 4)
-- MCU: STM32F051K6Ux (UFQFPN32)
+- MCU: STM32F051K6Tx (LQFP32)
 - Flash/RAM: 32768 B / 8192 B
 - Physical: unknown
 

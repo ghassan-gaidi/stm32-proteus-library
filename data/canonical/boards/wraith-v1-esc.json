@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F051K6Ux",
+    "part_number": "STM32F051K6Tx",
     "family": "STM32F0",
-    "package": "UFQFPN32",
+    "package": "LQFP32",
     "flash_bytes": 32768,
     "ram_bytes": 8192,
     "f_cpu_hz": 48000000

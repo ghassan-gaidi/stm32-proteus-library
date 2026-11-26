@@ -2,8 +2,8 @@
 
 - Vendor: ST
 - Kind: discovery (batch 3)
-- MCU: STM32F303VCYx (WLCSP100)
-- Flash/RAM: 262144 B / 40960 B
+- MCU: STM32F303V(B-C)Tx (LQFP100)
+- Flash/RAM: 131072 B / 32768 B
 - Physical: unknown
 
 _No pins available from the current sources._

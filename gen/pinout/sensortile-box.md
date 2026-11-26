@@ -2,7 +2,7 @@
 
 - Vendor: ST
 - Kind: evaluation (batch 3)
-- MCU: STM32L4R9Z(G-I)Yx (WLCSP144)
+- MCU: STM32L4R9Z(G-I)Tx (LQFP144)
 - Flash/RAM: 1048576 B / 655360 B
 - Physical: unknown
 

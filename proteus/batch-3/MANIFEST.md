@@ -43,30 +43,30 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 17 | Core board F401RCT6 | STM32F401R(B-C)Tx | 0 | 0 | — | missing_header_geometry |
 | 18 | P-L496G-CELL01 | STM32L496A(E-G)Ix | 0 | 131 | — | missing_header_geometry |
 | 19 | P-L496G-CELL02 | STM32L496A(E-G)Ix | 0 | 131 | — | missing_header_geometry |
-| 20 | RHF76 052 | STM32L051C(6-8)Ux | 0 | 0 | — | missing_header_geometry |
-| 21 | SensorTile.box | STM32L4R9Z(G-I)Yx | 0 | 0 | — | missing_header_geometry |
-| 22 | ST 32F3348DISCOVERY | STM32F334C8Yx | 0 | 0 | — | missing_header_geometry |
+| 20 | RHF76 052 | STM32L051C(6-8)Tx | 0 | 0 | — | missing_header_geometry |
+| 21 | SensorTile.box | STM32L4R9Z(G-I)Tx | 0 | 0 | — | missing_header_geometry |
+| 22 | ST 32F3348DISCOVERY | STM32F334C(4-6-8)Tx | 0 | 0 | — | missing_header_geometry |
 | 23 | ST 32F401CDISCOVERY | STM32F401V(B-C)Tx | 0 | 0 | — | missing_header_geometry |
 | 24 | ST 32F411EDISCOVERY | STM32F411V(C-E)Tx | 0 | 0 | — | missing_header_geometry |
 | 25 | ST 32F413HDISCOVERY | STM32F413Z(G-H)Tx | 0 | 0 | — | missing_header_geometry |
-| 26 | ST 32F429IDISCOVERY | STM32F429ZIYx | 0 | 0 | — | missing_header_geometry |
+| 26 | ST 32F429IDISCOVERY | STM32F429ZITx | 0 | 0 | — | missing_header_geometry |
 | 27 | ST 32F469IDISCOVERY | STM32F469NIH6 | 0 | 0 | — | missing_header_geometry |
 | 28 | ST 32F746GDISCOVERY | STM32F746NGH6 | 0 | 0 | — | missing_header_geometry |
 | 29 | ST 32F769IDISCOVERY | STM32F769NIH6 | 0 | 0 | — | missing_header_geometry |
-| 30 | ST 32L0538DISCOVERY | STM32L053C(6-8)Ux | 0 | 0 | — | missing_header_geometry |
+| 30 | ST 32L0538DISCOVERY | STM32L053C(6-8)Tx | 0 | 0 | — | missing_header_geometry |
 | 31 | ST 32L100DISCOVERY | STM32L100RCTx | 0 | 0 | — | missing_header_geometry |
 | 32 | ST 32L476GDISCOVERY | STM32L476V(C-E-G)Tx | 0 | 0 | — | missing_header_geometry |
 | 33 | ST 32L496GDISCOVERY | STM32L496AGI6 | 0 | 0 | — | missing_header_geometry |
-| 34 | ST B-G431B-ESC1 Discovery | STM32G431CBYx | 0 | 0 | — | missing_header_geometry |
+| 34 | ST B-G431B-ESC1 Discovery | STM32G431C(6-8-B)Ux | 0 | 0 | — | missing_header_geometry |
 | 35 | ST B-L475E-IOT01A Discovery kit | STM32L475V(C-E-G)Tx | 0 | 0 | — | missing_header_geometry |
 | 36 | ST B-U585I-IOT02A Discovery | STM32U585AII6Q | 0 | 0 | — | missing_header_geometry |
-| 37 | ST DISCO-L072CZ-LRWAN1 | STM32L072C(B-Z)Yx | 0 | 0 | — | missing_header_geometry |
+| 37 | ST DISCO-L072CZ-LRWAN1 | STM32L072C(B-Z)Tx | 0 | 0 | — | missing_header_geometry |
 | 38 | ST Discovery F072RB | STM32F072R(8-B)Tx | 0 | 0 | — | missing_header_geometry |
 | 39 | ST STM32C0116-DK Discovery Kit | STM32C011F(4-6)Ux | 0 | 0 | — | missing_header_geometry |
-| 40 | ST STM32C0316-DK Discovery Kit | STM32C031C(4-6)Ux | 0 | 0 | — | missing_header_geometry |
+| 40 | ST STM32C0316-DK Discovery Kit | STM32C031C(4-6)Tx | 0 | 0 | — | missing_header_geometry |
 | 41 | ST STM32F0308DISCOVERY | STM32F030R8Tx | 0 | 0 | — | missing_header_geometry |
 | 42 | ST STM32F0DISCOVERY | STM32F051R8Tx | 0 | 0 | — | missing_header_geometry |
-| 43 | ST STM32F3DISCOVERY | STM32F303VCYx | 0 | 0 | — | missing_header_geometry |
+| 43 | ST STM32F3DISCOVERY | STM32F303V(B-C)Tx | 0 | 0 | — | missing_header_geometry |
 | 44 | ST STM32F4DISCOVERY | STM32F407V(E-G)Tx | 0 | 0 | — | missing_header_geometry |
 | 45 | ST STM32G0316-DISCO | STM32G031J6 | 0 | 0 | — | missing_header_geometry |
 | 46 | ST STM32G071B Discovery | STM32G071R(6-8-B)Tx | 0 | 0 | — | missing_header_geometry |
@@ -75,7 +75,7 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 49 | ST STM32LDISCOVERY | STM32L152R(6-8-B)Tx | 0 | 0 | — | missing_header_geometry |
 | 50 | ST STM32VLDISCOVERY | STM32F100R(8-B)Tx | 0 | 0 | — | missing_header_geometry |
 | 51 | STEVAL-ASTRA1B | STM32WB5MMGHx | 0 | 73 | — | missing_header_geometry |
-| 52 | STEVAL-FCU001V1 Flight controller unit evaluation board | STM32F401C(B-C)Yx | 0 | 0 | — | missing_header_geometry |
+| 52 | STEVAL-FCU001V1 Flight controller unit evaluation board | STM32F401C(B-C)Ux | 0 | 0 | — | missing_header_geometry |
 | 53 | STEVAL-IDP005V1 | STM32F469A(E-G-I)Yx | 0 | 40 | — | missing_header_geometry |
 | 54 | STEVAL-IDP005V2 | STM32F469A(E-G-I)Yx | 0 | 42 | — | missing_header_geometry |
 | 55 | STEVAL-MKBOXPRO | STM32U585AIIxQ | 0 | 113 | — | missing_header_geometry |
@@ -135,7 +135,7 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 109 | STM32G071B-DISCO | STM32G071R(6-8-B)Tx | 0 | 38 | — | missing_header_geometry |
 | 110 | STM32G081B-EVAL | STM32G081RBTx | 0 | 54 | — | missing_header_geometry |
 | 111 | STM32G0C1E-EV | STM32G0C1V(C-E)Tx | 0 | 61 | — | missing_header_geometry |
-| 112 | STM32G431CB (32k RAM. 128k Flash) | STM32G431CBYx | 0 | 0 | — | missing_header_geometry |
+| 112 | STM32G431CB (32k RAM. 128k Flash) | STM32G431C(6-8-B)Ux | 0 | 0 | — | missing_header_geometry |
 | 113 | STM32G474E-EVAL | STM32G474Q(B-C-E)Tx | 0 | 169 | — | missing_header_geometry |
 | 114 | STM32G484E-EVAL | STM32G484QETx | 0 | 109 | — | missing_header_geometry |
 | 115 | STM32H573I-DK | STM32H573IIKxQ | 0 | 138 | — | missing_header_geometry |

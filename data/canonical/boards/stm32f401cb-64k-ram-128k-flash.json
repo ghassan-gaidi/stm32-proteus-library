@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F401C(B-C)Yx",
+    "part_number": "STM32F401C(B-C)Ux",
     "family": "STM32F4",
-    "package": "WLCSP49",
+    "package": "UFQFPN48",
     "flash_bytes": 131072,
     "ram_bytes": 65536,
     "f_cpu_hz": 84000000

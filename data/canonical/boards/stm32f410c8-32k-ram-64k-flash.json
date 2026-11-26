@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F410C(8-B)Ux",
+    "part_number": "STM32F410C(8-B)Tx",
     "family": "STM32F4",
-    "package": "UFQFPN48",
+    "package": "LQFP48",
     "flash_bytes": 65536,
     "ram_bytes": 32768,
     "f_cpu_hz": 100000000

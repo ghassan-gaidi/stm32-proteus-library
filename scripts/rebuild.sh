@@ -9,8 +9,8 @@ cd "$ROOT"
 
 STAGE="${1:-all}"
 case "$STAGE" in
-  all|fetch|normalize|validate|generate|report) ;;
-  *) echo "usage: $0 [all|fetch|normalize|validate|generate|report]" >&2; exit 2 ;;
+  all|fetch|normalize|validate|generate|report|verify) ;;
+  *) echo "usage: $0 [all|fetch|normalize|validate|generate|report|verify]" >&2; exit 2 ;;
 esac
 
 PY=python3
@@ -51,6 +51,7 @@ generate_output() {
 
 write_report() {
   "$PY" scripts/report.py
+  "$PY" scripts/verify_outputs.py
 }
 
 if [ "$STAGE" = "all" ] || [ "$STAGE" = "fetch" ]; then fetch_sources; fi
@@ -58,5 +59,6 @@ if [ "$STAGE" = "all" ] || [ "$STAGE" = "normalize" ]; then normalize_sources; f
 if [ "$STAGE" = "all" ] || [ "$STAGE" = "validate" ]; then validate_output; fi
 if [ "$STAGE" = "all" ] || [ "$STAGE" = "generate" ]; then generate_output; fi
 if [ "$STAGE" = "all" ] || [ "$STAGE" = "report" ]; then write_report; fi
+if [ "$STAGE" = "verify" ]; then "$PY" scripts/verify_outputs.py; fi
 
 echo "rebuild: $STAGE complete"

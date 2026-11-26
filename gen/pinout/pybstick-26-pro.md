@@ -2,7 +2,7 @@
 
 - Vendor: PYBStick
 - Kind: third_party (batch 4)
-- MCU: STM32F412R(E-G)Yx (WLCSP64)
+- MCU: STM32F412R(E-G)Tx (LQFP64)
 - Flash/RAM: 524288 B / 262144 B
 - Physical: unknown
 

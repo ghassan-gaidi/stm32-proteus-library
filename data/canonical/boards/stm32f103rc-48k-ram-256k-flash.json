@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F103R(C-D-E)Yx",
+    "part_number": "STM32F103R(C-D-E)Tx",
     "family": "STM32F1",
-    "package": "WLCSP64",
+    "package": "LQFP64",
     "flash_bytes": 262144,
     "ram_bytes": 49152,
     "f_cpu_hz": 72000000

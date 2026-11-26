@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32L452R(C-E)Yx",
+    "part_number": "STM32L452R(C-E)Tx",
     "family": "STM32L4",
-    "package": "WLCSP64",
+    "package": "LQFP64",
     "flash_bytes": 262144,
     "ram_bytes": 163840,
     "f_cpu_hz": 80000000

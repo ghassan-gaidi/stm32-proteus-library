@@ -22,7 +22,7 @@
     )
     (symbol "Microduino Core STM32 to Flash_1_1"
       (pin bidirectional line (at -12.70 1.27 0) (length 2.54)
-        (name "STM32F103CBUx" (effects (font (size 1.27 1.27))))
+        (name "STM32F103C(8-B)Tx" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
     )

@@ -2,7 +2,7 @@
 
 - Vendor: ThunderPack
 - Kind: third_party (batch 4)
-- MCU: STM32L072K(B-Z)Ux (UFQFPN32)
+- MCU: STM32L072K(B-Z)Tx (LQFP32)
 - Flash/RAM: 131072 B / 20480 B
 - Physical: unknown
 

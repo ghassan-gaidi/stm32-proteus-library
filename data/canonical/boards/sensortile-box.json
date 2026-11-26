@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32L4R9Z(G-I)Yx",
+    "part_number": "STM32L4R9Z(G-I)Tx",
     "family": "STM32L4+",
-    "package": "WLCSP144",
+    "package": "LQFP144",
     "flash_bytes": 1048576,
     "ram_bytes": 655360,
     "f_cpu_hz": 120000000

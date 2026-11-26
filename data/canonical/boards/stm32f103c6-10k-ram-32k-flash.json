@@ -14,11 +14,11 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F103C6Ux",
+    "part_number": "STM32F103C(4-6)Tx",
     "family": "STM32F1",
-    "package": "UFQFPN48",
-    "flash_bytes": 32768,
-    "ram_bytes": 10240,
+    "package": "LQFP48",
+    "flash_bytes": 16384,
+    "ram_bytes": 6144,
     "f_cpu_hz": 72000000
   },
   "headers": [],

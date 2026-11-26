@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F401C(D-E)Yx",
+    "part_number": "STM32F401C(D-E)Ux",
     "family": "STM32F4",
-    "package": "WLCSP49",
+    "package": "UFQFPN48",
     "flash_bytes": 393216,
     "ram_bytes": 98304,
     "f_cpu_hz": 84000000
@@ -28,6 +28,7 @@
         {
           "position": 1,
           "pn": "PB12",
+          "mcu_pin": "PB12",
           "names": [
             "PB12",
             "arduino:D27"
@@ -59,6 +60,7 @@
         {
           "position": 2,
           "pn": "PB13",
+          "mcu_pin": "PB13",
           "names": [
             "PB13",
             "arduino:D28"
@@ -85,6 +87,7 @@
         {
           "position": 3,
           "pn": "PB14",
+          "mcu_pin": "PB14",
           "names": [
             "PB14",
             "arduino:D29"
@@ -111,6 +114,7 @@
         {
           "position": 4,
           "pn": "PB15",
+          "mcu_pin": "PB15",
           "names": [
             "PB15",
             "arduino:D30"
@@ -142,6 +146,7 @@
         {
           "position": 5,
           "pn": "PA8",
+          "mcu_pin": "PA8",
           "names": [
             "PA8",
             "arduino:D8"
@@ -178,6 +183,7 @@
         {
           "position": 6,
           "pn": "PA9",
+          "mcu_pin": "PA9",
           "names": [
             "PA9",
             "arduino:D9"
@@ -204,6 +210,7 @@
         {
           "position": 7,
           "pn": "PA10",
+          "mcu_pin": "PA10",
           "names": [
             "PA10",
             "arduino:D10"
@@ -230,6 +237,7 @@
         {
           "position": 8,
           "pn": "PA11",
+          "mcu_pin": "PA11",
           "names": [
             "PA11",
             "arduino:D11"
@@ -261,6 +269,7 @@
         {
           "position": 9,
           "pn": "PA12",
+          "mcu_pin": "PA12",
           "names": [
             "PA12",
             "arduino:D12"
@@ -292,6 +301,7 @@
         {
           "position": 10,
           "pn": "PA15",
+          "mcu_pin": "PA15",
           "names": [
             "PA15",
             "arduino:D15"
@@ -328,6 +338,7 @@
         {
           "position": 11,
           "pn": "PB3",
+          "mcu_pin": "PB3",
           "names": [
             "PB3",
             "arduino:D19"
@@ -364,6 +375,7 @@
         {
           "position": 12,
           "pn": "PB4",
+          "mcu_pin": "PB4",
           "names": [
             "PB4",
             "arduino:D20"
@@ -400,6 +412,7 @@
         {
           "position": 13,
           "pn": "PB5",
+          "mcu_pin": "PB5",
           "names": [
             "PB5",
             "arduino:D21"
@@ -436,6 +449,7 @@
         {
           "position": 14,
           "pn": "PB6",
+          "mcu_pin": "PB6",
           "names": [
             "PB6",
             "arduino:D22"
@@ -462,6 +476,7 @@
         {
           "position": 15,
           "pn": "PB7",
+          "mcu_pin": "PB7",
           "names": [
             "PB7",
             "arduino:D23"
@@ -488,6 +503,7 @@
         {
           "position": 16,
           "pn": "3V3",
+          "mcu_pin": null,
           "names": [
             "3V3"
           ],
@@ -497,6 +513,7 @@
         {
           "position": 17,
           "pn": "GND",
+          "mcu_pin": null,
           "names": [
             "GND"
           ],
@@ -511,6 +528,7 @@
         {
           "position": 34,
           "pn": "PB11",
+          "mcu_pin": "PB11",
           "names": [
             "PB11"
           ],
@@ -520,6 +538,7 @@
         {
           "position": 33,
           "pn": "PB10",
+          "mcu_pin": "PB10",
           "names": [
             "PB10",
             "arduino:D26"
@@ -551,6 +570,7 @@
         {
           "position": 32,
           "pn": "PB1",
+          "mcu_pin": "PB1",
           "names": [
             "PB1",
             "arduino:A9"
@@ -572,6 +592,7 @@
         {
           "position": 31,
           "pn": "PB0",
+          "mcu_pin": "PB0",
           "names": [
             "PB0",
             "arduino:A8"
@@ -593,6 +614,7 @@
         {
           "position": 30,
           "pn": "PA7",
+          "mcu_pin": "PA7",
           "names": [
             "PA7",
             "arduino:A7"
@@ -619,6 +641,7 @@
         {
           "position": 29,
           "pn": "PA6",
+          "mcu_pin": "PA6",
           "names": [
             "PA6",
             "arduino:A6"
@@ -645,6 +668,7 @@
         {
           "position": 28,
           "pn": "PA5",
+          "mcu_pin": "PA5",
           "names": [
             "PA5",
             "arduino:A5"
@@ -671,6 +695,7 @@
         {
           "position": 27,
           "pn": "PA4",
+          "mcu_pin": "PA4",
           "names": [
             "PA4",
             "arduino:A4"
@@ -702,6 +727,7 @@
         {
           "position": 26,
           "pn": "PA3",
+          "mcu_pin": "PA3",
           "names": [
             "PA3",
             "arduino:A3"
@@ -733,6 +759,7 @@
         {
           "position": 25,
           "pn": "PA2",
+          "mcu_pin": "PA2",
           "names": [
             "PA2",
             "arduino:A2"
@@ -764,6 +791,7 @@
         {
           "position": 24,
           "pn": "PA1",
+          "mcu_pin": "PA1",
           "names": [
             "PA1",
             "arduino:A1"
@@ -790,6 +818,7 @@
         {
           "position": 23,
           "pn": "PA0",
+          "mcu_pin": "PA0",
           "names": [
             "PA0",
             "arduino:A0"
@@ -821,6 +850,7 @@
         {
           "position": 22,
           "pn": "RST",
+          "mcu_pin": null,
           "names": [
             "RST"
           ],
@@ -830,6 +860,7 @@
         {
           "position": 21,
           "pn": "PC13",
+          "mcu_pin": "PC13",
           "names": [
             "PC13",
             "arduino:D31"
@@ -840,6 +871,7 @@
         {
           "position": 20,
           "pn": "PB9",
+          "mcu_pin": "PB9",
           "names": [
             "PB9",
             "arduino:D25"
@@ -876,6 +908,7 @@
         {
           "position": 19,
           "pn": "PB8",
+          "mcu_pin": "PB8",
           "names": [
             "PB8",
             "arduino:D24"
@@ -902,6 +935,7 @@
         {
           "position": 18,
           "pn": "GND",
+          "mcu_pin": null,
           "names": [
             "GND"
           ],

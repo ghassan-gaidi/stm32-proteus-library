@@ -22,7 +22,7 @@
     )
     (symbol "Wraith V1 ESC_1_1"
       (pin bidirectional line (at -12.70 1.27 0) (length 2.54)
-        (name "STM32F051K6Ux" (effects (font (size 1.27 1.27))))
+        (name "STM32F051K6Tx" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
     )

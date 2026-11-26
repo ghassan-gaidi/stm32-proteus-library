@@ -2,7 +2,7 @@
 
 - Vendor: Generic
 - Kind: third_party (batch 4)
-- MCU: STM32F401C(D-E)Yx (WLCSP49)
+- MCU: STM32F401C(D-E)Ux (UFQFPN48)
 - Flash/RAM: 393216 B / 98304 B
 - Physical: unknown
 

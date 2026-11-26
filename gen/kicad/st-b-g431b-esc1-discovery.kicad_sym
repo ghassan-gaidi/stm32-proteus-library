@@ -22,7 +22,7 @@
     )
     (symbol "ST B-G431B-ESC1 Discovery_1_1"
       (pin bidirectional line (at -12.70 1.27 0) (length 2.54)
-        (name "STM32G431CBYx" (effects (font (size 1.27 1.27))))
+        (name "STM32G431C(6-8-B)Ux" (effects (font (size 1.27 1.27))))
         (number "1" (effects (font (size 1.27 1.27))))
       )
     )

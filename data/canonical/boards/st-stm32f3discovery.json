@@ -14,11 +14,11 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32F303VCYx",
+    "part_number": "STM32F303V(B-C)Tx",
     "family": "STM32F3",
-    "package": "WLCSP100",
-    "flash_bytes": 262144,
-    "ram_bytes": 40960,
+    "package": "LQFP100",
+    "flash_bytes": 131072,
+    "ram_bytes": 32768,
     "f_cpu_hz": 72000000
   },
   "headers": [],

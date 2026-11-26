@@ -2,7 +2,7 @@
 
 - Vendor: Leafony Systems
 - Kind: third_party (batch 4)
-- MCU: STM32L452R(C-E)Yx (WLCSP64)
+- MCU: STM32L452R(C-E)Tx (LQFP64)
 - Flash/RAM: 262144 B / 163840 B
 - Physical: unknown
 

@@ -14,10 +14,10 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32G431CBYx",
+    "part_number": "STM32G431C(6-8-B)Ux",
     "family": "STM32G4",
-    "package": "WLCSP49",
-    "flash_bytes": 131072,
+    "package": "UFQFPN48",
+    "flash_bytes": 32768,
     "ram_bytes": 32768,
     "f_cpu_hz": 170000000
   },

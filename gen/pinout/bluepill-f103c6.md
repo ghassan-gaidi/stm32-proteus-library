@@ -2,8 +2,8 @@
 
 - Vendor: Generic
 - Kind: third_party (batch 1)
-- MCU: STM32F103C6Ux (UFQFPN48)
-- Flash/RAM: 32768 B / 10240 B
+- MCU: STM32F103C(4-6)Tx (LQFP48)
+- Flash/RAM: 16384 B / 6144 B
 - Physical: kicad_footprint
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |

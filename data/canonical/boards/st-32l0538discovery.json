@@ -14,9 +14,9 @@
     ]
   },
   "mcu": {
-    "part_number": "STM32L053C(6-8)Ux",
+    "part_number": "STM32L053C(6-8)Tx",
     "family": "STM32L0",
-    "package": "UFQFPN48",
+    "package": "LQFP48",
     "flash_bytes": 32768,
     "ram_bytes": 8192,
     "f_cpu_hz": 32000000

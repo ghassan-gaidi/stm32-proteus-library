@@ -1,6 +1,6 @@
 # Proteus batch 5 — MCU schematic parts
 
-MCU documents without a board assignment: **2032**.
+MCU documents without a board assignment: **2039**.
 
 Each part uses the canonical pin list in `canonical_json`. Create the schematic
 device with the pins in package order, `PRIMITIVE=NULL`, `VSM=N/A`, and save it
@@ -11,6 +11,7 @@ in this batch library. See `docs/proteus-packaging.md`.
 | STM32C011D6Yx | STM32C0 | WLCSP12 | 22 | 32768 | 6144 |
 | STM32C011F(4-6)Px | STM32C0 | TSSOP20 | 22 | 16384 | 6144 |
 | STM32C011J(4-6)Mx | STM32C0 | SO8N | 17 | 16384 | 6144 |
+| STM32C031C(4-6)Ux | STM32C0 | UFQFPN48 | 52 | 16384 | 12288 |
 | STM32C031F(4-6)Px | STM32C0 | TSSOP20 | 22 | 16384 | 12288 |
 | STM32C031G(4-6)Ux | STM32C0 | UFQFPN28 | 30 | 16384 | 12288 |
 | STM32C031K(4-6)Tx | STM32C0 | LQFP32 | 36 | 16384 | 12288 |
@@ -107,5 +108,4 @@ in this batch library. See `docs/proteus-packaging.md`.
 | STM32F042F6Px | STM32F0 | TSSOP20 | 22 | 32768 | 6144 |
 | STM32F042G(4-6)Ux | STM32F0 | UFQFPN28 | 30 | 16384 | 6144 |
 | STM32F042K(4-6)Ux | STM32F0 | UFQFPN32 | 32 | 16384 | 6144 |
-| STM32F042T6Yx | STM32F0 | WLCSP36 | 36 | 32768 | 6144 |
-| ... | | | | | (1932 more in mcus.csv) |
+| ... | | | | | (1939 more in mcus.csv) |

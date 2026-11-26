@@ -15,6 +15,11 @@ automated; everything in the GUI is enumerated so it stays repeatable.
 - `gen/kicad/<slug>.kicad_sym` — schematic symbol
 - `gen/kicad/<slug>.kicad_mod` — footprint (or `DIMS UNKNOWN` placeholder)
 - `dxf/<slug>.dxf` — R12 outline for the PCB/board shape
+
+Physical geometry comes from piit79 for BluePill/BlackPill/WeAct pills and
+from the official KiCad `Module.pretty`/`MCU_Module` libraries for the Maple
+Mini. Other cards keep `physical: null` until a footprint or measurement is
+added to `scripts/parse_kicad.py`.
 - batch 5: `proteus/batch-5/mcus.csv` plus canonical pin data in
   `data/canonical/mcus/<part>.json`
 
