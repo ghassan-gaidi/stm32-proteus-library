@@ -5,7 +5,7 @@
 - MCU union (ST aliases + embassy chips): **3114**
 - Logged conflicts: **220**
 - Boards with physical outline: **15/460**
-- Boards with header pin maps: **35/460**
+- Boards with header pin maps: **47/460**
 
 ## Boards by batch
 

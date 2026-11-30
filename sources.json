@@ -91,6 +91,27 @@
       ]
     },
     {
+      "name": "UM1974 STM32 Nucleo-144 boards (MB1137)",
+      "url": "https://www.st.com/resource/en/user_manual/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf",
+      "commit": "Rev 11 (07-Aug-2025)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-f207zg",
+        "nucleo-f303ze",
+        "nucleo-f412zg",
+        "nucleo-f413zh",
+        "nucleo-f429zi",
+        "nucleo-f439zi",
+        "nucleo-f446ze",
+        "nucleo-f722ze",
+        "nucleo-f746zg",
+        "nucleo-f756zg",
+        "nucleo-f767zi",
+        "nucleo-h743zi"
+      ]
+    },
+    {
       "name": "OLIMEX/OLIMEXINO-STM32F3",
       "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
       "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
