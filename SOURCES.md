@@ -16,6 +16,23 @@ Research clones live outside the repository (default
 | kicad-footprints | https://gitlab.com/kicad/libraries/kicad-footprints | 99c3ec924043f946957f50630b653cc6698d877a | CC-BY-SA-4.0 |
 | kicad-symbols | https://gitlab.com/kicad/libraries/kicad-symbols | eaf473e70f034e0b6dd369d213b8aab9687d7d8b | CC-BY-SA-4.0 |
 
+## Vendor sources (curated tier)
+
+Header pin tables and geometry for some Batch 1 third-party cards come from the
+vendor's own hardware repository. They are extracted manually with
+`scripts/vendor/` (poppler's `pdftotext` is needed for the WeAct scripts) into
+`data/curated/<slug>.json`, which is committed and is the only input
+`scripts/merge.py` reads for this tier. KiCad-derived geometry takes precedence;
+curated data applies only when a board has no headers from a higher tier. The
+vendor checkouts are not fetched by `scripts/fetch.sh`.
+
+| Repo | Commit | License | Boards |
+|---|---|---|---|
+| leaflabs/maple | af0703b5f8715e1023687d42c2bbe3822ca3b6be | CC-BY-SA-2.0 | maple, maple-ret6 (pin names only) |
+| OLIMEX/OLIMEXINO-STM32F3 | 0284b217ba395e54405febc39ebc37b7aefb7881 | GPL-3.0 per repository LICENSE | olimex-olimexino-stm32f3 |
+| WeActStudio/MiniSTM32H7xx | ff1e3d67589293ed734df6b17e751b4668077f90 | GPL-3.0 | weact-studio-ministm32h743vitx, weact-studio-ministm32h750vbtx (pin names and outline) |
+| WeActStudio/WeActStudio.STM32G474CoreBoard | fb6a85770c56dba0c774d5fa59a7978a2dc8474c | none stated | weact-studio-stm32g474-coreboard (pin names and outline) |
+
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus
 `gen/summary.md` before committing generated output.

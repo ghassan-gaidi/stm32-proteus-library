@@ -80,7 +80,7 @@ def main():
         physical = doc["physical"]
         if physical["source"] == "kicad_footprint" and not physical["outline_mm"]:
             physical_errors.append(f"{slug}: source without outline")
-        if doc["headers"] and not physical["pads"]:
+        if doc["headers"] and physical["source"] == "kicad_footprint" and not physical["pads"]:
             physical_errors.append(f"{slug}: headers without pads")
     check("physical consistency", not physical_errors, f"{len(physical_errors)} errors" if physical_errors else "consistent")
 

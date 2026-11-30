@@ -1,0 +1,223 @@
+{
+  "slug": "maple-ret6",
+  "source": {
+    "name": "leaflabs/maple",
+    "url": "https://github.com/leaflabs/maple",
+    "commit": "af0703b5f8715e1023687d42c2bbe3822ca3b6be",
+    "license": "CC-BY-SA-2.0 (repository LICENSE)",
+    "files": [
+      "maple-r5/maple-r5-schematic.pdf"
+    ]
+  },
+  "method": "manual transcription of header symbols from the rev 5 schematic PDF",
+  "headers": [
+    {
+      "name": "J1",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D0"
+        },
+        {
+          "position": 2,
+          "pn": "D1"
+        },
+        {
+          "position": 3,
+          "pn": "D2"
+        },
+        {
+          "position": 4,
+          "pn": "D3"
+        },
+        {
+          "position": 5,
+          "pn": "D4"
+        },
+        {
+          "position": 6,
+          "pn": "D5"
+        },
+        {
+          "position": 7,
+          "pn": "D6"
+        },
+        {
+          "position": 8,
+          "pn": "D7"
+        }
+      ]
+    },
+    {
+      "name": "J3",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D8"
+        },
+        {
+          "position": 2,
+          "pn": "D9"
+        },
+        {
+          "position": 3,
+          "pn": "D10"
+        },
+        {
+          "position": 4,
+          "pn": "D11"
+        },
+        {
+          "position": 5,
+          "pn": "D12"
+        },
+        {
+          "position": 6,
+          "pn": "D13"
+        },
+        {
+          "position": 7,
+          "pn": "GND"
+        },
+        {
+          "position": 8,
+          "pn": "D14"
+        }
+      ]
+    },
+    {
+      "name": "J2",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D15"
+        },
+        {
+          "position": 2,
+          "pn": "D16"
+        },
+        {
+          "position": 3,
+          "pn": "D17"
+        },
+        {
+          "position": 4,
+          "pn": "D18"
+        },
+        {
+          "position": 5,
+          "pn": "D19"
+        },
+        {
+          "position": 6,
+          "pn": "D20"
+        }
+      ]
+    },
+    {
+      "name": "J4",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "JTAG-TRST"
+        },
+        {
+          "position": 2,
+          "pn": "VCC"
+        },
+        {
+          "position": 3,
+          "pn": "VDDA"
+        },
+        {
+          "position": 4,
+          "pn": "GND"
+        },
+        {
+          "position": 5,
+          "pn": "GND"
+        },
+        {
+          "position": 6,
+          "pn": "VIN"
+        }
+      ]
+    },
+    {
+      "name": "SV1",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D23"
+        },
+        {
+          "position": 2,
+          "pn": "D24"
+        },
+        {
+          "position": 3,
+          "pn": "D25"
+        },
+        {
+          "position": 4,
+          "pn": "D26"
+        },
+        {
+          "position": 5,
+          "pn": "D27"
+        },
+        {
+          "position": 6,
+          "pn": "D28"
+        },
+        {
+          "position": 7,
+          "pn": "D29"
+        },
+        {
+          "position": 8,
+          "pn": "D30"
+        },
+        {
+          "position": 9,
+          "pn": "D31"
+        },
+        {
+          "position": 10,
+          "pn": "D32"
+        },
+        {
+          "position": 11,
+          "pn": "D33"
+        },
+        {
+          "position": 12,
+          "pn": "D34"
+        },
+        {
+          "position": 13,
+          "pn": "D35"
+        },
+        {
+          "position": 14,
+          "pn": "D36"
+        },
+        {
+          "position": 15,
+          "pn": "D37"
+        },
+        {
+          "position": 16,
+          "pn": "GND"
+        }
+      ]
+    }
+  ],
+  "physical": null,
+  "notes": [
+    "J1-A/J1-B and J3-A/J3-B are two pad rows (Arduino spacing and 0.1 inch grid) carrying the same signals; one pin table is recorded per pair.",
+    "Pin names are schematic nets (D0..D37); MCU pin mapping is not recorded because no source in this project maps them.",
+    "Rev 5 data applied to both Maple entries: it was not verified that the PlatformIO 'Maple' entry is the rev 5 PCB. The RET6 variant is assumed to share the rev 5 PCB.",
+    "Geometry not extracted: the vendor Eagle .brd files are binary."
+  ]
+}

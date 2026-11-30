@@ -78,8 +78,8 @@ M300,m300,4,third_party,Malyan,STM32F070CBTx,,,0,dims_unknown
 Malyan M200 V1,malyan-m200-v1,4,third_party,Malyan,STM32F103C(8-B)Tx,,,0,dims_unknown
 Maple Mini Bootloader 2.0,maple-mini-bootloader-2-0,1,third_party,LeafLabs,STM32F103C(8-B)Tx,18.28x52.57,kicad_footprint,2,
 Maple Mini Original,maple-mini-original,1,third_party,LeafLabs,STM32F103C(8-B)Tx,18.28x52.57,kicad_footprint,2,
-Maple (RET6),maple-ret6,1,third_party,LeafLabs,STM32F103R(C-D-E)Tx,,,0,dims_unknown
-Maple,maple,1,third_party,LeafLabs,STM32F103R(8-B)Tx,,,0,dims_unknown
+Maple (RET6),maple-ret6,1,third_party,LeafLabs,STM32F103R(C-D-E)Tx,,,5,dims_unknown
+Maple,maple,1,third_party,LeafLabs,STM32F103R(8-B)Tx,,,5,dims_unknown
 Mbed Connect Cloud,mbed-connect-cloud,4,third_party,u-blox,STM32F439Z(G-I)Yx,,,0,dims_unknown
 Microduino Core STM32 to Flash,microduino-core-stm32-to-flash,4,third_party,Microduino,STM32F103C(8-B)Tx,,,0,dims_unknown
 Microsoft Azure IoT Development Kit (MXChip AZ3166),microsoft-azure-iot-development-kit-mxchip-az3166,4,third_party,MXChip,STM32F412Z(E-G)Tx,,,0,dims_unknown
@@ -189,7 +189,7 @@ NUCLEO-WL43RE1,nucleo-wl43re1,2,nucleo,STMicroelectronics,STM32WL43REVx,,,0,dims
 NUCLEO-WL43RE2,nucleo-wl43re2,2,nucleo,STMicroelectronics,STM32WL43REVx,,,0,dims_unknown
 NUCLEO-WL55JC1,nucleo-wl55jc1,2,nucleo,STMicroelectronics,STM32WL55JCIx,,,0,dims_unknown
 NUCLEO-WL55JC2,nucleo-wl55jc2,2,nucleo,STMicroelectronics,STM32WL55JCIx,,,0,dims_unknown
-Olimex OLIMEXINO-STM32F3,olimex-olimexino-stm32f3,1,third_party,Olimex,STM32F303R(B-C)Tx,,,0,dims_unknown
+Olimex OLIMEXINO-STM32F3,olimex-olimexino-stm32f3,1,third_party,Olimex,STM32F303R(B-C)Tx,68.54x53.34,kicad_footprint,4,
 Olimex STM32-H103,olimex-stm32-h103,1,third_party,Olimex,STM32F103R(8-B)Tx,,,0,dims_unknown
 Olimex STM32-P405,olimex-stm32-p405,1,third_party,Olimex,STM32F405RGTx,,,0,dims_unknown
 OLIMEXINO-STM32,olimexino-stm32,1,third_party,Olimex,STM32F103R(8-B)Tx,,,0,dims_unknown
@@ -455,7 +455,7 @@ WE Oceanus-I Module,we-oceanus-i-module,4,third_party,WE,STM32WLE5CCUx,,,0,dims_
 WeAct Studio BlackPill V2.0 (STM32F401CC),weact-studio-blackpill-v2-0-stm32f401cc,1,third_party,WeAct Studio,STM32F401C(B-C)Ux,24.7x58.5,kicad_footprint,2,
 WeAct Studio BlackPill V2.0 (STM32F411CE),weact-studio-blackpill-v2-0-stm32f411ce,1,third_party,WeAct Studio,STM32F411C(C-E)Ux,24.7x58.5,kicad_footprint,2,
 WeAct Studio BlackPill V3.0 (STM32F401CE),weact-studio-blackpill-v3-0-stm32f401ce,1,third_party,WeAct Studio,STM32F401C(D-E)Ux,24.7x58.5,kicad_footprint,2,
-WeAct Studio MiniSTM32H743VITX,weact-studio-ministm32h743vitx,1,third_party,WeAct Studio,STM32H743VITx,,,0,dims_unknown
-WeAct Studio MiniSTM32H750VBTX,weact-studio-ministm32h750vbtx,1,third_party,WeAct Studio,STM32H750VBTx,,,0,dims_unknown
-WeAct Studio STM32G474 CoreBoard,weact-studio-stm32g474-coreboard,1,third_party,WeAct Studio,STM32G474C(B-C-E)Ux,,,0,dims_unknown
+WeAct Studio MiniSTM32H743VITX,weact-studio-ministm32h743vitx,1,third_party,WeAct Studio,STM32H743VITx,40.64x66.88,vendor_drawing,2,
+WeAct Studio MiniSTM32H750VBTX,weact-studio-ministm32h750vbtx,1,third_party,WeAct Studio,STM32H750VBTx,40.64x66.88,vendor_drawing,2,
+WeAct Studio STM32G474 CoreBoard,weact-studio-stm32g474-coreboard,1,third_party,WeAct Studio,STM32G474C(B-C-E)Ux,36.28x28.14,vendor_drawing,2,
 Wraith V1 ESC,wraith-v1-esc,4,third_party,Airbot,STM32F051K6Tx,,,0,dims_unknown

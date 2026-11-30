@@ -135,7 +135,7 @@
         },
         "source": {
           "type": ["string", "null"],
-          "enum": ["st_user_manual", "kicad_footprint", "measured", null]
+          "enum": ["st_user_manual", "kicad_footprint", "measured", "vendor_drawing", null]
         },
         "pads": {
           "type": ["array", "null"],

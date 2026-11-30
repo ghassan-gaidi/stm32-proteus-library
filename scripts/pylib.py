@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "data" / "raw"
 NORMALIZED = ROOT / "data" / "normalized"
 CANONICAL = ROOT / "data" / "canonical"
+CURATED = ROOT / "data" / "curated"
 CANON_BOARDS = CANONICAL / "boards"
 CANON_MCUS = CANONICAL / "mcus"
 GEN = ROOT / "gen"

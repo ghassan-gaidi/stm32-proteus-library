@@ -2,7 +2,7 @@
 """Merge normalized sources into canonical boards/MCUs and conflicts.csv.
 
 Precedence (fixed by the plan):
-  ST open_pin_data > embassy AF > Arduino names > PlatformIO metadata > KiCad physical
+  ST open_pin_data > embassy AF > Arduino names > PlatformIO metadata > KiCad physical > curated vendor data
 
 ST board documents come from .ioc files; PlatformIO supplies board metadata,
 Arduino supplies pin names for third-party cards, and piit79 KiCad supplies the
@@ -22,6 +22,7 @@ from pylib import (  # noqa: E402
     CANON_BOARDS,
     CANON_MCUS,
     CANONICAL,
+    CURATED,
     NORMALIZED,
     load_json,
     normalize_part_number,
@@ -38,6 +39,7 @@ KICAD_SRC = "Kicad-STM32"
 POWER_NAMES = {
     "VCC", "VDD", "VDDA", "VSS", "VSSA", "GND", "3V3", "3.3V", "5V", "5", "VBAT",
     "VIN", "VBUS", "+5V", "+3V3", "AGND", "PGND", "VREF", "VREF+", "VREF-",
+    "VB", "VBAT_PIN", "+3.3V", "GNDA", "VDDA",
 }
 
 BATCH1_KEYWORDS = ("blackpill", "bluepill", "maple", "olimex", "weact")
@@ -246,6 +248,64 @@ def build_headers_from_kicad(footprint, symbol, arduino_pins, af_map):
     return headers
 
 
+def load_curated():
+    """Vendor-derived header/physical data (manual tier, below KiCad in precedence)."""
+    return {path.stem: load_json(path) for path in sorted(CURATED.glob("*.json"))}
+
+
+def build_headers_from_curated(curated, arduino_pins, af_map):
+    arduino_by_name = {name: pin for pin, name in arduino_pins.items()}
+    headers = []
+    for header in curated["headers"]:
+        pins = []
+        for entry in header["pins"]:
+            pn = entry["pn"]
+            names = [pn] if pn else []
+            mcu_pin = None
+            if pn:
+                match = re.match(r"^(P[A-K]\d+)(?:_|$)", pn)
+                if match:
+                    mcu_pin = match.group(1)
+                for token in re.split(r"[/_\s]+", pn):
+                    if token in arduino_by_name:
+                        mcu_pin = arduino_by_name[token]
+                        names.append(f"arduino:{token}")
+                        break
+                if mcu_pin and mcu_pin != pn:
+                    names.append(f"mcu:{mcu_pin}")
+            pins.append(
+                {
+                    "position": entry["position"],
+                    "pn": pn,
+                    "mcu_pin": mcu_pin,
+                    "names": names,
+                    "power": bool(pn and pn.upper() in POWER_NAMES),
+                    "af": af_map.get(mcu_pin, []) if mcu_pin else [],
+                }
+            )
+        headers.append({"name": header["name"], "pins": pins})
+    return headers
+
+
+def apply_curated(doc, curated, arduino_pins, af_map):
+    src = curated["source"]
+    stamp = {"source": src["name"], "commit": src["commit"], "license": src["license"]}
+    doc["headers"] = build_headers_from_curated(curated, arduino_pins, af_map)
+    doc["provenance"]["headers"] = dict(stamp)
+    doc["licenses"]["data"].append(f"{src['license']} ({src['name']})")
+    physical = curated.get("physical")
+    if physical:
+        doc["physical"] = {
+            "outline_mm": physical["outline_mm"],
+            "thickness_mm": None,
+            "mounting_holes": physical["mounting_holes"],
+            "source": physical["source"],
+            "pads": physical["pads"],
+        }
+        doc["provenance"]["physical"] = dict(stamp)
+        doc["licenses"]["physical"] = src["license"]
+
+
 def af_for_board(mcu_doc, embassy):
     if not mcu_doc:
         return {}, None
@@ -346,6 +406,7 @@ def main():
         add_unique(boards, doc)
 
     # ---- third-party cards ------------------------------------------------
+    curated_docs = load_curated()
     for board_id, pio in sorted(platformio.items()):
         if pio["is_st"]:
             continue
@@ -403,6 +464,10 @@ def main():
                 doc["licenses"]["data"].append(
                     f"{fp_license} ({fp_source})" if fp_license else "none stated (Kicad-STM32)"
                 )
+
+        curated = curated_docs.get(doc["identity"]["slug"])
+        if curated and not doc["headers"]:
+            apply_curated(doc, curated, arduino_pins, af)
 
         # Arduino pin-name provenance when a variant was matched.
         if arduino_pins and doc["headers"]:

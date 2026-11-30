@@ -50,5 +50,49 @@
       "license": "CC-BY-SA-4.0",
       "used_for": "generic symbol geometry reference"
     }
+  ],
+  "vendor_sources": [
+    {
+      "name": "leaflabs/maple",
+      "url": "https://github.com/leaflabs/maple",
+      "commit": "af0703b5f8715e1023687d42c2bbe3822ca3b6be",
+      "license": "CC-BY-SA-2.0 (repository LICENSE)",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "maple-ret6",
+        "maple"
+      ]
+    },
+    {
+      "name": "OLIMEX/OLIMEXINO-STM32F3",
+      "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
+      "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
+      "license": "GPL-3.0 (repository LICENSE; hardware license not separately stated)",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "olimex-olimexino-stm32f3"
+      ]
+    },
+    {
+      "name": "WeActStudio/MiniSTM32H7xx",
+      "url": "https://github.com/WeActStudio/MiniSTM32H7xx",
+      "commit": "ff1e3d67589293ed734df6b17e751b4668077f90",
+      "license": "GPL-3.0 (repository LICENSE)",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "weact-studio-ministm32h743vitx",
+        "weact-studio-ministm32h750vbtx"
+      ]
+    },
+    {
+      "name": "WeActStudio/WeActStudio.STM32G474CoreBoard",
+      "url": "https://github.com/WeActStudio/WeActStudio.STM32G474CoreBoard",
+      "commit": "fb6a85770c56dba0c774d5fa59a7978a2dc8474c",
+      "license": "none stated in repository",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "weact-studio-stm32g474-coreboard"
+      ]
+    }
   ]
 }

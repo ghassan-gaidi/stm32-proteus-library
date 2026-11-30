@@ -63,7 +63,7 @@ def dims_text(physical):
 
 
 def status_of(doc):
-    if doc["headers"] and doc["physical"]["outline_mm"]:
+    if doc["headers"] and doc["physical"]["outline_mm"] and doc["physical"]["pads"]:
         return "ready_for_gui"
     if doc["headers"]:
         return "missing_physical"
@@ -116,7 +116,7 @@ def write_batch(batch: int, rows: list[dict]):
         "|---|---|---|",
         f"| ready_for_gui | {counts.get('ready_for_gui', 0)} | header pins + physical outline available |",
         f"| missing_header_geometry | {counts.get('missing_header_geometry', 0)} | MCU used pins only; headers must be added in the GUI |",
-        f"| missing_physical | {counts.get('missing_physical', 0)} | header pins exist, outline is a placeholder |",
+        f"| missing_physical | {counts.get('missing_physical', 0)} | header pins exist, outline or pad geometry is missing |",
         "",
         "All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).",
         "",

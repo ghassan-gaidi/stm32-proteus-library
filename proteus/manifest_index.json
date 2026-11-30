@@ -1,7 +1,8 @@
 {
   "batch-1": {
-    "ready_for_gui": 11,
-    "missing_header_geometry": 11
+    "ready_for_gui": 12,
+    "missing_physical": 5,
+    "missing_header_geometry": 5
   },
   "batch-2": {
     "missing_header_geometry": 104

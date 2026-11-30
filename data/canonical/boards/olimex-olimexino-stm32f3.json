@@ -21,7 +21,1420 @@
     "ram_bytes": 32768,
     "f_cpu_hz": 72000000
   },
-  "headers": [],
+  "headers": [
+    {
+      "name": "J1",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "RESET",
+          "mcu_pin": null,
+          "names": [
+            "RESET"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "+3.3V",
+          "mcu_pin": null,
+          "names": [
+            "+3.3V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "+5V",
+          "mcu_pin": null,
+          "names": [
+            "+5V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "GNDA",
+          "mcu_pin": null,
+          "names": [
+            "GNDA"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "VIN_PWR",
+          "mcu_pin": null,
+          "names": [
+            "VIN_PWR"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "D15_A0",
+          "mcu_pin": "PA15",
+          "names": [
+            "D15_A0",
+            "arduino:D15",
+            "mcu:PA15"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "SPI1",
+              "NSS",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_WS",
+              6
+            ],
+            [
+              "SPI3",
+              "NSS",
+              6
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              9
+            ],
+            [
+              "TIM2",
+              "CH1",
+              1
+            ],
+            [
+              "TIM2",
+              "ETR",
+              1
+            ],
+            [
+              "TIM8",
+              "CH1",
+              2
+            ],
+            [
+              "USART2",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 8,
+          "pn": "D16_A1",
+          "mcu_pin": "PA1",
+          "names": [
+            "D16_A1",
+            "arduino:A1",
+            "mcu:PA1"
+          ],
+          "power": false,
+          "af": [
+            [
+              "RTC",
+              "REFIN",
+              0
+            ],
+            [
+              "TIM15",
+              "CH1N",
+              9
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ],
+            [
+              "TSC",
+              "G1_IO2",
+              3
+            ],
+            [
+              "USART2",
+              "DE",
+              7
+            ],
+            [
+              "USART2",
+              "RTS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 9,
+          "pn": "D17_A2",
+          "mcu_pin": "PA2",
+          "names": [
+            "D17_A2",
+            "arduino:A2",
+            "mcu:PA2"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "TIM15",
+              "CH1",
+              9
+            ],
+            [
+              "TIM2",
+              "CH3",
+              1
+            ],
+            [
+              "TSC",
+              "G1_IO3",
+              3
+            ],
+            [
+              "USART2",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 10,
+          "pn": "D18_A3",
+          "mcu_pin": "PA3",
+          "names": [
+            "D18_A3",
+            "arduino:A3",
+            "mcu:PA3"
+          ],
+          "power": false,
+          "af": [
+            [
+              "TIM15",
+              "CH2",
+              9
+            ],
+            [
+              "TIM2",
+              "CH4",
+              1
+            ],
+            [
+              "TSC",
+              "G1_IO4",
+              3
+            ],
+            [
+              "USART2",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 11,
+          "pn": "D19_A4",
+          "mcu_pin": "PB3",
+          "names": [
+            "D19_A4",
+            "arduino:D19",
+            "mcu:PB3"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI1",
+              "SCK",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_CK",
+              6
+            ],
+            [
+              "SPI3",
+              "SCK",
+              6
+            ],
+            [
+              "TIM2",
+              "CH2",
+              1
+            ],
+            [
+              "TIM3",
+              "ETR",
+              10
+            ],
+            [
+              "TIM4",
+              "ETR",
+              2
+            ],
+            [
+              "TIM8",
+              "CH1N",
+              4
+            ],
+            [
+              "TSC",
+              "G5_IO1",
+              3
+            ],
+            [
+              "USART2",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 12,
+          "pn": "D20_A5",
+          "mcu_pin": "PB4",
+          "names": [
+            "D20_A5",
+            "arduino:D20",
+            "mcu:PB4"
+          ],
+          "power": false,
+          "af": [
+            [
+              "SPI1",
+              "MISO",
+              5
+            ],
+            [
+              "SPI3",
+              "I2S_ext_SD",
+              6
+            ],
+            [
+              "SPI3",
+              "MISO",
+              6
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              10
+            ],
+            [
+              "TIM3",
+              "CH1",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2N",
+              4
+            ],
+            [
+              "TSC",
+              "G5_IO2",
+              3
+            ],
+            [
+              "USART2",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 13,
+          "pn": "D0_RXD2",
+          "mcu_pin": null,
+          "names": [
+            "D0_RXD2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 14,
+          "pn": "D1_TXD2",
+          "mcu_pin": null,
+          "names": [
+            "D1_TXD2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 15,
+          "pn": "D2",
+          "mcu_pin": null,
+          "names": [
+            "D2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 16,
+          "pn": "D3_LED2",
+          "mcu_pin": null,
+          "names": [
+            "D3_LED2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 17,
+          "pn": "D4",
+          "mcu_pin": null,
+          "names": [
+            "D4"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 18,
+          "pn": "D5",
+          "mcu_pin": null,
+          "names": [
+            "D5"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 19,
+          "pn": "D6",
+          "mcu_pin": null,
+          "names": [
+            "D6"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 20,
+          "pn": "D7_I2C2_SCL",
+          "mcu_pin": null,
+          "names": [
+            "D7_I2C2_SCL"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 21,
+          "pn": "D8_I2C2_SDA",
+          "mcu_pin": "PA8",
+          "names": [
+            "D8_I2C2_SDA",
+            "arduino:D8",
+            "mcu:PA8"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP3",
+              "OUT",
+              8
+            ],
+            [
+              "I2C2",
+              "SMBA",
+              4
+            ],
+            [
+              "RCC",
+              "MCO",
+              0
+            ],
+            [
+              "SPI2",
+              "I2S_MCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1",
+              6
+            ],
+            [
+              "TIM4",
+              "ETR",
+              10
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 22,
+          "pn": "D9",
+          "mcu_pin": "PA9",
+          "names": [
+            "D9",
+            "arduino:D9",
+            "mcu:PA9"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP5",
+              "OUT",
+              8
+            ],
+            [
+              "I2C2",
+              "SCL",
+              4
+            ],
+            [
+              "SPI3",
+              "I2S_MCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH2",
+              6
+            ],
+            [
+              "TIM15",
+              "BKIN",
+              9
+            ],
+            [
+              "TIM2",
+              "CH3",
+              10
+            ],
+            [
+              "TSC",
+              "G4_IO1",
+              3
+            ],
+            [
+              "USART1",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 23,
+          "pn": "D10_#SS1",
+          "mcu_pin": "PA10",
+          "names": [
+            "D10_#SS1",
+            "arduino:D10",
+            "mcu:PA10"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP6",
+              "OUT",
+              8
+            ],
+            [
+              "I2C2",
+              "SDA",
+              4
+            ],
+            [
+              "TIM1",
+              "CH3",
+              6
+            ],
+            [
+              "TIM17",
+              "BKIN",
+              1
+            ],
+            [
+              "TIM2",
+              "CH4",
+              10
+            ],
+            [
+              "TIM8",
+              "BKIN",
+              11
+            ],
+            [
+              "TSC",
+              "G4_IO2",
+              3
+            ],
+            [
+              "USART1",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 24,
+          "pn": "D11_MOSI1",
+          "mcu_pin": "PA11",
+          "names": [
+            "D11_MOSI1",
+            "arduino:D11",
+            "mcu:PA11"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CAN",
+              "RX",
+              9
+            ],
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "TIM1",
+              "BKIN2",
+              12
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              6
+            ],
+            [
+              "TIM1",
+              "CH4",
+              11
+            ],
+            [
+              "TIM4",
+              "CH1",
+              10
+            ],
+            [
+              "USART1",
+              "CTS",
+              7
+            ],
+            [
+              "USB",
+              "DM",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 25,
+          "pn": "D12_MISO1",
+          "mcu_pin": "PA12",
+          "names": [
+            "D12_MISO1",
+            "arduino:D12",
+            "mcu:PA12"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CAN",
+              "TX",
+              9
+            ],
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              6
+            ],
+            [
+              "TIM1",
+              "ETR",
+              11
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH2",
+              10
+            ],
+            [
+              "USART1",
+              "DE",
+              7
+            ],
+            [
+              "USART1",
+              "RTS",
+              7
+            ],
+            [
+              "USB",
+              "DP",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 26,
+          "pn": "D13_SCK1_LED1",
+          "mcu_pin": "PA13",
+          "names": [
+            "D13_SCK1_LED1",
+            "arduino:D13",
+            "mcu:PA13"
+          ],
+          "power": false,
+          "af": [
+            [
+              "TIM16",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM4",
+              "CH3",
+              10
+            ],
+            [
+              "TSC",
+              "G4_IO3",
+              3
+            ],
+            [
+              "USART3",
+              "CTS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 27,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 28,
+          "pn": "D14_CANRX",
+          "mcu_pin": "PA14",
+          "names": [
+            "D14_CANRX",
+            "arduino:D14",
+            "mcu:PA14"
+          ],
+          "power": false,
+          "af": [
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              6
+            ],
+            [
+              "TIM8",
+              "CH2",
+              5
+            ],
+            [
+              "TSC",
+              "G4_IO4",
+              3
+            ],
+            [
+              "USART2",
+              "TX",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "name": "J2",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "D23E",
+          "mcu_pin": null,
+          "names": [
+            "D23E"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "D24_CANTX",
+          "mcu_pin": "PB8",
+          "names": [
+            "D24_CANTX",
+            "arduino:D24",
+            "mcu:PB8"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CAN",
+              "RX",
+              9
+            ],
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "I2C1",
+              "SCL",
+              4
+            ],
+            [
+              "TIM1",
+              "BKIN",
+              12
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH3",
+              2
+            ],
+            [
+              "TIM8",
+              "CH2",
+              10
+            ],
+            [
+              "TSC",
+              "SYNC",
+              3
+            ]
+          ]
+        },
+        {
+          "position": 3,
+          "pn": "D25_MMCCS",
+          "mcu_pin": "PB9",
+          "names": [
+            "D25_MMCCS",
+            "arduino:D25",
+            "mcu:PB9"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CAN",
+              "TX",
+              9
+            ],
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "I2C1",
+              "SDA",
+              4
+            ],
+            [
+              "TIM17",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH4",
+              2
+            ],
+            [
+              "TIM8",
+              "CH3",
+              10
+            ]
+          ]
+        },
+        {
+          "position": 4,
+          "pn": "D26",
+          "mcu_pin": "PB10",
+          "names": [
+            "D26",
+            "arduino:D26",
+            "mcu:PB10"
+          ],
+          "power": false,
+          "af": [
+            [
+              "TIM2",
+              "CH3",
+              1
+            ],
+            [
+              "TSC",
+              "SYNC",
+              3
+            ],
+            [
+              "USART3",
+              "TX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 5,
+          "pn": "D27",
+          "mcu_pin": "PB11",
+          "names": [
+            "D27",
+            "arduino:D27",
+            "mcu:PB11"
+          ],
+          "power": false,
+          "af": [
+            [
+              "TIM2",
+              "CH4",
+              1
+            ],
+            [
+              "TSC",
+              "G6_IO1",
+              3
+            ],
+            [
+              "USART3",
+              "RX",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 6,
+          "pn": "D28",
+          "mcu_pin": null,
+          "names": [
+            "D28"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": "D29_USART3TX",
+          "mcu_pin": null,
+          "names": [
+            "D29_USART3TX"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "D30_USART3RX",
+          "mcu_pin": null,
+          "names": [
+            "D30_USART3RX"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": "D31_#SS2",
+          "mcu_pin": null,
+          "names": [
+            "D31_#SS2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 10,
+          "pn": "D32_SCK2",
+          "mcu_pin": null,
+          "names": [
+            "D32_SCK2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 11,
+          "pn": "D33_MISO2",
+          "mcu_pin": null,
+          "names": [
+            "D33_MISO2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 12,
+          "pn": "D34_MOSI2",
+          "mcu_pin": null,
+          "names": [
+            "D34_MOSI2"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 13,
+          "pn": "D35",
+          "mcu_pin": null,
+          "names": [
+            "D35"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 14,
+          "pn": "D36",
+          "mcu_pin": null,
+          "names": [
+            "D36"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 15,
+          "pn": "D37",
+          "mcu_pin": null,
+          "names": [
+            "D37"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 16,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "J3",
+      "pins": [
+        {
+          "position": 1,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "D29_USART3TX",
+          "mcu_pin": null,
+          "names": [
+            "D29_USART3TX"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "D30_USART3RX",
+          "mcu_pin": null,
+          "names": [
+            "D30_USART3RX"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "D7_I2C2_SCL",
+          "mcu_pin": null,
+          "names": [
+            "D7_I2C2_SCL"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "D8_I2C2_SDA",
+          "mcu_pin": "PA8",
+          "names": [
+            "D8_I2C2_SDA",
+            "arduino:D8",
+            "mcu:PA8"
+          ],
+          "power": false,
+          "af": [
+            [
+              "COMP3",
+              "OUT",
+              8
+            ],
+            [
+              "I2C2",
+              "SMBA",
+              4
+            ],
+            [
+              "RCC",
+              "MCO",
+              0
+            ],
+            [
+              "SPI2",
+              "I2S_MCK",
+              5
+            ],
+            [
+              "TIM1",
+              "CH1",
+              6
+            ],
+            [
+              "TIM4",
+              "ETR",
+              10
+            ],
+            [
+              "USART1",
+              "CK",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 7,
+          "pn": "D12_MISO1",
+          "mcu_pin": "PA12",
+          "names": [
+            "D12_MISO1",
+            "arduino:D12",
+            "mcu:PA12"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CAN",
+              "TX",
+              9
+            ],
+            [
+              "COMP2",
+              "OUT",
+              8
+            ],
+            [
+              "TIM1",
+              "CH2N",
+              6
+            ],
+            [
+              "TIM1",
+              "ETR",
+              11
+            ],
+            [
+              "TIM16",
+              "CH1",
+              1
+            ],
+            [
+              "TIM4",
+              "CH2",
+              10
+            ],
+            [
+              "USART1",
+              "DE",
+              7
+            ],
+            [
+              "USART1",
+              "RTS",
+              7
+            ],
+            [
+              "USB",
+              "DP",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 8,
+          "pn": "D11_MOSI1",
+          "mcu_pin": "PA11",
+          "names": [
+            "D11_MOSI1",
+            "arduino:D11",
+            "mcu:PA11"
+          ],
+          "power": false,
+          "af": [
+            [
+              "CAN",
+              "RX",
+              9
+            ],
+            [
+              "COMP1",
+              "OUT",
+              8
+            ],
+            [
+              "TIM1",
+              "BKIN2",
+              12
+            ],
+            [
+              "TIM1",
+              "CH1N",
+              6
+            ],
+            [
+              "TIM1",
+              "CH4",
+              11
+            ],
+            [
+              "TIM4",
+              "CH1",
+              10
+            ],
+            [
+              "USART1",
+              "CTS",
+              7
+            ],
+            [
+              "USB",
+              "DM",
+              14
+            ]
+          ]
+        },
+        {
+          "position": 9,
+          "pn": "D13_SCK1_LED1",
+          "mcu_pin": "PA13",
+          "names": [
+            "D13_SCK1_LED1",
+            "arduino:D13",
+            "mcu:PA13"
+          ],
+          "power": false,
+          "af": [
+            [
+              "TIM16",
+              "CH1N",
+              1
+            ],
+            [
+              "TIM4",
+              "CH3",
+              10
+            ],
+            [
+              "TSC",
+              "G4_IO3",
+              3
+            ],
+            [
+              "USART3",
+              "CTS",
+              7
+            ]
+          ]
+        },
+        {
+          "position": 10,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        }
+      ]
+    },
+    {
+      "name": "J4",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "+3.3V",
+          "mcu_pin": null,
+          "names": [
+            "+3.3V"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 2,
+          "pn": "TMS_SWDIO",
+          "mcu_pin": null,
+          "names": [
+            "TMS_SWDIO"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 3,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 4,
+          "pn": "TCK_SWCLK",
+          "mcu_pin": null,
+          "names": [
+            "TCK_SWCLK"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 5,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 6,
+          "pn": "TDO_SWO",
+          "mcu_pin": null,
+          "names": [
+            "TDO_SWO"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 7,
+          "pn": null,
+          "mcu_pin": null,
+          "names": [],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 8,
+          "pn": "TDI",
+          "mcu_pin": null,
+          "names": [
+            "TDI"
+          ],
+          "power": false,
+          "af": []
+        },
+        {
+          "position": 9,
+          "pn": "GND",
+          "mcu_pin": null,
+          "names": [
+            "GND"
+          ],
+          "power": true,
+          "af": []
+        },
+        {
+          "position": 10,
+          "pn": "RESET",
+          "mcu_pin": null,
+          "names": [
+            "RESET"
+          ],
+          "power": false,
+          "af": []
+        }
+      ]
+    }
+  ],
   "used_pins": [],
   "onboard": {
     "leds": [],
@@ -30,11 +1443,610 @@
     "debugger": null
   },
   "physical": {
-    "outline_mm": null,
+    "outline_mm": {
+      "width": 68.54,
+      "height": 53.34
+    },
     "thickness_mm": null,
-    "mounting_holes": [],
-    "source": null,
-    "pads": null
+    "mounting_holes": [
+      {
+        "x": 19.001,
+        "y": 2.54,
+        "diameter_mm": 3.3
+      },
+      {
+        "x": 19.001,
+        "y": 50.8,
+        "diameter_mm": 3.3
+      },
+      {
+        "x": 66.0,
+        "y": 17.78,
+        "diameter_mm": 3.3
+      },
+      {
+        "x": 66.0,
+        "y": 45.72,
+        "diameter_mm": 3.3
+      }
+    ],
+    "source": "kicad_footprint",
+    "pads": [
+      {
+        "number": "J1-1",
+        "x": 32.98,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-1",
+        "x": 32.98,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-2",
+        "x": 35.52,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-2",
+        "x": 35.52,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-3",
+        "x": 38.06,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-3",
+        "x": 38.06,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-4",
+        "x": 40.6,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-4",
+        "x": 40.6,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-5",
+        "x": 43.14,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-5",
+        "x": 43.14,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-6",
+        "x": 45.68,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-6",
+        "x": 45.68,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-7",
+        "x": 50.76,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-7",
+        "x": 50.76,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-8",
+        "x": 53.3,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-8",
+        "x": 53.3,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-9",
+        "x": 55.84,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-9",
+        "x": 55.84,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-10",
+        "x": 58.38,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-10",
+        "x": 58.38,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-11",
+        "x": 60.92,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-11",
+        "x": 60.92,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-12",
+        "x": 63.46,
+        "y": 48.26,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-12",
+        "x": 63.46,
+        "y": 50.8,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-13",
+        "x": 63.46,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-13",
+        "x": 63.46,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-14",
+        "x": 60.92,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-14",
+        "x": 60.92,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-15",
+        "x": 58.38,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-15",
+        "x": 58.38,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-16",
+        "x": 55.84,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-16",
+        "x": 55.84,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-17",
+        "x": 53.3,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-17",
+        "x": 53.3,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-18",
+        "x": 50.76,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-18",
+        "x": 50.76,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-19",
+        "x": 48.22,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-19",
+        "x": 48.22,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-20",
+        "x": 45.68,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-20",
+        "x": 45.68,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-21",
+        "x": 40.597,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-21",
+        "x": 41.613,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-22",
+        "x": 38.06,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-22",
+        "x": 39.076,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-23",
+        "x": 35.52,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-23",
+        "x": 36.536,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-24",
+        "x": 32.98,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-24",
+        "x": 33.996,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-25",
+        "x": 30.44,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-25",
+        "x": 31.456,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-26",
+        "x": 27.9,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-26",
+        "x": 28.916,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-27",
+        "x": 25.36,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-27",
+        "x": 26.376,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-28",
+        "x": 22.82,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J1-28",
+        "x": 23.836,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.016
+      },
+      {
+        "number": "J2-1",
+        "x": 66.006,
+        "y": 40.658,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-2",
+        "x": 63.466,
+        "y": 40.658,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-3",
+        "x": 66.006,
+        "y": 38.118,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-4",
+        "x": 63.466,
+        "y": 38.118,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-5",
+        "x": 66.006,
+        "y": 35.578,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-6",
+        "x": 63.466,
+        "y": 35.578,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-7",
+        "x": 66.006,
+        "y": 33.038,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-8",
+        "x": 63.466,
+        "y": 33.038,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-9",
+        "x": 66.006,
+        "y": 30.498,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-10",
+        "x": 63.466,
+        "y": 30.498,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-11",
+        "x": 66.006,
+        "y": 27.958,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-12",
+        "x": 63.466,
+        "y": 27.958,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-13",
+        "x": 66.006,
+        "y": 25.418,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-14",
+        "x": 63.466,
+        "y": 25.418,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-15",
+        "x": 66.006,
+        "y": 22.878,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J2-16",
+        "x": 63.466,
+        "y": 22.878,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.1
+      },
+      {
+        "number": "J3-1",
+        "x": 12.306,
+        "y": 32.208,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-2",
+        "x": 9.766,
+        "y": 32.208,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-3",
+        "x": 12.306,
+        "y": 29.668,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-4",
+        "x": 9.766,
+        "y": 29.668,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-5",
+        "x": 12.306,
+        "y": 27.128,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-6",
+        "x": 9.766,
+        "y": 27.128,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-7",
+        "x": 12.306,
+        "y": 24.588,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-8",
+        "x": 9.766,
+        "y": 24.588,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-9",
+        "x": 12.306,
+        "y": 22.048,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      },
+      {
+        "number": "J3-10",
+        "x": 9.766,
+        "y": 22.048,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.0
+      }
+    ]
   },
   "provenance": {
     "identity": {
@@ -48,9 +2060,9 @@
       "license": "Apache-2.0"
     },
     "headers": {
-      "source": null,
-      "commit": null,
-      "license": null
+      "source": "OLIMEX/OLIMEXINO-STM32F3",
+      "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
+      "license": "GPL-3.0 (repository LICENSE; hardware license not separately stated)"
     },
     "used_pins": {
       "source": null,
@@ -63,20 +2075,27 @@
       "license": null
     },
     "physical": {
-      "source": null,
-      "commit": null,
-      "license": null
+      "source": "OLIMEX/OLIMEXINO-STM32F3",
+      "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
+      "license": "GPL-3.0 (repository LICENSE; hardware license not separately stated)"
     },
     "af": {
       "source": "stm32-data-generated",
       "commit": "02d8160e81533c4f627497fcd02e616aa637b59d",
       "license": null
+    },
+    "arduino": {
+      "source": "Arduino_Core_STM32",
+      "commit": "0bac153da08281138042177087090a120abcc971",
+      "license": "BSD-3-Clause (per-file)"
     }
   },
   "licenses": {
     "data": [
-      "Apache-2.0"
+      "Apache-2.0",
+      "GPL-3.0 (repository LICENSE; hardware license not separately stated) (OLIMEX/OLIMEXINO-STM32F3)",
+      "BSD-3-Clause (STM32duino)"
     ],
-    "physical": null
+    "physical": "GPL-3.0 (repository LICENSE; hardware license not separately stated)"
   }
 }

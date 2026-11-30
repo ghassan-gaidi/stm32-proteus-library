@@ -6,7 +6,7 @@ Boards: **169**
 |---|---|---|
 | ready_for_gui | 0 | header pins + physical outline available |
 | missing_header_geometry | 169 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 0 | header pins exist, outline is a placeholder |
+| missing_physical | 0 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 

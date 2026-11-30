@@ -1,0 +1,391 @@
+{
+  "slug": "weact-studio-ministm32h743vitx",
+  "source": {
+    "name": "WeActStudio/MiniSTM32H7xx",
+    "url": "https://github.com/WeActStudio/MiniSTM32H7xx",
+    "commit": "ff1e3d67589293ed734df6b17e751b4668077f90",
+    "license": "GPL-3.0 (repository LICENSE)",
+    "files": [
+      "Hardware/STM32H7xx SchDoc V12.pdf",
+      "Hardware/STM32H7xx_BoardShape Board Shape 外形 V12.pdf"
+    ]
+  },
+  "method": "schematic PDF word-box matching of P1/P2 pin tokens to net labels, checked against a rendered schematic",
+  "headers": [
+    {
+      "name": "P1",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "GND"
+        },
+        {
+          "position": 2,
+          "pn": "5V"
+        },
+        {
+          "position": 3,
+          "pn": "PE1"
+        },
+        {
+          "position": 4,
+          "pn": "PE0"
+        },
+        {
+          "position": 5,
+          "pn": "PB9"
+        },
+        {
+          "position": 6,
+          "pn": "PB8"
+        },
+        {
+          "position": 7,
+          "pn": "PB7"
+        },
+        {
+          "position": 8,
+          "pn": "PB6"
+        },
+        {
+          "position": 9,
+          "pn": "PB5"
+        },
+        {
+          "position": 10,
+          "pn": "PB4"
+        },
+        {
+          "position": 11,
+          "pn": "PB3"
+        },
+        {
+          "position": 12,
+          "pn": "PD7"
+        },
+        {
+          "position": 13,
+          "pn": "PD6"
+        },
+        {
+          "position": 14,
+          "pn": "PD5"
+        },
+        {
+          "position": 15,
+          "pn": "PD4"
+        },
+        {
+          "position": 16,
+          "pn": "PD3"
+        },
+        {
+          "position": 17,
+          "pn": "PD2"
+        },
+        {
+          "position": 18,
+          "pn": "PD1"
+        },
+        {
+          "position": 19,
+          "pn": "PD0"
+        },
+        {
+          "position": 20,
+          "pn": "PC12"
+        },
+        {
+          "position": 21,
+          "pn": "PC11"
+        },
+        {
+          "position": 22,
+          "pn": "PC10"
+        },
+        {
+          "position": 23,
+          "pn": "PA15"
+        },
+        {
+          "position": 24,
+          "pn": "PA12"
+        },
+        {
+          "position": 25,
+          "pn": "PA11"
+        },
+        {
+          "position": 26,
+          "pn": "PA10"
+        },
+        {
+          "position": 27,
+          "pn": "PA9"
+        },
+        {
+          "position": 28,
+          "pn": "PA8"
+        },
+        {
+          "position": 29,
+          "pn": "PC9"
+        },
+        {
+          "position": 30,
+          "pn": "PC8"
+        },
+        {
+          "position": 31,
+          "pn": "PC7"
+        },
+        {
+          "position": 32,
+          "pn": "PC6"
+        },
+        {
+          "position": 33,
+          "pn": "PD15"
+        },
+        {
+          "position": 34,
+          "pn": "PD14"
+        },
+        {
+          "position": 35,
+          "pn": "PD13"
+        },
+        {
+          "position": 36,
+          "pn": "PD12"
+        },
+        {
+          "position": 37,
+          "pn": "PD11"
+        },
+        {
+          "position": 38,
+          "pn": "PD10"
+        },
+        {
+          "position": 39,
+          "pn": "PD9"
+        },
+        {
+          "position": 40,
+          "pn": "PD8"
+        },
+        {
+          "position": 41,
+          "pn": "PB15"
+        },
+        {
+          "position": 42,
+          "pn": "PB14"
+        },
+        {
+          "position": 43,
+          "pn": "PB13"
+        },
+        {
+          "position": 44,
+          "pn": "PB12"
+        }
+      ]
+    },
+    {
+      "name": "P2",
+      "pins": [
+        {
+          "position": 1,
+          "pn": "GND"
+        },
+        {
+          "position": 2,
+          "pn": "3V3"
+        },
+        {
+          "position": 3,
+          "pn": "PE2"
+        },
+        {
+          "position": 4,
+          "pn": "PE3"
+        },
+        {
+          "position": 5,
+          "pn": "PE4"
+        },
+        {
+          "position": 6,
+          "pn": "PE5"
+        },
+        {
+          "position": 7,
+          "pn": "PE6"
+        },
+        {
+          "position": 8,
+          "pn": "VBAT_Pin"
+        },
+        {
+          "position": 9,
+          "pn": "PC13"
+        },
+        {
+          "position": 10,
+          "pn": "NRST"
+        },
+        {
+          "position": 11,
+          "pn": "PC0"
+        },
+        {
+          "position": 12,
+          "pn": "PC1"
+        },
+        {
+          "position": 13,
+          "pn": "PC2"
+        },
+        {
+          "position": 14,
+          "pn": "PC3"
+        },
+        {
+          "position": 15,
+          "pn": "GND"
+        },
+        {
+          "position": 16,
+          "pn": "VREF+"
+        },
+        {
+          "position": 17,
+          "pn": "PA0"
+        },
+        {
+          "position": 18,
+          "pn": "PA1"
+        },
+        {
+          "position": 19,
+          "pn": "PA2"
+        },
+        {
+          "position": 20,
+          "pn": "PA3"
+        },
+        {
+          "position": 21,
+          "pn": "PA4"
+        },
+        {
+          "position": 22,
+          "pn": "PA5"
+        },
+        {
+          "position": 23,
+          "pn": "PA6"
+        },
+        {
+          "position": 24,
+          "pn": "PA7"
+        },
+        {
+          "position": 25,
+          "pn": "PC4"
+        },
+        {
+          "position": 26,
+          "pn": "PC5"
+        },
+        {
+          "position": 27,
+          "pn": "PB0"
+        },
+        {
+          "position": 28,
+          "pn": "PB1"
+        },
+        {
+          "position": 29,
+          "pn": "PB2"
+        },
+        {
+          "position": 30,
+          "pn": "PE7"
+        },
+        {
+          "position": 31,
+          "pn": "PE8"
+        },
+        {
+          "position": 32,
+          "pn": "PE9"
+        },
+        {
+          "position": 33,
+          "pn": "PE10"
+        },
+        {
+          "position": 34,
+          "pn": "PE11"
+        },
+        {
+          "position": 35,
+          "pn": "PE12"
+        },
+        {
+          "position": 36,
+          "pn": "PE13"
+        },
+        {
+          "position": 37,
+          "pn": "PE14"
+        },
+        {
+          "position": 38,
+          "pn": "PE15"
+        },
+        {
+          "position": 39,
+          "pn": "PB10"
+        },
+        {
+          "position": 40,
+          "pn": "PB11"
+        },
+        {
+          "position": 41,
+          "pn": "3V3"
+        },
+        {
+          "position": 42,
+          "pn": "5V"
+        },
+        {
+          "position": 43,
+          "pn": "GND"
+        },
+        {
+          "position": 44,
+          "pn": "GND"
+        }
+      ]
+    }
+  ],
+  "physical": {
+    "outline_mm": {
+      "width": 40.64,
+      "height": 66.88
+    },
+    "source": "vendor_drawing",
+    "mounting_holes": [],
+    "pads": []
+  },
+  "notes": [
+    "Outline from the vendor board-shape drawing dimensions (40.64 x 66.88 mm, 3.1 mm mounting holes).",
+    "Pad coordinates and mounting hole positions are not extracted: the drawing does not state which header row carries odd versus even pins."
+  ]
+}

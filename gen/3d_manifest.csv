@@ -41,13 +41,13 @@ Black STM32F407VE,black-stm32f407ve,3,missing,
 Black STM32F407VG,black-stm32f407vg,3,missing,
 Black STM32F407ZE,black-stm32f407ze,3,missing,
 Black STM32F407ZG,black-stm32f407zg,3,missing,
-BlackPill F103C8 (128k),blackpill-f103c8-128k,1,available,YAAJ_BlackPill_PinHeaders_H_SWD.zip;YAAJ_BlackPill_PinHeaders_No_SWD.zip;YAAJ_BlackPill_PinHeaders_V_SWD.zip;YAAJ_BlackPill_PinSockets_H_SWD.zip;YAAJ_BlackPill_PinSockets_No_SWD.zip;YAAJ_BlackPill_PinSockets_V_SWD.zip
-BlackPill F103C8,blackpill-f103c8,1,available,YAAJ_BlackPill_PinHeaders_H_SWD.zip;YAAJ_BlackPill_PinHeaders_No_SWD.zip;YAAJ_BlackPill_PinHeaders_V_SWD.zip;YAAJ_BlackPill_PinSockets_H_SWD.zip;YAAJ_BlackPill_PinSockets_No_SWD.zip;YAAJ_BlackPill_PinSockets_V_SWD.zip
-BlackPill F303CC,blackpill-f303cc,1,available,YAAJ_BlackPill_PinHeaders_H_SWD.zip;YAAJ_BlackPill_PinHeaders_No_SWD.zip;YAAJ_BlackPill_PinHeaders_V_SWD.zip;YAAJ_BlackPill_PinSockets_H_SWD.zip;YAAJ_BlackPill_PinSockets_No_SWD.zip;YAAJ_BlackPill_PinSockets_V_SWD.zip
+BlackPill F103C8 (128k),blackpill-f103c8-128k,1,missing,
+BlackPill F103C8,blackpill-f103c8,1,missing,
+BlackPill F303CC,blackpill-f303cc,1,missing,
 Blue STM32F407VE Mini,blue-stm32f407ve-mini,3,missing,
-BluePill F103C6,bluepill-f103c6,1,available,YAAJ_BluePill_PinHeaders_H_SWD.zip;YAAJ_BluePill_PinHeaders_No_SWD.zip;YAAJ_BluePill_PinHeaders_V_SWD.zip;YAAJ_BluePill_PinSockets_H_SWD.zip;YAAJ_BluePill_PinSockets_No_SWD.zip;YAAJ_BluePill_PinSockets_V_SWD.zip
-BluePill F103C8 (128k),bluepill-f103c8-128k,1,available,YAAJ_BluePill_PinHeaders_H_SWD.zip;YAAJ_BluePill_PinHeaders_No_SWD.zip;YAAJ_BluePill_PinHeaders_V_SWD.zip;YAAJ_BluePill_PinSockets_H_SWD.zip;YAAJ_BluePill_PinSockets_No_SWD.zip;YAAJ_BluePill_PinSockets_V_SWD.zip
-BluePill F103C8,bluepill-f103c8,1,available,YAAJ_BluePill_PinHeaders_H_SWD.zip;YAAJ_BluePill_PinHeaders_No_SWD.zip;YAAJ_BluePill_PinHeaders_V_SWD.zip;YAAJ_BluePill_PinSockets_H_SWD.zip;YAAJ_BluePill_PinSockets_No_SWD.zip;YAAJ_BluePill_PinSockets_V_SWD.zip
+BluePill F103C6,bluepill-f103c6,1,missing,
+BluePill F103C8 (128k),bluepill-f103c8-128k,1,missing,
+BluePill F103C8,bluepill-f103c8,1,missing,
 Blues Cygnet,blues-cygnet,4,missing,
 Blues Swan R5,blues-swan-r5,4,missing,
 BluesWireless Swan R5,blueswireless-swan-r5,4,missing,
@@ -452,9 +452,9 @@ VCCGND F407ZGT6 Mini,vccgnd-f407zgt6-mini,4,missing,
 Waveshare Open103Z,waveshare-open103z,4,missing,
 WE Oceanus-I EV,we-oceanus-i-ev,4,missing,
 WE Oceanus-I Module,we-oceanus-i-module,4,missing,
-WeAct Studio BlackPill V2.0 (STM32F401CC),weact-studio-blackpill-v2-0-stm32f401cc,1,available,YAAJ_BlackPill_PinHeaders_H_SWD.zip;YAAJ_BlackPill_PinHeaders_No_SWD.zip;YAAJ_BlackPill_PinHeaders_V_SWD.zip;YAAJ_BlackPill_PinSockets_H_SWD.zip;YAAJ_BlackPill_PinSockets_No_SWD.zip;YAAJ_BlackPill_PinSockets_V_SWD.zip
-WeAct Studio BlackPill V2.0 (STM32F411CE),weact-studio-blackpill-v2-0-stm32f411ce,1,available,YAAJ_BlackPill_PinHeaders_H_SWD.zip;YAAJ_BlackPill_PinHeaders_No_SWD.zip;YAAJ_BlackPill_PinHeaders_V_SWD.zip;YAAJ_BlackPill_PinSockets_H_SWD.zip;YAAJ_BlackPill_PinSockets_No_SWD.zip;YAAJ_BlackPill_PinSockets_V_SWD.zip
-WeAct Studio BlackPill V3.0 (STM32F401CE),weact-studio-blackpill-v3-0-stm32f401ce,1,available,YAAJ_BlackPill_PinHeaders_H_SWD.zip;YAAJ_BlackPill_PinHeaders_No_SWD.zip;YAAJ_BlackPill_PinHeaders_V_SWD.zip;YAAJ_BlackPill_PinSockets_H_SWD.zip;YAAJ_BlackPill_PinSockets_No_SWD.zip;YAAJ_BlackPill_PinSockets_V_SWD.zip
+WeAct Studio BlackPill V2.0 (STM32F401CC),weact-studio-blackpill-v2-0-stm32f401cc,1,missing,
+WeAct Studio BlackPill V2.0 (STM32F411CE),weact-studio-blackpill-v2-0-stm32f411ce,1,missing,
+WeAct Studio BlackPill V3.0 (STM32F401CE),weact-studio-blackpill-v3-0-stm32f401ce,1,missing,
 WeAct Studio MiniSTM32H743VITX,weact-studio-ministm32h743vitx,1,missing,
 WeAct Studio MiniSTM32H750VBTX,weact-studio-ministm32h750vbtx,1,missing,
 WeAct Studio STM32G474 CoreBoard,weact-studio-stm32g474-coreboard,1,missing,
