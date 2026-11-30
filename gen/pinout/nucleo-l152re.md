@@ -8,15 +8,111 @@
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|
-|  | PA13 | TMS |  |  |  |
-|  | PA14 | TCK |  |  |  |
-|  | PA2 | USART_TX |  |  | COMP1:INP:14;LCD:SEG1:11;TIM2:CH3:1;TIM5:CH3:2;TIM9:CH1:3;USART2:TX:7 |
-|  | PA3 | USART_RX |  |  | COMP1:INP:14;LCD:SEG2:11;TIM2:CH4:1;TIM5:CH4:2;TIM9:CH2:3;USART2:RX:7 |
-|  | PA5 | LD2 [Green Led] |  |  | COMP1:INP:14;SPI1:SCK:5;TIM2:CH1:1 |
-|  | PB3 | SWO |  |  | COMP2:INM:14;LCD:SEG7:11;SPI1:SCK:5;SPI3:I2S_CK:6;SPI3:SCK:6;TIM2:CH2:1 |
-|  | PC13-WKUP2 | B1 [Blue PushButton] |  |  | RTC:OUT_ALARM:0;RTC:OUT_CALIB:0;RTC:TAMP1:0;RTC:TS:0 |
-|  | PC14-OSC32_IN |  |  |  | RCC:OSC32_IN:0 |
-|  | PC15-OSC32_OUT |  |  |  | RCC:OSC32_OUT:0 |
-|  | PH0-OSC_IN |  |  |  | RCC:OSC_IN:0 |
-|  | PH1-OSC_OUT |  |  |  | RCC:OSC_OUT:0 |
-|  | VP_SYS_VS_Systick |  |  |  |  |
+| 1 |  |  |  |  |  |
+| 2 | IOREF | IOREF |  |  |  |
+| 3 | RESET | RESET NRST |  |  |  |
+| 4 | +3.3V | +3.3V |  | yes |  |
+| 5 | +5V | +5V |  | yes |  |
+| 6 | GND | GND |  | yes |  |
+| 7 | GND | GND |  | yes |  |
+| 8 | VIN | VIN |  | yes |  |
+| 1 | A0 | A0 mcu:PA0 |  |  | COMP1:INP:14;RTC:TAMP2:0;TIM2:CH1:1;TIM5:CH1:2;USART2:CTS:7 |
+| 2 | A1 | A1 mcu:PA1 |  |  | COMP1:INP:14;LCD:SEG0:11;TIM2:CH2:1;TIM5:CH2:2;USART2:RTS:7 |
+| 3 | A2 | A2 mcu:PA4 |  |  | COMP1:INP:14;SPI1:NSS:5;SPI3:I2S_WS:6;SPI3:NSS:6;USART2:CK:7 |
+| 4 | A3 | A3 mcu:PB0 |  |  | COMP1:INP:14;LCD:SEG5:11;TIM3:CH3:2 |
+| 5 | A4 | A4 PC1 PB9 |  |  |  |
+| 6 | A5 | A5 PC0 PB8 |  |  |  |
+| 1 | D8 | D8 mcu:PA9 |  |  | LCD:COM1:11;USART1:TX:7 |
+| 2 | D9 | D9 mcu:PC7 |  |  | LCD:SEG25:11;SPI3:I2S_MCK:6;TIM3:CH2:2 |
+| 3 | D10 | D10 mcu:PB6 |  |  | COMP2:INP:14;I2C1:SCL:4;TIM4:CH1:2;USART1:TX:7 |
+| 4 | D11 | D11 mcu:PA7 |  |  | COMP1:INP:14;LCD:SEG4:11;SPI1:MOSI:5;TIM11:CH1:3;TIM3:CH2:2 |
+| 5 | D12 | D12 mcu:PA6 |  |  | COMP1:INP:14;LCD:SEG3:11;SPI1:MISO:5;TIM10:CH1:3;TIM3:CH1:2 |
+| 6 | D13 | D13 mcu:PA5 |  |  | COMP1:INP:14;SPI1:SCK:5;TIM2:CH1:1 |
+| 7 | GND | GND |  | yes |  |
+| 8 | AREF | AREF AVDD |  | yes |  |
+| 9 | D14 | D14 mcu:PB9 |  |  | I2C1:SDA:4;LCD:COM3:11;TIM11:CH1:3;TIM4:CH4:2 |
+| 10 | D15 | D15 mcu:PB8 |  |  | I2C1:SCL:4;LCD:SEG16:11;TIM10:CH1:3;TIM4:CH3:2 |
+| 1 | D0 | D0 mcu:PA3 |  |  | COMP1:INP:14;LCD:SEG2:11;TIM2:CH4:1;TIM5:CH4:2;TIM9:CH2:3;USART2:RX:7 |
+| 2 | D1 | D1 mcu:PA2 |  |  | COMP1:INP:14;LCD:SEG1:11;TIM2:CH3:1;TIM5:CH3:2;TIM9:CH1:3;USART2:TX:7 |
+| 3 | D2 | D2 mcu:PA10 |  |  | LCD:COM2:11;USART1:RX:7 |
+| 4 | D3 | D3 mcu:PB3 |  |  | COMP2:INM:14;LCD:SEG7:11;SPI1:SCK:5;SPI3:I2S_CK:6;SPI3:SCK:6;TIM2:CH2:1 |
+| 5 | D4 | D4 mcu:PB5 |  |  | COMP2:INP:14;I2C1:SMBA:4;LCD:SEG9:11;SPI1:MOSI:5;SPI3:I2S_SD:6;SPI3:MOSI:6;TIM3:CH2:2 |
+| 6 | D5 | D5 mcu:PB4 |  |  | COMP2:INP:14;LCD:SEG8:11;SPI1:MISO:5;SPI3:MISO:6;TIM3:CH1:2 |
+| 7 | D6 | D6 mcu:PB10 |  |  | I2C2:SCL:4;LCD:SEG10:11;TIM2:CH3:1;USART3:TX:7 |
+| 8 | D7 | D7 mcu:PA8 |  |  | LCD:COM0:11;RCC:MCO:0;USART1:CK:7 |
+| 1 | PC10 | PC10 |  |  | LCD:COM4:11;LCD:SEG28:11;LCD:SEG40:11;SPI3:I2S_CK:6;SPI3:SCK:6;UART4:TX:8;USART3:TX:7 |
+| 2 | PC11 | PC11 |  |  | LCD:COM5:11;LCD:SEG29:11;LCD:SEG41:11;SPI3:MISO:6;UART4:RX:8;USART3:RX:7 |
+| 3 | PC12 | PC12 |  |  | LCD:COM6:11;LCD:SEG30:11;LCD:SEG42:11;SPI3:I2S_SD:6;SPI3:MOSI:6;UART5:TX:8;USART3:CK:7 |
+| 4 | PD2 | PD2 |  |  | LCD:COM7:11;LCD:SEG31:11;LCD:SEG43:11;TIM3:ETR:2;UART5:RX:8 |
+| 5 | VDD | VDD |  | yes |  |
+| 6 | E5V | E5V |  | yes |  |
+| 7 | BOOT0 | BOOT0 |  |  |  |
+| 8 | GND | GND |  | yes |  |
+| 9 |  |  |  |  |  |
+| 10 |  |  |  |  |  |
+| 11 |  |  |  |  |  |
+| 12 | IOREF | IOREF |  |  |  |
+| 13 | PA13 | PA13 |  |  |  |
+| 14 | RESET | RESET |  |  |  |
+| 15 | PA14 | PA14 |  |  |  |
+| 16 | +3.3V | +3.3V |  | yes |  |
+| 17 | PA15 | PA15 |  |  | LCD:SEG17:11;SPI1:NSS:5;SPI3:I2S_WS:6;SPI3:NSS:6;TIM2:CH1:1 |
+| 18 | +5V | +5V |  | yes |  |
+| 19 | GND | GND |  | yes |  |
+| 20 | GND | GND |  | yes |  |
+| 21 | PB7 | PB7 |  |  | COMP2:INP:14;I2C1:SDA:4;TIM4:CH2:2;USART1:RX:7 |
+| 22 | GND | GND |  | yes |  |
+| 23 | PC13 | PC13 |  |  | RTC:OUT_ALARM:0;RTC:OUT_CALIB:0;RTC:TAMP1:0;RTC:TS:0 |
+| 24 | VIN | VIN |  | yes |  |
+| 25 | PC14 | PC14 |  |  | RCC:OSC32_IN:0 |
+| 26 |  |  |  |  |  |
+| 27 | PC15 | PC15 |  |  | RCC:OSC32_OUT:0 |
+| 28 | PA0 | PA0 |  |  | COMP1:INP:14;RTC:TAMP2:0;TIM2:CH1:1;TIM5:CH1:2;USART2:CTS:7 |
+| 29 | PH0 | PH0 |  |  | RCC:OSC_IN:0 |
+| 30 | PA1 | PA1 |  |  | COMP1:INP:14;LCD:SEG0:11;TIM2:CH2:1;TIM5:CH2:2;USART2:RTS:7 |
+| 31 | PH1 | PH1 |  |  | RCC:OSC_OUT:0 |
+| 32 | PA4 | PA4 |  |  | COMP1:INP:14;SPI1:NSS:5;SPI3:I2S_WS:6;SPI3:NSS:6;USART2:CK:7 |
+| 33 | VLCD | VLCD |  | yes |  |
+| 34 | PB0 | PB0 |  |  | COMP1:INP:14;LCD:SEG5:11;TIM3:CH3:2 |
+| 35 | PC2 | PC2 |  |  | COMP1:INP:14;LCD:SEG20:11 |
+| 36 | PC1 or PB9 | PC1 or PB9 PC1 PB9 |  |  |  |
+| 37 | PC3 | PC3 |  |  | COMP1:INP:14;LCD:SEG21:11 |
+| 38 | PC0 or PB8 | PC0 or PB8 PC0 PB8 |  |  |  |
+| 1 | PC9 | PC9 |  |  | LCD:SEG27:11;TIM3:CH4:2 |
+| 2 | PC8 | PC8 |  |  | LCD:SEG26:11;TIM3:CH3:2 |
+| 3 | PB8 | PB8 |  |  | I2C1:SCL:4;LCD:SEG16:11;TIM10:CH1:3;TIM4:CH3:2 |
+| 4 | PC6 | PC6 |  |  | LCD:SEG24:11;SPI2:I2S_MCK:5;TIM3:CH1:2 |
+| 5 | PB9 | PB9 |  |  | I2C1:SDA:4;LCD:COM3:11;TIM11:CH1:3;TIM4:CH4:2 |
+| 6 | PC5 | PC5 |  |  | COMP1:INP:14;LCD:SEG23:11 |
+| 7 | AVDD | AVDD |  | yes |  |
+| 8 | U5V | U5V |  | yes |  |
+| 9 |  |  |  |  |  |
+| 10 |  |  |  |  |  |
+| 11 | PA5 | PA5 |  |  | COMP1:INP:14;SPI1:SCK:5;TIM2:CH1:1 |
+| 12 | PA12 | PA12 |  |  | SPI1:MOSI:5;USART1:RTS:7 |
+| 13 | PA6 | PA6 |  |  | COMP1:INP:14;LCD:SEG3:11;SPI1:MISO:5;TIM10:CH1:3;TIM3:CH1:2 |
+| 14 | PA11 | PA11 |  |  | SPI1:MISO:5;USART1:CTS:7 |
+| 15 | PA7 | PA7 |  |  | COMP1:INP:14;LCD:SEG4:11;SPI1:MOSI:5;TIM11:CH1:3;TIM3:CH2:2 |
+| 16 | PB12 | PB12 |  |  | COMP1:INP:14;I2C2:SMBA:4;LCD:SEG12:11;SPI2:I2S_WS:5;SPI2:NSS:5;TIM10:CH1:3;USART3:CK:7 |
+| 17 | PB6 | PB6 |  |  | COMP2:INP:14;I2C1:SCL:4;TIM4:CH1:2;USART1:TX:7 |
+| 18 | PB11 | PB11 |  |  | I2C2:SDA:4;LCD:SEG11:11;TIM2:CH4:1;USART3:RX:7 |
+| 19 | PC7 | PC7 |  |  | LCD:SEG25:11;SPI3:I2S_MCK:6;TIM3:CH2:2 |
+| 20 | GND | GND |  | yes |  |
+| 21 | PA9 | PA9 |  |  | LCD:COM1:11;USART1:TX:7 |
+| 22 | PB2 | PB2 |  |  |  |
+| 23 | PA8 | PA8 |  |  | LCD:COM0:11;RCC:MCO:0;USART1:CK:7 |
+| 24 | PB1 | PB1 |  |  | COMP1:INP:14;LCD:SEG6:11;TIM3:CH4:2 |
+| 25 | PB10 | PB10 |  |  | I2C2:SCL:4;LCD:SEG10:11;TIM2:CH3:1;USART3:TX:7 |
+| 26 | PB15 | PB15 |  |  | COMP1:INP:14;LCD:SEG15:11;RTC:REFIN:0;SPI2:I2S_SD:5;SPI2:MOSI:5;TIM11:CH1:3 |
+| 27 | PB4 | PB4 |  |  | COMP2:INP:14;LCD:SEG8:11;SPI1:MISO:5;SPI3:MISO:6;TIM3:CH1:2 |
+| 28 | PB14 | PB14 |  |  | COMP1:INP:14;LCD:SEG14:11;SPI2:MISO:5;TIM9:CH2:3;USART3:RTS:7 |
+| 29 | PB5 | PB5 |  |  | COMP2:INP:14;I2C1:SMBA:4;LCD:SEG9:11;SPI1:MOSI:5;SPI3:I2S_SD:6;SPI3:MOSI:6;TIM3:CH2:2 |
+| 30 | PB13 | PB13 |  |  | COMP1:INP:14;LCD:SEG13:11;SPI2:I2S_CK:5;SPI2:SCK:5;TIM9:CH1:3;USART3:CTS:7 |
+| 31 | PB3 | PB3 |  |  | COMP2:INM:14;LCD:SEG7:11;SPI1:SCK:5;SPI3:I2S_CK:6;SPI3:SCK:6;TIM2:CH2:1 |
+| 32 | AGND | AGND |  | yes |  |
+| 33 | PA10 | PA10 |  |  | LCD:COM2:11;USART1:RX:7 |
+| 34 | PC4 | PC4 |  |  | COMP1:INP:14;LCD:SEG22:11 |
+| 35 | PA2 | PA2 |  |  | COMP1:INP:14;LCD:SEG1:11;TIM2:CH3:1;TIM5:CH3:2;TIM9:CH1:3;USART2:TX:7 |
+| 36 |  |  |  |  |  |
+| 37 | PA3 | PA3 |  |  | COMP1:INP:14;LCD:SEG2:11;TIM2:CH4:1;TIM5:CH4:2;TIM9:CH2:3;USART2:RX:7 |
+| 38 |  |  |  |  |  |

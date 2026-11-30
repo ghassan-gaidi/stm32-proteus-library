@@ -39,7 +39,7 @@ KICAD_SRC = "Kicad-STM32"
 POWER_NAMES = {
     "VCC", "VDD", "VDDA", "VSS", "VSSA", "GND", "3V3", "3.3V", "5V", "5", "VBAT",
     "VIN", "VBUS", "+5V", "+3V3", "AGND", "PGND", "VREF", "VREF+", "VREF-",
-    "VB", "VBAT_PIN", "+3.3V", "GNDA", "VDDA",
+    "VB", "VBAT_PIN", "+3.3V", "GNDA", "VDDA", "AVDD", "AGND", "E5V", "U5V", "VLCD", "AREF",
 }
 
 BATCH1_KEYWORDS = ("blackpill", "bluepill", "maple", "olimex", "weact")
@@ -261,11 +261,13 @@ def build_headers_from_curated(curated, arduino_pins, af_map):
         for entry in header["pins"]:
             pn = entry["pn"]
             names = [pn] if pn else []
-            mcu_pin = None
-            if pn:
+            names += [alt for alt in entry.get("names", []) if alt not in names]
+            mcu_pin = entry.get("mcu_pin")
+            if pn and not mcu_pin:
                 match = re.match(r"^(P[A-K]\d+)(?:_|$)", pn)
                 if match:
                     mcu_pin = match.group(1)
+            if pn:
                 for token in re.split(r"[/_\s]+", pn):
                     if token in arduino_by_name:
                         mcu_pin = arduino_by_name[token]
@@ -490,6 +492,15 @@ def main():
                 )
 
         add_unique(boards, doc)
+
+    # ---- curated vendor data for boards outside the third-party loop ------
+    for slug, curated in curated_docs.items():
+        doc = boards.get(slug)
+        if not doc or doc["headers"] or doc["identity"]["kind"] == "third_party":
+            continue
+        mcu_doc = mcus.get(doc["mcu"]["part_number"])
+        af, _chip = af_for_board(mcu_doc, embassy) if mcu_doc else ({}, None)
+        apply_curated(doc, curated, {}, af)
 
     # ---- conflict: embassy memory vs ST ----------------------------------
     for doc in boards.values():

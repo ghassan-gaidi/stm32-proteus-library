@@ -64,6 +64,33 @@
       ]
     },
     {
+      "name": "UM1724 STM32 Nucleo-64 boards (MB1136)",
+      "url": "https://www.st.com/resource/en/user_manual/DM00105823-.pdf",
+      "commit": "Rev 17 (30-Sep-2025)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-f030r8",
+        "nucleo-f070rb",
+        "nucleo-f072rb",
+        "nucleo-f091rc",
+        "nucleo-f103rb",
+        "nucleo-f302r8",
+        "nucleo-f303re",
+        "nucleo-f334r8",
+        "nucleo-f401re",
+        "nucleo-f410rb",
+        "nucleo-f411re",
+        "nucleo-f446re",
+        "nucleo-l010rb",
+        "nucleo-l053r8",
+        "nucleo-l073rz",
+        "nucleo-l152re",
+        "nucleo-l452re",
+        "nucleo-l476rg"
+      ]
+    },
+    {
       "name": "OLIMEX/OLIMEXINO-STM32F3",
       "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
       "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",
