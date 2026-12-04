@@ -107,6 +107,22 @@
       ]
     },
     {
+      "name": "barafael/nucleo32-kicad (nucleo32.kicad_mod)",
+      "url": "https://github.com/barafael/nucleo32-kicad",
+      "commit": "fed25b9589499a9a39dc4a1e9e471312ca169b05",
+      "license": "MIT (repository LICENSE)",
+      "used_for": "vendor board geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-f031k6",
+        "nucleo-f042k6",
+        "nucleo-f303k8",
+        "nucleo-l011k4",
+        "nucleo-l031k6",
+        "nucleo-l412kb",
+        "nucleo-l432kc"
+      ]
+    },
+    {
       "name": "UM1974 STM32 Nucleo-144 boards (MB1137)",
       "url": "https://www.st.com/resource/en/user_manual/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf",
       "commit": "Rev 11 (07-Aug-2025)",

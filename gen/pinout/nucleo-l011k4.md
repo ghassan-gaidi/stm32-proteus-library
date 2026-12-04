@@ -4,7 +4,7 @@
 - Kind: nucleo (batch 2)
 - MCU: STM32L011K(3-4)Tx (LQFP32)
 - Flash/RAM: 8192 B / 2048 B
-- Physical: unknown
+- Physical: kicad_footprint
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|

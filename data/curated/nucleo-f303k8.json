@@ -171,11 +171,236 @@
       ]
     }
   ],
-  "physical": null,
+  "physical_source": {
+    "name": "barafael/nucleo32-kicad (nucleo32.kicad_mod)",
+    "url": "https://github.com/barafael/nucleo32-kicad",
+    "commit": "fed25b9589499a9a39dc4a1e9e471312ca169b05",
+    "license": "MIT (repository LICENSE)",
+    "files": [
+      "nucleo32.kicad_mod"
+    ]
+  },
+  "physical": {
+    "outline_mm": null,
+    "source": "kicad_footprint",
+    "mounting_holes": [],
+    "pads": [
+      {
+        "number": "CN3-1",
+        "x": 0.0,
+        "y": 0.0,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-2",
+        "x": 0.0,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-3",
+        "x": 0.0,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-4",
+        "x": 0.0,
+        "y": 7.62,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-5",
+        "x": 0.0,
+        "y": 10.16,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-6",
+        "x": 0.0,
+        "y": 12.7,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-7",
+        "x": 0.0,
+        "y": 15.24,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-8",
+        "x": 0.0,
+        "y": 17.78,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-9",
+        "x": 0.0,
+        "y": 20.32,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-10",
+        "x": 0.0,
+        "y": 22.86,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-11",
+        "x": 0.0,
+        "y": 25.4,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-12",
+        "x": 0.0,
+        "y": 27.94,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-13",
+        "x": 0.0,
+        "y": 30.48,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-14",
+        "x": 0.0,
+        "y": 33.02,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN3-15",
+        "x": 0.0,
+        "y": 35.56,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-1",
+        "x": 15.24,
+        "y": 0.0,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-2",
+        "x": 15.24,
+        "y": 2.54,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-3",
+        "x": 15.24,
+        "y": 5.08,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-4",
+        "x": 15.24,
+        "y": 7.62,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-5",
+        "x": 15.24,
+        "y": 10.16,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-6",
+        "x": 15.24,
+        "y": 12.7,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-7",
+        "x": 15.24,
+        "y": 15.24,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-8",
+        "x": 15.24,
+        "y": 17.78,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-9",
+        "x": 15.24,
+        "y": 20.32,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-10",
+        "x": 15.24,
+        "y": 22.86,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-11",
+        "x": 15.24,
+        "y": 25.4,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-12",
+        "x": 15.24,
+        "y": 27.94,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-13",
+        "x": 15.24,
+        "y": 30.48,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-14",
+        "x": 15.24,
+        "y": 33.02,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN4-15",
+        "x": 15.24,
+        "y": 35.56,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      }
+    ]
+  },
   "notes": [
     "UM1956 Rev 6: ARDUINO Nano connectors Table 12. CN3 and CN4 are 1x15 headers; position is the connector pin number.",
     "D7 and D8 are shared with the oscillator pins. A4/A5 and D4/D5 depend on solder bridges SB16 and SB18 (I2C on A4/A5 disables D4/D5).",
     "An ST community thread reports that the UM1956 D7/D8 to port-pin mapping differs from the electrical schematic. The manual's mapping is recorded here and was not checked against the schematic.",
-    "No pad coordinates or outline: the mechanical drawing (Figure 5) is an image in the manual."
+    "Pad coordinates come from a community KiCad footprint (CN3 left, CN4 right, 15.24 mm apart, origin CN3 pin 1); left and right orientation of the two headers was not checked against the board. There is no outline: the manual's mechanical drawing (Figure 5) is an image, so the board stays missing_physical."
   ]
 }

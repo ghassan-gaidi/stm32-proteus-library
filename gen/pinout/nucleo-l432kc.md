@@ -4,7 +4,7 @@
 - Kind: nucleo (batch 2)
 - MCU: STM32L432K(B-C)Ux (UFQFPN32)
 - Flash/RAM: 131072 B / 65536 B
-- Physical: unknown
+- Physical: kicad_footprint
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|

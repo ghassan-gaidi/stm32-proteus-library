@@ -4,13 +4,44 @@
 Source: https://www.st.com/resource/en/user_manual/dm00231744-stm32-nucleo32-boards-mb1180-stmicroelectronics.pdf
 (26 Mar 2025), Tables 9 to 16 (CN3 and CN4). The tables are identical across boards except D7/D8,
 which sit on PF0/PF1 on the F boards and PC14/PC15 on the L boards. The mechanical drawing
-(Figure 5) is an image, so physical stays null.
+(Figure 5) is an image, so there is no outline.
+
+Pad positions come from the MIT-licensed community footprint barafael/nucleo32-kicad; pass the checkout:
+  write_nucleo32_mb1180.py /path/to/nucleo32-kicad
+Pads 3.n and 4.n map to CN3 pin n and CN4 pin n. Origin is CN3 pin 1, y down.
 """
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import write_curated  # noqa: E402
+from common import head_commit, write_curated  # noqa: E402
+from sexp import find, parse  # noqa: E402
+
+REPO = Path(sys.argv[1])
+PHYSICAL_SOURCE = {
+    "name": "barafael/nucleo32-kicad (nucleo32.kicad_mod)",
+    "url": "https://github.com/barafael/nucleo32-kicad",
+    "commit": head_commit(REPO),
+    "license": "MIT (repository LICENSE)",
+    "files": ["nucleo32.kicad_mod"],
+}
+
+
+def footprint_physical():
+    mod = parse((REPO / "nucleo32.kicad_mod").read_text(encoding="utf-8"))
+    raw = []
+    for pad in find(mod, "pad"):
+        at = find(pad, "at")[0]
+        drill = find(pad, "drill")
+        raw.append((pad[1], float(at[1]), float(at[2]), float(drill[0][1])))
+    x0 = min(p[1] for p in raw)
+    y0 = min(p[2] for p in raw)
+    pads = []
+    for number, x, y, d in raw:
+        conn, pin = number.split(".")
+        pads.append({"number": f"CN{conn}-{pin}", "x": round(x - x0, 3), "y": round(y - y0, 3), "pitch_mm": 2.54, "drill_mm": d})
+    pads.sort(key=lambda q: (int(q["number"][2]), int(q["number"].split("-")[1])))
+    return {"outline_mm": None, "source": "kicad_footprint", "mounting_holes": [], "pads": pads}
 
 SOURCE = {
     "name": "UM1956 STM32 Nucleo-32 boards (MB1180)",
@@ -59,11 +90,12 @@ for slug, (d7, d8, table) in BOARDS.items():
         "source": SOURCE,
         "method": "manual transcription of the UM1956 CN3 and CN4 tables",
         "headers": headers(d7, d8),
-        "physical": None,
+        "physical_source": PHYSICAL_SOURCE,
+        "physical": footprint_physical(),
         "notes": [
             f"UM1956 Rev 6: ARDUINO Nano connectors {table}. CN3 and CN4 are 1x15 headers; position is the connector pin number.",
             "D7 and D8 are shared with the oscillator pins. A4/A5 and D4/D5 depend on solder bridges SB16 and SB18 (I2C on A4/A5 disables D4/D5).",
             "An ST community thread reports that the UM1956 D7/D8 to port-pin mapping differs from the electrical schematic. The manual's mapping is recorded here and was not checked against the schematic.",
-            "No pad coordinates or outline: the mechanical drawing (Figure 5) is an image in the manual.",
+            "Pad coordinates come from a community KiCad footprint (CN3 left, CN4 right, 15.24 mm apart, origin CN3 pin 1); left and right orientation of the two headers was not checked against the board. There is no outline: the manual's mechanical drawing (Figure 5) is an image, so the board stays missing_physical.",
         ],
     })

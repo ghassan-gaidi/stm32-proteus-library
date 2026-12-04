@@ -36,6 +36,7 @@ vendor checkouts are not fetched by `scripts/fetch.sh`.
 | UM1974 STM32 Nucleo-144 boards (MB1137), https://www.st.com/resource/en/user_manual/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf | Rev 11 (07-Aug-2025) | (c) STMicroelectronics, no license stated | 12 Nucleo-144 boards: F207ZG, F303ZE, F412ZG, F413ZH, F429ZI, F439ZI, F446ZE, F722ZE, F746ZG, F756ZG, F767ZI, H743ZI (Zio and morpho pin tables, no geometry) |
 | UM1956 STM32 Nucleo-32 boards (MB1180), https://www.st.com/resource/en/user_manual/dm00231744-stm32-nucleo32-boards-mb1180-stmicroelectronics.pdf | Rev 6 (26-Mar-2025) | (c) STMicroelectronics, no license stated | 7 Nucleo-32 boards: F031K6, F042K6, F303K8, L011K4, L031K6, L412KB, L432KC (Arduino Nano pin tables, no geometry) |
 | KiCad footprint ST_Morpho_and_Zio_Connectors_144_STLink, https://github.com/TehDmitry/kicad-footprints/blob/master/Module.pretty/ST_Morpho_and_Zio_Connectors_144_STLink.kicad_mod (KiCad MR 2045) | d4a72570347ea54c3bc9183e054dc2a2d65675f7 | CC-BY-SA-4.0 with the KiCad libraries exception | pad coordinates, mounting holes and outline for the 12 MB1137 Nucleo-144 boards |
+| barafael/nucleo32-kicad (nucleo32.kicad_mod), https://github.com/barafael/nucleo32-kicad | fed25b9589499a9a39dc4a1e9e471312ca169b05 | MIT | pad coordinates only (no outline) for the 7 MB1180 Nucleo-32 boards |
 
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus
