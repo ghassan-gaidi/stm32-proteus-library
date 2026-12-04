@@ -19,7 +19,7 @@ Research clones live outside the repository (default
 ## Vendor sources (curated tier)
 
 Header pin tables and geometry for some Batch 1 third-party cards and for the
-MB1136 Nucleo-64 and MB1137 Nucleo-144 boards come from the vendor's own hardware repository or user manual. They are extracted manually with
+MB1136 Nucleo-64, MB1137 Nucleo-144 and MB1180 Nucleo-32 boards come from the vendor's own hardware repository or user manual. They are extracted manually with
 `scripts/vendor/` (poppler's `pdftotext` is needed for the WeAct scripts) into
 `data/curated/<slug>.json`, which is committed and is the only input
 `scripts/merge.py` reads for this tier. KiCad-derived geometry takes precedence;
@@ -34,6 +34,7 @@ vendor checkouts are not fetched by `scripts/fetch.sh`.
 | WeActStudio/WeActStudio.STM32G474CoreBoard | fb6a85770c56dba0c774d5fa59a7978a2dc8474c | none stated | weact-studio-stm32g474-coreboard (pin names and outline) |
 | UM1724 STM32 Nucleo-64 boards (MB1136), https://www.st.com/resource/en/user_manual/DM00105823-.pdf | Rev 17 (30-Sep-2025) | (c) STMicroelectronics, no license stated | 18 Nucleo-64 boards: F030R8, F070RB, F072RB, F091RC, F103RB, F302R8, F303RE, F334R8, F401RE, F410RB, F411RE, F446RE, L010RB, L053R8, L073RZ, L152RE, L452RE, L476RG (Arduino and morpho pin tables, no geometry) |
 | UM1974 STM32 Nucleo-144 boards (MB1137), https://www.st.com/resource/en/user_manual/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf | Rev 11 (07-Aug-2025) | (c) STMicroelectronics, no license stated | 12 Nucleo-144 boards: F207ZG, F303ZE, F412ZG, F413ZH, F429ZI, F439ZI, F446ZE, F722ZE, F746ZG, F756ZG, F767ZI, H743ZI (Zio and morpho pin tables, no geometry) |
+| UM1956 STM32 Nucleo-32 boards (MB1180), https://www.st.com/resource/en/user_manual/dm00231744-stm32-nucleo32-boards-mb1180-stmicroelectronics.pdf | Rev 6 (26-Mar-2025) | (c) STMicroelectronics, no license stated | 7 Nucleo-32 boards: F031K6, F042K6, F303K8, L011K4, L031K6, L412KB, L432KC (Arduino Nano pin tables, no geometry) |
 
 Updating a source: bump the commit in `sources.json` (and this table), run
 `bash scripts/rebuild.sh`, and review `data/canonical/conflicts.csv` plus

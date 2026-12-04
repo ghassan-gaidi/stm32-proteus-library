@@ -8,12 +8,33 @@
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|
-|  | PA0-CK_IN |  |  |  | COMP1:OUT:12;TIM2:CH1:1;TIM2:ETR:14;USART2:CTS:7 |
-|  | PA13 (JTMS/SWDIO) |  |  |  |  |
-|  | PA14 (JTCK/SWCLK) |  |  |  |  |
-|  | PA15 (JTDI) |  |  |  |  |
-|  | PA2 | VCP_TX |  |  | LPUART1:TX:8;QUADSPI:BK1_NCS:10;TIM15:CH1:14;TIM2:CH3:1;USART2:TX:7 |
-|  | PB3 (JTDO/TRACESWO) |  |  |  |  |
-|  | PC14-OSC32_IN (PC14) |  |  |  |  |
-|  | PC15-OSC32_OUT (PC15) |  |  |  |  |
-|  | VP_SYS_VS_Systick |  |  |  |  |
+| 1 | D1 | D1 mcu:PA9 |  |  | I2C1:SCL:4;TIM1:CH2:1;TIM15:BKIN:14;USART1:TX:7 |
+| 2 | D0 | D0 mcu:PA10 |  |  | CRS:SYNC:10;I2C1:SDA:4;TIM1:CH3:1;USART1:RX:7 |
+| 3 | RESET | RESET NRST |  |  |  |
+| 4 | GND | GND |  | yes |  |
+| 5 | D2 | D2 mcu:PA12 |  |  | SPI1:MOSI:5;TIM1:ETR:1;USART1:DE:7;USART1:RTS:7;USB:DP:10 |
+| 6 | D3 | D3 mcu:PB0 |  |  | COMP1:OUT:12;QUADSPI:BK1_IO1:10;SPI1:NSS:5;TIM1:CH2N:1 |
+| 7 | D4 | D4 mcu:PB7 |  |  | I2C1:SDA:4;LPTIM1:IN2:1;TSC:G2_IO4:9;USART1:RX:7 |
+| 8 | D5 | D5 mcu:PB6 |  |  | I2C1:SCL:4;LPTIM1:ETR:1;TIM16:CH1N:14;TSC:G2_IO3:9;USART1:TX:7 |
+| 9 | D6 | D6 mcu:PB1 |  |  | LPTIM2:IN1:14;LPUART1:DE:8;LPUART1:RTS:8;QUADSPI:BK1_IO0:10;TIM1:CH3N:1 |
+| 10 | D7 | D7 mcu:PC14 |  |  |  |
+| 11 | D8 | D8 mcu:PC15 |  |  |  |
+| 12 | D9 | D9 mcu:PA8 |  |  | LPTIM2:OUT:14;RCC:MCO:0;TIM1:CH1:1;USART1:CK:7 |
+| 13 | D10 | D10 mcu:PA11 |  |  | COMP1:OUT:6;SPI1:MISO:5;TIM1:BKIN2:2;TIM1:BKIN2_COMP1:12;TIM1:CH4:1;USART1:CTS:7;USB:DM:10 |
+| 14 | D11 | D11 mcu:PB5 |  |  | I2C1:SMBA:4;LPTIM1:IN1:1;SPI1:MOSI:5;TIM16:BKIN:14;TSC:G2_IO2:9;USART1:CK:7 |
+| 15 | D12 | D12 mcu:PB4 |  |  | I2C3:SDA:4;SPI1:MISO:5;TSC:G2_IO1:9;USART1:CTS:7 |
+| 1 | VIN | VIN |  | yes |  |
+| 2 | GND | GND |  | yes |  |
+| 3 | RESET | RESET NRST |  |  |  |
+| 4 | +5V | +5V |  | yes |  |
+| 5 | A7 | A7 mcu:PA2 |  |  | LPUART1:TX:8;QUADSPI:BK1_NCS:10;TIM15:CH1:14;TIM2:CH3:1;USART2:TX:7 |
+| 6 | A6 | A6 mcu:PA7 |  |  | I2C3:SCL:4;QUADSPI:BK1_IO2:10;SPI1:MOSI:5;TIM1:CH1N:1 |
+| 7 | A5 | A5 mcu:PA6 |  |  | COMP1:OUT:6;LPUART1:CTS:8;QUADSPI:BK1_IO3:10;SPI1:MISO:5;TIM1:BKIN:1;TIM16:CH1:14 |
+| 8 | A4 | A4 mcu:PA5 |  |  | LPTIM2:ETR:14;SPI1:SCK:5;TIM2:CH1:1;TIM2:ETR:2 |
+| 9 | A3 | A3 mcu:PA4 |  |  | LPTIM2:OUT:14;SPI1:NSS:5;USART2:CK:7 |
+| 10 | A2 | A2 mcu:PA3 |  |  | LPUART1:RX:8;QUADSPI:CLK:10;TIM15:CH2:14;TIM2:CH4:1;USART2:RX:7 |
+| 11 | A1 | A1 mcu:PA1 |  |  | I2C1:SMBA:4;SPI1:SCK:5;TIM15:CH1N:14;TIM2:CH2:1;USART2:DE:7;USART2:RTS:7 |
+| 12 | A0 | A0 mcu:PA0 |  |  | COMP1:OUT:12;TIM2:CH1:1;TIM2:ETR:14;USART2:CTS:7 |
+| 13 | AREF | AREF AVDD |  | yes |  |
+| 14 | +3V3 | +3V3 |  | yes |  |
+| 15 | D13 | D13 mcu:PB3 |  |  | SPI1:SCK:5;TIM2:CH2:1;USART1:DE:7;USART1:RTS:7 |

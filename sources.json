@@ -91,6 +91,22 @@
       ]
     },
     {
+      "name": "UM1956 STM32 Nucleo-32 boards (MB1180)",
+      "url": "https://www.st.com/resource/en/user_manual/dm00231744-stm32-nucleo32-boards-mb1180-stmicroelectronics.pdf",
+      "commit": "Rev 6 (26-Mar-2025)",
+      "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
+      "used_for": "vendor header pin tables and geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-f031k6",
+        "nucleo-f042k6",
+        "nucleo-f303k8",
+        "nucleo-l011k4",
+        "nucleo-l031k6",
+        "nucleo-l412kb",
+        "nucleo-l432kc"
+      ]
+    },
+    {
       "name": "UM1974 STM32 Nucleo-144 boards (MB1137)",
       "url": "https://www.st.com/resource/en/user_manual/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf",
       "commit": "Rev 11 (07-Aug-2025)",
