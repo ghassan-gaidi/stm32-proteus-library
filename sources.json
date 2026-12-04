@@ -128,6 +128,27 @@
       ]
     },
     {
+      "name": "KiCad footprint ST_Morpho_and_Zio_Connectors_144_STLink (TehDmitry/kicad-footprints, KiCad MR 2045)",
+      "url": "https://github.com/TehDmitry/kicad-footprints/blob/master/Module.pretty/ST_Morpho_and_Zio_Connectors_144_STLink.kicad_mod",
+      "commit": "d4a72570347ea54c3bc9183e054dc2a2d65675f7",
+      "license": "CC-BY-SA-4.0 with the KiCad libraries exception (fork LICENSE.md)",
+      "used_for": "vendor board geometry via scripts/vendor (curated)",
+      "boards": [
+        "nucleo-f207zg",
+        "nucleo-f303ze",
+        "nucleo-f412zg",
+        "nucleo-f413zh",
+        "nucleo-f429zi",
+        "nucleo-f439zi",
+        "nucleo-f446ze",
+        "nucleo-f722ze",
+        "nucleo-f746zg",
+        "nucleo-f756zg",
+        "nucleo-f767zi",
+        "nucleo-h743zi"
+      ]
+    },
+    {
       "name": "OLIMEX/OLIMEXINO-STM32F3",
       "url": "https://github.com/OLIMEX/OLIMEXINO-STM32F3",
       "commit": "0284b217ba395e54405febc39ebc37b7aefb7881",

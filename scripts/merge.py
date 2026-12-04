@@ -289,6 +289,25 @@ def build_headers_from_curated(curated, arduino_pins, af_map):
     return headers
 
 
+def reset_curated(doc, curated):
+    """Undo an earlier curated application so changed curated files are applied again.
+
+    merge.py seeds each board from the existing canonical file, so data that came from a
+    curated source in an earlier run must be cleared before the current curated file is applied.
+    """
+    names = {curated["source"]["name"]}
+    if "physical_source" in curated:
+        names.add(curated["physical_source"]["name"])
+    if doc["provenance"]["headers"]["source"] == curated["source"]["name"]:
+        doc["headers"] = []
+        doc["provenance"]["headers"] = {"source": None, "commit": None, "license": None}
+        doc["licenses"]["data"] = [entry for entry in doc["licenses"]["data"] if curated["source"]["name"] not in entry]
+    if doc["provenance"]["physical"]["source"] in names:
+        doc["physical"] = empty_physical()
+        doc["provenance"]["physical"] = {"source": None, "commit": None, "license": None}
+        doc["licenses"]["physical"] = None
+
+
 def apply_curated(doc, curated, arduino_pins, af_map):
     src = curated["source"]
     stamp = {"source": src["name"], "commit": src["commit"], "license": src["license"]}
@@ -304,8 +323,9 @@ def apply_curated(doc, curated, arduino_pins, af_map):
             "source": physical["source"],
             "pads": physical["pads"],
         }
-        doc["provenance"]["physical"] = dict(stamp)
-        doc["licenses"]["physical"] = src["license"]
+        psrc = curated.get("physical_source", src)
+        doc["provenance"]["physical"] = {"source": psrc["name"], "commit": psrc["commit"], "license": psrc["license"]}
+        doc["licenses"]["physical"] = psrc["license"]
 
 
 def af_for_board(mcu_doc, embassy):
@@ -468,6 +488,8 @@ def main():
                 )
 
         curated = curated_docs.get(doc["identity"]["slug"])
+        if curated:
+            reset_curated(doc, curated)
         if curated and not doc["headers"]:
             apply_curated(doc, curated, arduino_pins, af)
 
@@ -496,7 +518,10 @@ def main():
     # ---- curated vendor data for boards outside the third-party loop ------
     for slug, curated in curated_docs.items():
         doc = boards.get(slug)
-        if not doc or doc["headers"] or doc["identity"]["kind"] == "third_party":
+        if not doc or doc["identity"]["kind"] == "third_party":
+            continue
+        reset_curated(doc, curated)
+        if doc["headers"]:
             continue
         mcu_doc = mcus.get(doc["mcu"]["part_number"])
         af, _chip = af_for_board(mcu_doc, embassy) if mcu_doc else ({}, None)

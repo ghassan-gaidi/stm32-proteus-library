@@ -7327,11 +7327,1721 @@
     "debugger": "stlink"
   },
   "physical": {
-    "outline_mm": null,
+    "outline_mm": {
+      "width": 70.0,
+      "height": 137.34
+    },
     "thickness_mm": null,
-    "mounting_holes": [],
-    "source": null,
-    "pads": null
+    "mounting_holes": [
+      {
+        "x": 59.15,
+        "y": 30.74,
+        "diameter_mm": 3.0
+      },
+      {
+        "x": 10.87,
+        "y": 29.43,
+        "diameter_mm": 3.0
+      },
+      {
+        "x": 57.85,
+        "y": 105.64,
+        "diameter_mm": 3.0
+      },
+      {
+        "x": 12.14,
+        "y": 105.63,
+        "diameter_mm": 3.0
+      },
+      {
+        "x": 43.8,
+        "y": 81.54,
+        "diameter_mm": 3.0
+      }
+    ],
+    "source": "kicad_footprint",
+    "pads": [
+      {
+        "number": "CN7-1",
+        "x": 56.59,
+        "y": 34.251,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-2",
+        "x": 59.13,
+        "y": 34.251,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-3",
+        "x": 56.59,
+        "y": 36.791,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-4",
+        "x": 59.13,
+        "y": 36.791,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-5",
+        "x": 56.59,
+        "y": 39.331,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-6",
+        "x": 59.13,
+        "y": 39.331,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-7",
+        "x": 56.59,
+        "y": 41.871,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-8",
+        "x": 59.13,
+        "y": 41.871,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-9",
+        "x": 56.59,
+        "y": 44.411,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-10",
+        "x": 59.13,
+        "y": 44.411,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-11",
+        "x": 56.59,
+        "y": 46.951,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-12",
+        "x": 59.13,
+        "y": 46.951,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-13",
+        "x": 56.59,
+        "y": 49.491,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-14",
+        "x": 59.13,
+        "y": 49.491,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-15",
+        "x": 56.59,
+        "y": 52.031,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-16",
+        "x": 59.13,
+        "y": 52.031,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-17",
+        "x": 56.59,
+        "y": 54.571,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-18",
+        "x": 59.13,
+        "y": 54.571,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-19",
+        "x": 56.59,
+        "y": 57.111,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN7-20",
+        "x": 59.13,
+        "y": 57.111,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-1",
+        "x": 10.87,
+        "y": 43.395,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-2",
+        "x": 13.41,
+        "y": 43.395,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-3",
+        "x": 10.87,
+        "y": 45.935,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-4",
+        "x": 13.41,
+        "y": 45.935,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-5",
+        "x": 10.87,
+        "y": 48.475,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-6",
+        "x": 13.41,
+        "y": 48.475,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-7",
+        "x": 10.87,
+        "y": 51.015,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-8",
+        "x": 13.41,
+        "y": 51.015,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-9",
+        "x": 10.87,
+        "y": 53.555,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-10",
+        "x": 13.41,
+        "y": 53.555,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-11",
+        "x": 10.87,
+        "y": 56.095,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-12",
+        "x": 13.41,
+        "y": 56.095,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-13",
+        "x": 10.87,
+        "y": 58.635,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-14",
+        "x": 13.41,
+        "y": 58.635,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-15",
+        "x": 10.87,
+        "y": 61.175,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN8-16",
+        "x": 13.41,
+        "y": 61.175,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-1",
+        "x": 10.87,
+        "y": 66.255,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-2",
+        "x": 13.41,
+        "y": 66.255,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-3",
+        "x": 10.87,
+        "y": 68.795,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-4",
+        "x": 13.41,
+        "y": 68.795,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-5",
+        "x": 10.87,
+        "y": 71.335,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-6",
+        "x": 13.41,
+        "y": 71.335,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-7",
+        "x": 10.87,
+        "y": 73.875,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-8",
+        "x": 13.41,
+        "y": 73.875,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-9",
+        "x": 10.87,
+        "y": 76.415,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-10",
+        "x": 13.41,
+        "y": 76.415,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-11",
+        "x": 10.87,
+        "y": 78.955,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-12",
+        "x": 13.41,
+        "y": 78.955,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-13",
+        "x": 10.87,
+        "y": 81.495,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-14",
+        "x": 13.41,
+        "y": 81.495,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-15",
+        "x": 10.87,
+        "y": 84.035,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-16",
+        "x": 13.41,
+        "y": 84.035,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-17",
+        "x": 10.87,
+        "y": 86.575,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-18",
+        "x": 13.41,
+        "y": 86.575,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-19",
+        "x": 10.87,
+        "y": 89.115,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-20",
+        "x": 13.41,
+        "y": 89.115,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-21",
+        "x": 10.87,
+        "y": 91.655,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-22",
+        "x": 13.41,
+        "y": 91.655,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-23",
+        "x": 10.87,
+        "y": 94.195,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-24",
+        "x": 13.41,
+        "y": 94.195,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-25",
+        "x": 10.87,
+        "y": 96.735,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-26",
+        "x": 13.41,
+        "y": 96.735,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-27",
+        "x": 10.87,
+        "y": 99.275,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-28",
+        "x": 13.41,
+        "y": 99.275,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-29",
+        "x": 10.87,
+        "y": 101.815,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN9-30",
+        "x": 13.41,
+        "y": 101.815,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-1",
+        "x": 56.59,
+        "y": 61.175,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-2",
+        "x": 59.13,
+        "y": 61.175,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-3",
+        "x": 56.59,
+        "y": 63.715,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-4",
+        "x": 59.13,
+        "y": 63.715,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-5",
+        "x": 56.59,
+        "y": 66.255,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-6",
+        "x": 59.13,
+        "y": 66.255,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-7",
+        "x": 56.59,
+        "y": 68.795,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-8",
+        "x": 59.13,
+        "y": 68.795,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-9",
+        "x": 56.59,
+        "y": 71.335,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-10",
+        "x": 59.13,
+        "y": 71.335,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-11",
+        "x": 56.59,
+        "y": 73.875,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-12",
+        "x": 59.13,
+        "y": 73.875,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-13",
+        "x": 56.59,
+        "y": 76.415,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-14",
+        "x": 59.13,
+        "y": 76.415,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-15",
+        "x": 56.59,
+        "y": 78.955,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-16",
+        "x": 59.13,
+        "y": 78.955,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-17",
+        "x": 56.59,
+        "y": 81.495,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-18",
+        "x": 59.13,
+        "y": 81.495,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-19",
+        "x": 56.59,
+        "y": 84.035,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-20",
+        "x": 59.13,
+        "y": 84.035,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-21",
+        "x": 56.59,
+        "y": 86.575,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-22",
+        "x": 59.13,
+        "y": 86.575,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-23",
+        "x": 56.59,
+        "y": 89.115,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-24",
+        "x": 59.13,
+        "y": 89.115,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-25",
+        "x": 56.59,
+        "y": 91.655,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-26",
+        "x": 59.13,
+        "y": 91.655,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-27",
+        "x": 56.59,
+        "y": 94.195,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-28",
+        "x": 59.13,
+        "y": 94.195,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-29",
+        "x": 56.59,
+        "y": 96.735,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-30",
+        "x": 59.13,
+        "y": 96.735,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-31",
+        "x": 56.59,
+        "y": 99.275,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-32",
+        "x": 59.13,
+        "y": 99.275,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-33",
+        "x": 56.59,
+        "y": 101.815,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN10-34",
+        "x": 59.13,
+        "y": 101.815,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-1",
+        "x": 3.25,
+        "y": 33.235,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-2",
+        "x": 5.79,
+        "y": 33.235,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-3",
+        "x": 3.25,
+        "y": 35.775,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-4",
+        "x": 5.79,
+        "y": 35.775,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-5",
+        "x": 3.25,
+        "y": 38.315,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-6",
+        "x": 5.79,
+        "y": 38.315,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-7",
+        "x": 3.25,
+        "y": 40.855,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-8",
+        "x": 5.79,
+        "y": 40.855,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-9",
+        "x": 3.25,
+        "y": 43.395,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-10",
+        "x": 5.79,
+        "y": 43.395,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-11",
+        "x": 3.25,
+        "y": 45.935,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-12",
+        "x": 5.79,
+        "y": 45.935,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-13",
+        "x": 3.25,
+        "y": 48.475,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-14",
+        "x": 5.79,
+        "y": 48.475,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-15",
+        "x": 3.25,
+        "y": 51.015,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-16",
+        "x": 5.79,
+        "y": 51.015,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-17",
+        "x": 3.25,
+        "y": 53.555,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-18",
+        "x": 5.79,
+        "y": 53.555,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-19",
+        "x": 3.25,
+        "y": 56.095,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-20",
+        "x": 5.79,
+        "y": 56.095,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-21",
+        "x": 3.25,
+        "y": 58.635,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-22",
+        "x": 5.79,
+        "y": 58.635,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-23",
+        "x": 3.25,
+        "y": 61.175,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-24",
+        "x": 5.79,
+        "y": 61.175,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-25",
+        "x": 3.25,
+        "y": 63.715,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-26",
+        "x": 5.79,
+        "y": 63.715,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-27",
+        "x": 3.25,
+        "y": 66.255,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-28",
+        "x": 5.79,
+        "y": 66.255,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-29",
+        "x": 3.25,
+        "y": 68.795,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-30",
+        "x": 5.79,
+        "y": 68.795,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-31",
+        "x": 3.25,
+        "y": 71.335,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-32",
+        "x": 5.79,
+        "y": 71.335,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-33",
+        "x": 3.25,
+        "y": 73.875,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-34",
+        "x": 5.79,
+        "y": 73.875,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-35",
+        "x": 3.25,
+        "y": 76.415,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-36",
+        "x": 5.79,
+        "y": 76.415,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-37",
+        "x": 3.25,
+        "y": 78.955,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-38",
+        "x": 5.79,
+        "y": 78.955,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-39",
+        "x": 3.25,
+        "y": 81.495,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-40",
+        "x": 5.79,
+        "y": 81.495,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-41",
+        "x": 3.25,
+        "y": 84.035,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-42",
+        "x": 5.79,
+        "y": 84.035,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-43",
+        "x": 3.25,
+        "y": 86.575,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-44",
+        "x": 5.79,
+        "y": 86.575,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-45",
+        "x": 3.25,
+        "y": 89.115,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-46",
+        "x": 5.79,
+        "y": 89.115,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-47",
+        "x": 3.25,
+        "y": 91.655,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-48",
+        "x": 5.79,
+        "y": 91.655,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-49",
+        "x": 3.25,
+        "y": 94.195,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-50",
+        "x": 5.79,
+        "y": 94.195,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-51",
+        "x": 3.25,
+        "y": 96.735,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-52",
+        "x": 5.79,
+        "y": 96.735,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-53",
+        "x": 3.25,
+        "y": 99.275,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-54",
+        "x": 5.79,
+        "y": 99.275,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-55",
+        "x": 3.25,
+        "y": 101.815,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-56",
+        "x": 5.79,
+        "y": 101.815,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-57",
+        "x": 3.25,
+        "y": 104.355,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-58",
+        "x": 5.79,
+        "y": 104.355,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-59",
+        "x": 3.25,
+        "y": 106.895,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-60",
+        "x": 5.79,
+        "y": 106.895,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-61",
+        "x": 3.25,
+        "y": 109.435,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-62",
+        "x": 5.79,
+        "y": 109.435,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-63",
+        "x": 3.25,
+        "y": 111.975,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-64",
+        "x": 5.79,
+        "y": 111.975,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-65",
+        "x": 3.25,
+        "y": 114.515,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-66",
+        "x": 5.79,
+        "y": 114.515,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-67",
+        "x": 3.25,
+        "y": 117.055,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-68",
+        "x": 5.79,
+        "y": 117.055,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-69",
+        "x": 3.25,
+        "y": 119.595,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN11-70",
+        "x": 5.79,
+        "y": 119.595,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-1",
+        "x": 64.21,
+        "y": 33.255,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-2",
+        "x": 66.75,
+        "y": 33.255,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-3",
+        "x": 64.21,
+        "y": 35.795,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-4",
+        "x": 66.75,
+        "y": 35.795,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-5",
+        "x": 64.21,
+        "y": 38.335,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-6",
+        "x": 66.75,
+        "y": 38.335,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-7",
+        "x": 64.21,
+        "y": 40.875,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-8",
+        "x": 66.75,
+        "y": 40.875,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-9",
+        "x": 64.21,
+        "y": 43.415,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-10",
+        "x": 66.75,
+        "y": 43.415,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-11",
+        "x": 64.21,
+        "y": 45.955,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-12",
+        "x": 66.75,
+        "y": 45.955,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-13",
+        "x": 64.21,
+        "y": 48.495,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-14",
+        "x": 66.75,
+        "y": 48.495,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-15",
+        "x": 64.21,
+        "y": 51.035,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-16",
+        "x": 66.75,
+        "y": 51.035,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-17",
+        "x": 64.21,
+        "y": 53.575,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-18",
+        "x": 66.75,
+        "y": 53.575,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-19",
+        "x": 64.21,
+        "y": 56.115,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-20",
+        "x": 66.75,
+        "y": 56.115,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-21",
+        "x": 64.21,
+        "y": 58.655,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-22",
+        "x": 66.75,
+        "y": 58.655,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-23",
+        "x": 64.21,
+        "y": 61.195,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-24",
+        "x": 66.75,
+        "y": 61.195,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-25",
+        "x": 64.21,
+        "y": 63.735,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-26",
+        "x": 66.75,
+        "y": 63.735,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-27",
+        "x": 64.21,
+        "y": 66.275,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-28",
+        "x": 66.75,
+        "y": 66.275,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-29",
+        "x": 64.21,
+        "y": 68.815,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-30",
+        "x": 66.75,
+        "y": 68.815,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-31",
+        "x": 64.21,
+        "y": 71.355,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-32",
+        "x": 66.75,
+        "y": 71.355,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-33",
+        "x": 64.21,
+        "y": 73.895,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-34",
+        "x": 66.75,
+        "y": 73.895,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-35",
+        "x": 64.21,
+        "y": 76.435,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-36",
+        "x": 66.75,
+        "y": 76.435,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-37",
+        "x": 64.21,
+        "y": 78.975,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-38",
+        "x": 66.75,
+        "y": 78.975,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-39",
+        "x": 64.21,
+        "y": 81.515,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-40",
+        "x": 66.75,
+        "y": 81.515,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-41",
+        "x": 64.21,
+        "y": 84.055,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-42",
+        "x": 66.75,
+        "y": 84.055,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-43",
+        "x": 64.21,
+        "y": 86.595,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-44",
+        "x": 66.75,
+        "y": 86.595,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-45",
+        "x": 64.21,
+        "y": 89.135,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-46",
+        "x": 66.75,
+        "y": 89.135,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-47",
+        "x": 64.21,
+        "y": 91.675,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-48",
+        "x": 66.75,
+        "y": 91.675,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-49",
+        "x": 64.21,
+        "y": 94.215,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-50",
+        "x": 66.75,
+        "y": 94.215,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-51",
+        "x": 64.21,
+        "y": 96.755,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-52",
+        "x": 66.75,
+        "y": 96.755,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-53",
+        "x": 64.21,
+        "y": 99.295,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-54",
+        "x": 66.75,
+        "y": 99.295,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-55",
+        "x": 64.21,
+        "y": 101.835,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-56",
+        "x": 66.75,
+        "y": 101.835,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-57",
+        "x": 64.21,
+        "y": 104.375,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-58",
+        "x": 66.75,
+        "y": 104.375,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-59",
+        "x": 64.21,
+        "y": 106.915,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-60",
+        "x": 66.75,
+        "y": 106.915,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-61",
+        "x": 64.21,
+        "y": 109.455,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-62",
+        "x": 66.75,
+        "y": 109.455,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-63",
+        "x": 64.21,
+        "y": 111.995,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-64",
+        "x": 66.75,
+        "y": 111.995,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-65",
+        "x": 64.21,
+        "y": 114.535,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-66",
+        "x": 66.75,
+        "y": 114.535,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-67",
+        "x": 64.21,
+        "y": 117.075,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-68",
+        "x": 66.75,
+        "y": 117.075,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-69",
+        "x": 64.21,
+        "y": 119.615,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      },
+      {
+        "number": "CN12-70",
+        "x": 66.75,
+        "y": 119.615,
+        "pitch_mm": 2.54,
+        "drill_mm": 1.02
+      }
+    ]
   },
   "provenance": {
     "identity": {
@@ -7355,9 +9065,9 @@
       "license": "BSD-3-Clause"
     },
     "physical": {
-      "source": null,
-      "commit": null,
-      "license": null
+      "source": "KiCad footprint ST_Morpho_and_Zio_Connectors_144_STLink (TehDmitry/kicad-footprints, KiCad MR 2045)",
+      "commit": "d4a72570347ea54c3bc9183e054dc2a2d65675f7",
+      "license": "CC-BY-SA-4.0 with the KiCad libraries exception (fork LICENSE.md)"
     },
     "headers": {
       "source": "UM1974 STM32 Nucleo-144 boards (MB1137)",
@@ -7375,6 +9085,6 @@
       "BSD-3-Clause",
       "(c) STMicroelectronics, no license stated; factual pin assignments only (UM1974 STM32 Nucleo-144 boards (MB1137))"
     ],
-    "physical": null
+    "physical": "CC-BY-SA-4.0 with the KiCad libraries exception (fork LICENSE.md)"
   }
 }

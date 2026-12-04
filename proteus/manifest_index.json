@@ -6,7 +6,8 @@
   },
   "batch-2": {
     "missing_header_geometry": 67,
-    "missing_physical": 37
+    "missing_physical": 25,
+    "ready_for_gui": 12
   },
   "batch-3": {
     "missing_header_geometry": 165

@@ -1,17 +1,27 @@
 #!/usr/bin/env python3
 """STM32 Nucleo-144 boards on the MB1137 PCB: ST Zio and morpho header tables from UM1974 Rev 11.
 
-Source: https://www.st.com/resource/en/user_manual/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf
+Geometry comes from a community KiCad footprint (KiCad footprints merge request 2045, author fork
+TehDmitry/kicad-footprints), pass its path as the first argument:
+  write_nucleo144_mb1137.py /path/to/ST_Morpho_and_Zio_Connectors_144_STLink.kicad_mod
+Pad names CN7_1 to CN12_72 match the UM1974 connector pin numbers; CN11 and CN12 carry 72 pads in the
+footprint while UM1974 documents 70, so pads 71 and 72 are left out. The Fab layer bounding box is used as the
+board outline.
+
+Pin tables: https://www.st.com/resource/en/user_manual/um1974-stm32-nucleo144-boards-mb1137-stmicroelectronics.pdf
 (7 Aug 2025), Tables 13 to 20 (ST Zio connectors CN7, CN8, CN9, CN10) and Tables 21 and 22
 (ST morpho connectors CN11, CN12). Transcribed from the manual text as one shared base plus
 the per-board differences the tables show. The mechanical drawing is an image, so physical
 stays null.
 """
+import re
+import subprocess
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import write_curated  # noqa: E402
+from sexp import find, parse  # noqa: E402
 
 SOURCE = {
     "name": "UM1974 STM32 Nucleo-144 boards (MB1137)",
@@ -20,6 +30,48 @@ SOURCE = {
     "license": "(c) STMicroelectronics, no license stated; factual pin assignments only",
     "files": [],
 }
+
+
+FOOTPRINT = Path(sys.argv[1])
+PHYSICAL_SOURCE = {
+    "name": "KiCad footprint ST_Morpho_and_Zio_Connectors_144_STLink (TehDmitry/kicad-footprints, KiCad MR 2045)",
+    "url": "https://github.com/TehDmitry/kicad-footprints/blob/master/Module.pretty/ST_Morpho_and_Zio_Connectors_144_STLink.kicad_mod",
+    "commit": subprocess.run(["git", "ls-remote", "https://github.com/TehDmitry/kicad-footprints", "master"], capture_output=True, text=True).stdout.split()[0:1] or ["unknown"],
+    "license": "CC-BY-SA-4.0 with the KiCad libraries exception (fork LICENSE.md)",
+    "files": ["Module.pretty/ST_Morpho_and_Zio_Connectors_144_STLink.kicad_mod"],
+}
+PHYSICAL_SOURCE["commit"] = PHYSICAL_SOURCE["commit"][0]
+
+
+def footprint_physical():
+    mod = parse(FOOTPRINT.read_text(encoding="utf-8"))
+    fab = []
+    for kind in ("fp_line", "fp_arc"):
+        for item in find(mod, kind):
+            layer = [x for x in item if isinstance(x, list) and x[0] == "layer"][0][1]
+            if layer == "F.Fab":
+                for key in ("start", "end", "mid"):
+                    fab += [(float(e[1]), float(e[2])) for e in find(item, key)]
+    minx, miny = min(p[0] for p in fab), min(p[1] for p in fab)
+    width, height = max(p[0] for p in fab) - minx, max(p[1] for p in fab) - miny
+    pads, holes = [], []
+    for pad in find(mod, "pad"):
+        at = find(pad, "at")[0]
+        x, y = float(at[1]) - minx, float(at[2]) - miny
+        drill = find(pad, "drill")
+        d = float(drill[0][1]) if drill else None
+        if pad[2] == "np_thru_hole":
+            holes.append({"x": round(x, 3), "y": round(y, 3), "diameter_mm": d})
+            continue
+        match = re.fullmatch(r"(CN\d+)_(\d+)", pad[1])
+        if not match or match.group(1) not in ("CN7", "CN8", "CN9", "CN10", "CN11", "CN12"):
+            continue  # CN2/CN3 are not headers in the pin tables
+        conn, num = match.group(1), int(match.group(2))
+        if conn in ("CN11", "CN12") and num > 70:
+            continue  # UM1974 documents 70 pins; the footprint carries 72
+        pads.append({"number": f"{conn}-{num}", "x": round(x, 3), "y": round(y, 3), "pitch_mm": 2.54, "drill_mm": d})
+    pads.sort(key=lambda q: (int(q["number"].split("-")[0][2:]), int(q["number"].split("-")[1])))
+    return {"outline_mm": {"width": round(width, 2), "height": round(height, 2)}, "source": "kicad_footprint", "mounting_holes": holes, "pads": pads}
 
 
 def pin(pos, pn, mcu=None, alt=None):
@@ -135,7 +187,8 @@ for slug, (delta, table) in BOARDS.items():
     notes = [
         f"UM1974 Rev 11: ST Zio connectors {table}, ST morpho connectors {'Table 22' if slug == 'nucleo-f303ze' else 'Table 21'}.",
         "Zio pins carry the Dxx/Ax signal as pn with the STM32 pin as mcu_pin; unconnected pins are listed as NC. CN11 and CN12 are 2x35 footprints, off by default (position is the connector pin number).",
-        "No pad coordinates or outline: the mechanical drawing (Figures 6 and 7) is an image in the manual.",
+        "Pad coordinates, mounting holes and outline come from a community KiCad footprint, not from ST: the manual's mechanical drawing is an image. Origin is the top-left of the footprint's Fab outline (y down); the Fab bounding box is a drawing outline, so treat the outline dimensions as approximate.",
+        "CN11 and CN12 are 72-pad footprints in KiCad while UM1974 lists 70 pins; pads 71 and 72 are omitted. CN2 and CN3 (ST-LINK pads) are not included.",
     ]
     if slug == "nucleo-h743zi":
         notes.append("UM1974 covers the MB1137 NUCLEO-H743ZI, which ST replaced with NUCLEO-H743ZI2 (MB1364, UM2407). It was not checked which of the two the project's NUCLEO-H743ZI entry corresponds to.")
@@ -143,6 +196,7 @@ for slug, (delta, table) in BOARDS.items():
         "source": SOURCE,
         "method": "manual transcription of UM1974 connector tables (shared base plus per-board differences)",
         "headers": zio(delta) + morpho(slug == "nucleo-f303ze"),
-        "physical": None,
+        "physical_source": PHYSICAL_SOURCE,
+        "physical": footprint_physical(),
         "notes": notes,
     })

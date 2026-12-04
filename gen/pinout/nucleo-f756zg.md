@@ -4,7 +4,7 @@
 - Kind: nucleo (batch 2)
 - MCU: STM32F756ZGTx (LQFP144)
 - Flash/RAM: 1048576 B / 327680 B
-- Physical: unknown
+- Physical: kicad_footprint
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|

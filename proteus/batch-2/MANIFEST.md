@@ -4,9 +4,9 @@ Boards: **104**
 
 | Status | Boards | Meaning |
 |---|---|---|
-| ready_for_gui | 0 | header pins + physical outline available |
+| ready_for_gui | 12 | header pins + physical outline available |
 | missing_header_geometry | 67 | MCU used pins only; headers must be added in the GUI |
-| missing_physical | 37 | header pins exist, outline or pad geometry is missing |
+| missing_physical | 25 | header pins exist, outline or pad geometry is missing |
 
 All devices are schematic/PCB only: `PRIMITIVE=NULL`, `VSM=N/A` (no STM32 VSM in 8.17).
 
@@ -35,25 +35,25 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 9 | NUCLEO-F072RB | STM32F072R(8-B)Tx | 108 | 10 | — | missing_physical |
 | 10 | NUCLEO-F091RC | STM32F091R(B-C)Tx | 108 | 10 | — | missing_physical |
 | 11 | NUCLEO-F103RB | STM32F103R(8-B)Tx | 108 | 12 | — | missing_physical |
-| 12 | NUCLEO-F207ZG | STM32F207Z(C-E-F-G)Tx | 240 | 30 | — | missing_physical |
+| 12 | NUCLEO-F207ZG | STM32F207Z(C-E-F-G)Tx | 240 | 30 | 70.0x137.34 | ready_for_gui |
 | 13 | NUCLEO-F302R8 | STM32F302R(6-8)Tx | 108 | 12 | — | missing_physical |
 | 14 | NUCLEO-F303K8 | STM32F303K(6-8)Tx | 30 | 6 | — | missing_physical |
 | 15 | NUCLEO-F303RE | STM32F303R(D-E)Tx | 108 | 12 | — | missing_physical |
-| 16 | NUCLEO-F303ZE | STM32F303Z(D-E)Tx | 240 | 18 | — | missing_physical |
+| 16 | NUCLEO-F303ZE | STM32F303Z(D-E)Tx | 240 | 18 | 70.0x137.34 | ready_for_gui |
 | 17 | NUCLEO-F334R8 | STM32F334R(6-8)Tx | 108 | 12 | — | missing_physical |
 | 18 | NUCLEO-F401RE | STM32F401R(D-E)Tx | 108 | 12 | — | missing_physical |
 | 19 | NUCLEO-F410RB | STM32F410R(8-B)Tx | 108 | 12 | — | missing_physical |
 | 20 | NUCLEO-F411RE | STM32F411R(C-E)Tx | 108 | 12 | — | missing_physical |
-| 21 | NUCLEO-F412ZG | STM32F412Z(E-G)Tx | 240 | 21 | — | missing_physical |
-| 22 | NUCLEO-F413ZH | STM32F413Z(G-H)Tx | 240 | 21 | — | missing_physical |
-| 23 | NUCLEO-F429ZI | STM32F429ZITx | 240 | 29 | — | missing_physical |
-| 24 | NUCLEO-F439ZI | STM32F439Z(G-I)Tx | 240 | 29 | — | missing_physical |
+| 21 | NUCLEO-F412ZG | STM32F412Z(E-G)Tx | 240 | 21 | 70.0x137.34 | ready_for_gui |
+| 22 | NUCLEO-F413ZH | STM32F413Z(G-H)Tx | 240 | 21 | 70.0x137.34 | ready_for_gui |
+| 23 | NUCLEO-F429ZI | STM32F429ZITx | 240 | 29 | 70.0x137.34 | ready_for_gui |
+| 24 | NUCLEO-F439ZI | STM32F439Z(G-I)Tx | 240 | 29 | 70.0x137.34 | ready_for_gui |
 | 25 | NUCLEO-F446RE | STM32F446R(C-E)Tx | 108 | 12 | — | missing_physical |
-| 26 | NUCLEO-F446ZE | STM32F446Z(C-E)Tx | 240 | 20 | — | missing_physical |
-| 27 | NUCLEO-F722ZE | STM32F722Z(C-E)Tx | 240 | 21 | — | missing_physical |
-| 28 | NUCLEO-F746ZG | STM32F746ZGTx | 240 | 32 | — | missing_physical |
-| 29 | NUCLEO-F756ZG | STM32F756ZGTx | 240 | 32 | — | missing_physical |
-| 30 | NUCLEO-F767ZI | STM32F767ZITx | 240 | 30 | — | missing_physical |
+| 26 | NUCLEO-F446ZE | STM32F446Z(C-E)Tx | 240 | 20 | 70.0x137.34 | ready_for_gui |
+| 27 | NUCLEO-F722ZE | STM32F722Z(C-E)Tx | 240 | 21 | 70.0x137.34 | ready_for_gui |
+| 28 | NUCLEO-F746ZG | STM32F746ZGTx | 240 | 32 | 70.0x137.34 | ready_for_gui |
+| 29 | NUCLEO-F756ZG | STM32F756ZGTx | 240 | 32 | 70.0x137.34 | ready_for_gui |
+| 30 | NUCLEO-F767ZI | STM32F767ZITx | 240 | 30 | 70.0x137.34 | ready_for_gui |
 | 31 | NUCLEO-G031K8 | STM32G031K(4-6-8)Tx | 0 | 9 | — | missing_header_geometry |
 | 32 | NUCLEO-G070RB | STM32G070RBTx | 0 | 10 | — | missing_header_geometry |
 | 33 | NUCLEO-G071RB | STM32G071R(6-8-B)Tx | 0 | 10 | — | missing_header_geometry |
@@ -68,7 +68,7 @@ See `docs/proteus-packaging.md` for the full repeatable recipe and attribution r
 | 42 | NUCLEO-H563ZI | STM32H563ZITx | 0 | 46 | — | missing_header_geometry |
 | 43 | NUCLEO-H5E5ZJ | STM32H5E5ZJTx | 0 | 58 | — | missing_header_geometry |
 | 44 | NUCLEO-H723ZG | STM32H723ZGTx | 0 | 29 | — | missing_header_geometry |
-| 45 | NUCLEO-H743ZI | STM32H743ZITx | 240 | 50 | — | missing_physical |
+| 45 | NUCLEO-H743ZI | STM32H743ZITx | 240 | 50 | 70.0x137.34 | ready_for_gui |
 | 46 | NUCLEO-H745ZI-Q | STM32H745ZITx | 0 | 27 | — | missing_header_geometry |
 | 47 | NUCLEO-H753ZI | STM32H753ZITx | 0 | 26 | — | missing_header_geometry |
 | 48 | NUCLEO-H755ZI-Q | STM32H755ZITx | 0 | 27 | — | missing_header_geometry |

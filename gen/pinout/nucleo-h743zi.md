@@ -4,7 +4,7 @@
 - Kind: nucleo (batch 2)
 - MCU: STM32H743ZITx (LQFP144)
 - Flash/RAM: 2097152 B / 884736 B
-- Physical: unknown
+- Physical: kicad_footprint
 
 | Position | Pin | Silkscreen | Arduino | Power | AF |
 |---|---|---|---|---|---|
