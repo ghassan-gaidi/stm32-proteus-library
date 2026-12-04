@@ -191,7 +191,7 @@ for slug, (delta, table) in BOARDS.items():
         "CN11 and CN12 are 72-pad footprints in KiCad while UM1974 lists 70 pins; pads 71 and 72 are omitted. CN2 and CN3 (ST-LINK pads) are not included.",
     ]
     if slug == "nucleo-h743zi":
-        notes.append("UM1974 covers the MB1137 NUCLEO-H743ZI, which ST replaced with NUCLEO-H743ZI2 (MB1364, UM2407). It was not checked which of the two the project's NUCLEO-H743ZI entry corresponds to.")
+        notes.append("The canonical nucleo-h743zi entry merges two CubeMX variants, NUCLEO-H743ZI (MB1137, UM1974) and NUCLEO-H743ZI2 (MB1364, UM2407). The pin tables and geometry here are MB1137 only; MB1364 differs in CN7 D8, CN9 A3, D71 and D72, and CN10 D7, D4, D2, D1, D0, D26, D38 and A6 to A8.")
     write_curated(slug, {
         "source": SOURCE,
         "method": "manual transcription of UM1974 connector tables (shared base plus per-board differences)",
